@@ -1,7 +1,6 @@
-# Normalize line endings so Windows and other systems produce identical diffs
 * text=auto eol=lf
 
-# Binary assets
+# binaries
 *.png binary
 *.jpg binary
 *.jpeg binary

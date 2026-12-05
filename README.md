@@ -19,7 +19,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 - [ ] FPS / performance indicator
 - [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it
 - [ ] English and Serbian (Latin) language switch
-- [ ] Dark theme (default) and light theme
+- [x] Dark theme (default) and light theme, remembered between visits
 - [ ] Playground: combine many settings in one scene
 
 ## Settings covered
@@ -41,6 +41,7 @@ The first release focuses on **graphics settings**.
 | Tool                                                       | Why                                                |
 | ---------------------------------------------------------- | -------------------------------------------------- |
 | [React](https://react.dev)                                 | UI components                                      |
+| [React Router](https://reactrouter.com)                    | Page navigation                                    |
 | [Vite](https://vite.dev)                                   | Fast dev server and build tool                     |
 | [Three.js](https://threejs.org)                            | 3D rendering in the browser (WebGL)                |
 | [React Three Fiber](https://r3f.docs.pmnd.rs)              | Lets you write Three.js scenes as React components |
@@ -76,17 +77,32 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 ## Project structure
 
 ```
-├── public/            Static files copied as-is (favicon, later: textures, models)
+├── public/                  Static files copied as-is (favicon, later: textures, models)
 ├── src/
-│   ├── main.jsx       Entry point, mounts React into index.html
-│   ├── App.jsx        Root component
-│   └── index.css      Global styles
-├── index.html         HTML shell
-└── vite.config.js     Vite configuration
+│   ├── main.jsx             Entry point, mounts React into index.html
+│   ├── App.jsx              Routes (which URL shows which page)
+│   ├── index.css            Global styles and theme colors (design tokens)
+│   ├── settings/
+│   │   └── registry.js      List of all settings: the site is generated from it
+│   ├── pages/               One component per page (Home, Setting, Playground, 404)
+│   ├── components/          Reusable UI pieces (cards, theme toggle…)
+│   │   └── layout/          Header, footer and the shared page frame
+│   └── hooks/               Reusable logic (e.g. useTheme)
+├── index.html               HTML shell
+└── vite.config.js           Vite configuration
 ```
 
-_This section will grow as the project does._
+### How it fits together
+
+- **Settings registry:** every setting (its id, name, short summary and status) is defined once in `src/settings/registry.js`. The home page grid and the `/settings/:id` pages are generated from that list, so adding a setting starts with one new entry there.
+- **Routing:** the site uses a _hash router_, so URLs look like `/#/settings/bloom`. GitHub Pages only serves real files, so a normal `/settings/bloom` URL would return a 404 on refresh. With the hash, the browser always loads `index.html` and React picks the page.
+- **Styling:** each component has its own [CSS Module](https://vite.dev/guide/features#css-modules) (`*.module.css`), so class names never clash. All colors come from CSS variables in `index.css`, and switching theme just changes the `data-theme` attribute on `<html>`.
+- **Theme:** dark by default. The choice is saved in `localStorage`, and a tiny script in `index.html` applies it before the page appears, so there is no flash of the wrong theme.
 
 ## Assets and credits
 
 Only assets that are free to use (CC0 / public domain) or made for this project are used, so the project has no copyright issues. Every third-party asset will be listed here with its source.
+
+## License
+
+The code is released under the [MIT License](LICENSE).

@@ -1,10 +1,25 @@
+import { createHashRouter, RouterProvider } from 'react-router'
+import Layout from './components/layout/Layout.jsx'
+import HomePage from './pages/HomePage.jsx'
+import SettingPage from './pages/SettingPage.jsx'
+import PlaygroundPage from './pages/PlaygroundPage.jsx'
+import NotFoundPage from './pages/NotFoundPage.jsx'
+
+// hash router because GitHub Pages 404s on refresh of non-root paths
+const router = createHashRouter([
+  {
+    element: <Layout />,
+    children: [
+      { path: '/', element: <HomePage /> },
+      { path: '/settings/:settingId', element: <SettingPage /> },
+      { path: '/playground', element: <PlaygroundPage /> },
+      { path: '*', element: <NotFoundPage /> },
+    ],
+  },
+])
+
 function App() {
-  return (
-    <main className="placeholder">
-      <h1>Settings Lab</h1>
-      <p>Learn what every video game graphics setting really does.</p>
-    </main>
-  )
+  return <RouterProvider router={router} />
 }
 
 export default App

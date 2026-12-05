@@ -1,0 +1,72 @@
+.breadcrumb {
+  display: flex;
+  gap: 8px;
+  padding-top: 32px;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.breadcrumb a {
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-accent);
+}
+
+.header {
+  padding-block: 16px 28px;
+}
+
+.header h1 {
+  font-size: 2.4rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.summary {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+}
+
+.demo {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 16px;
+}
+
+.scene {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface-2);
+  color: var(--color-text-muted);
+}
+
+.panel {
+  padding: 20px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.panelTitle {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.theory {
+  margin-top: 48px;
+  max-width: 760px;
+}
+
+.theory h2 {
+  margin-bottom: 12px;
+}
+
+.muted {
+  color: var(--color-text-muted);
+}
