@@ -38,7 +38,13 @@
     "resetView": "Reset view",
     "hint": "Drag to rotate · Scroll to zoom · Right-drag to pan",
     "loading": "Loading 3D scene…",
-    "fpsTitle": "Frames per second and time per frame"
+    "fpsTitle": "Frames per second and time per frame",
+    "compare": "Compare",
+    "off": "Off",
+    "on": "On",
+    "fpsHidden": "FPS hidden while comparing",
+    "fpsHiddenTitle": "Both sides are rendered at the same time, so the FPS number would not be accurate",
+    "dividerLabel": "Comparison divider"
   },
   "playground": {
     "title": "Playground",

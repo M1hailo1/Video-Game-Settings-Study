@@ -18,7 +18,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 - [x] 3D viewer: rotate, zoom and pan the camera, reset view
 - [ ] Interactive 3D demo tailored to each setting
 - [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off
-- [ ] Optional before/after comparison slider
+- [x] Optional before/after comparison slider
 - [x] FPS / frame time indicator
 - [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it
 - [x] English and Serbian (Latin) language switch, remembered between visits
@@ -111,6 +111,7 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 - **Styling:** each component has its own [CSS Module](https://vite.dev/guide/features#css-modules) (`*.module.css`), so class names never clash. All colors come from CSS variables in `index.css`, and switching theme just changes the `data-theme` attribute on `<html>`.
 - **Theme:** dark by default. The choice is saved in `localStorage`, and a tiny script in `index.html` applies it before the page appears, so there is no flash of the wrong theme.
 - **3D viewer:** `src/viewer/DemoViewer.jsx` is the frame every demo lives in: a React Three Fiber `<Canvas>` with orbit camera controls, a "Reset view" button, an FPS meter and the options panel on the right. A demo only provides its scene (as children) and its controls (the `panel` prop), so every setting page looks and behaves the same.
+- **Comparison slider:** a demo can pass a `compare` prop describing the "off" version of its scene. A "Compare" button then shows both versions side by side, split by a line you can drag (or move with the arrow keys). It uses two separate canvases stacked on top of each other, and the top one is cut with CSS `clip-path`. Two canvases are needed because some settings, like MSAA or render resolution, are fixed per canvas and can't differ inside one image. Only the top canvas has camera controls; the bottom one copies its camera every frame, so both halves always show the same view. While comparing, the scene is drawn twice, so the FPS meter is hidden to avoid showing a misleading number.
 - **FPS meter:** counts rendered frames every half second and shows frames per second and milliseconds per frame. It writes the number straight into the page instead of using React state, because re-rendering React on every frame would itself cost performance. The FPS is capped by your monitor's refresh rate (e.g. 60 or 144), so the _frame time_ is the more honest number for comparing settings.
 - **Lazy loading:** Three.js is large (~250 kB gzipped), so demos are loaded with `React.lazy` only when a setting page is opened. The home page stays light. Each setting's demo is registered in `src/demos/index.js`; settings without one show a generic preview scene.
 

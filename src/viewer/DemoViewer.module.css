@@ -19,10 +19,20 @@
   color: var(--color-text-muted);
 }
 
-.fps,
-.reset,
-.hint {
+.surface,
+.layer {
   position: absolute;
+  inset: 0;
+}
+
+.clipped {
+  clip-path: inset(0 0 0 var(--split));
+}
+
+.fps,
+.button,
+.hint,
+.sideLabel {
   font-size: 0.8rem;
   border-radius: var(--radius-sm);
   background: rgba(10, 12, 18, 0.65);
@@ -30,35 +40,116 @@
   backdrop-filter: blur(4px);
 }
 
-.fps {
-  top: 12px;
-  left: 12px;
+.fps,
+.hint,
+.sideLabel {
+  position: absolute;
+  margin: 0;
   padding: 4px 10px;
-  font-family: var(--font-mono);
   pointer-events: none;
 }
 
-.reset {
+.fps {
+  top: 12px;
+  left: 12px;
+  font-family: var(--font-mono);
+}
+
+.fpsNote {
+  font-family: inherit;
+}
+
+.actions {
+  position: absolute;
   top: 12px;
   right: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.button {
   padding: 4px 12px;
   border: 1px solid rgba(255, 255, 255, 0.15);
   cursor: pointer;
 }
 
-.reset:hover {
+.button:hover,
+.button[aria-pressed='true'] {
   border-color: var(--color-accent);
+}
+
+.button[aria-pressed='true'] {
+  color: var(--color-accent);
 }
 
 .hint {
   bottom: 12px;
   left: 50%;
   transform: translateX(-50%);
-  margin: 0;
-  padding: 4px 12px;
   white-space: nowrap;
   opacity: 0.8;
-  pointer-events: none;
+}
+
+.sideLabel {
+  top: 50px;
+  font-weight: 600;
+}
+
+.sideOff {
+  left: 12px;
+}
+
+.sideOn {
+  right: 12px;
+}
+
+.divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--split);
+  width: 32px;
+  transform: translateX(-50%);
+  display: grid;
+  place-items: center;
+  cursor: ew-resize;
+  touch-action: none;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: #fff;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.6);
+}
+
+.knob {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: rgba(10, 12, 18, 0.75);
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  padding-bottom: 3px;
+}
+
+.divider:focus-visible {
+  outline: none;
+}
+
+.divider:focus-visible .knob {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .panel {

@@ -1,40 +1,94 @@
 import { OrbitControls } from '@react-three/drei'
 import { Canvas } from '@react-three/fiber'
-import { useRef } from 'react'
+import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import CameraSync from './CameraSync.jsx'
+import CompareDivider from './CompareDivider.jsx'
 import FpsMeter from './FpsMeter.jsx'
 import styles from './DemoViewer.module.css'
 
 const DEFAULT_CAMERA = { position: [5, 3.5, 6], fov: 45 }
 
-function DemoViewer({ children, panel, camera = DEFAULT_CAMERA, canvasProps }) {
+// compare = { scene, canvasProps?, labels? } describes the "off" side.
+// it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas
+function DemoViewer({ children, panel, camera = DEFAULT_CAMERA, canvasProps, compare }) {
   const { t } = useTranslation()
   const controlsRef = useRef(null)
   const fpsRef = useRef(null)
+  const surfaceRef = useRef(null)
+  const [comparing, setComparing] = useState(false)
+  const [split, setSplit] = useState(50)
+
+  const showCompare = Boolean(compare) && comparing
+  const [offLabel, onLabel] = compare?.labels ?? [t('viewer.off'), t('viewer.on')]
 
   return (
     <div className={styles.viewer}>
-      <div className={styles.stage}>
-        <Canvas camera={camera} {...canvasProps}>
-          {children}
-          <OrbitControls
-            ref={controlsRef}
-            makeDefault
-            enableDamping
-            minDistance={2}
-            maxDistance={20}
-            maxPolarAngle={Math.PI / 2 - 0.05}
-          />
-          <FpsMeter outputRef={fpsRef} />
-        </Canvas>
+      <div className={styles.stage} style={{ '--split': `${split}%` }}>
+        <div ref={surfaceRef} className={styles.surface}>
+          {showCompare && (
+            <div className={styles.layer}>
+              <Canvas camera={camera} {...canvasProps} {...compare.canvasProps}>
+                {compare.scene}
+                <CameraSync controlsRef={controlsRef} />
+              </Canvas>
+            </div>
+          )}
+          <div className={`${styles.layer} ${showCompare ? styles.clipped : ''}`}>
+            <Canvas camera={camera} eventSource={surfaceRef} {...canvasProps}>
+              {children}
+              <OrbitControls
+                ref={controlsRef}
+                makeDefault
+                enableDamping
+                minDistance={2}
+                maxDistance={20}
+                maxPolarAngle={Math.PI / 2 - 0.05}
+              />
+              <FpsMeter outputRef={fpsRef} />
+            </Canvas>
+          </div>
+        </div>
 
-        <output ref={fpsRef} className={styles.fps} title={t('viewer.fpsTitle')}>
-          -- FPS
-        </output>
-        <button type="button" className={styles.reset} onClick={() => controlsRef.current?.reset()}>
-          {t('viewer.resetView')}
-        </button>
+        {showCompare ? (
+          <span className={`${styles.fps} ${styles.fpsNote}`} title={t('viewer.fpsHiddenTitle')}>
+            {t('viewer.fpsHidden')}
+          </span>
+        ) : (
+          <output ref={fpsRef} className={styles.fps} title={t('viewer.fpsTitle')}>
+            -- FPS
+          </output>
+        )}
+
+        <div className={styles.actions}>
+          {compare && (
+            <button
+              type="button"
+              className={styles.button}
+              aria-pressed={comparing}
+              onClick={() => setComparing((value) => !value)}
+            >
+              {t('viewer.compare')}
+            </button>
+          )}
+          <button
+            type="button"
+            className={styles.button}
+            onClick={() => controlsRef.current?.reset()}
+          >
+            {t('viewer.resetView')}
+          </button>
+        </div>
+
         <p className={styles.hint}>{t('viewer.hint')}</p>
+
+        {showCompare && (
+          <>
+            <CompareDivider value={split} onChange={setSplit} />
+            <span className={`${styles.sideLabel} ${styles.sideOff}`}>{offLabel}</span>
+            <span className={`${styles.sideLabel} ${styles.sideOn}`}>{onLabel}</span>
+          </>
+        )}
       </div>
 
       <aside className={styles.panel} aria-label={t('viewer.optionsLabel')}>

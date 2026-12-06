@@ -39,7 +39,13 @@
     "resetView": "Resetuj pogled",
     "hint": "Prevuci za rotaciju · Točkić za zum · Desni klik i prevuci za pomeranje",
     "loading": "Učitavanje 3D scene…",
-    "fpsTitle": "Broj frejmova u sekundi i vreme po frejmu"
+    "fpsTitle": "Broj frejmova u sekundi i vreme po frejmu",
+    "compare": "Uporedi",
+    "off": "Isključeno",
+    "on": "Uključeno",
+    "fpsHidden": "FPS je skriven tokom poređenja",
+    "fpsHiddenTitle": "Obe strane se iscrtavaju istovremeno, pa broj FPS-a ne bi bio tačan",
+    "dividerLabel": "Linija za poređenje"
   },
   "playground": {
     "title": "Poligon",
