@@ -2,6 +2,8 @@
 
 **Learn what every video game graphics setting actually does, by trying it yourself.**
 
+**Live site: [m1hailo1.github.io/Video-Game-Settings-Study](https://m1hailo1.github.io/Video-Game-Settings-Study/)**
+
 Every PC game has an options menu full of terms like _anti-aliasing_, _anisotropic filtering_, _ambient occlusion_ or _bloom_. Most players change them at random, or just pick "High" and hope for the best. Settings Lab is an interactive website that explains these settings one by one:
 
 - **See it:** each setting has its own live 3D scene, built to show off that effect. Change the setting and the scene re-renders instantly.
@@ -78,6 +80,7 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 ## Project structure
 
 ```
+├── .github/workflows/       Automatic deployment to GitHub Pages
 ├── public/                  Static files copied as-is (favicon, later: textures, models)
 ├── src/
 │   ├── main.jsx             Entry point, mounts React into index.html
@@ -103,6 +106,17 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 - **Routing:** the site uses a _hash router_, so URLs look like `/#/settings/bloom`. GitHub Pages only serves real files, so a normal `/settings/bloom` URL would return a 404 on refresh. With the hash, the browser always loads `index.html` and React picks the page.
 - **Styling:** each component has its own [CSS Module](https://vite.dev/guide/features#css-modules) (`*.module.css`), so class names never clash. All colors come from CSS variables in `index.css`, and switching theme just changes the `data-theme` attribute on `<html>`.
 - **Theme:** dark by default. The choice is saved in `localStorage`, and a tiny script in `index.html` applies it before the page appears, so there is no flash of the wrong theme.
+
+## Deployment
+
+The site is deployed to GitHub Pages automatically by a GitHub Actions workflow (`.github/workflows/deploy.yml`). On every push to `master` it:
+
+1. installs the dependencies (`npm ci`)
+2. runs the linter and the formatting check, so broken or unformatted code never goes live
+3. builds the site (`npm run build`)
+4. publishes the `dist/` folder to GitHub Pages
+
+Vite's `base` is set to `'./'` (relative paths), so the build works under the `/Video-Game-Settings-Study/` sub-path without hard-coding the repository name. This only works because of the hash router: every page is served from the same `index.html`.
 
 ## Assets and credits
 
