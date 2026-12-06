@@ -55,6 +55,22 @@
     "text": "This page doesn't exist (yet).",
     "back": "Back to all settings"
   },
+  "demos": {
+    "resolution": {
+      "scale": "Render scale",
+      "below": "The scene is drawn with fewer pixels, then stretched to fill the screen. Faster, but blurrier.",
+      "native": "One drawn pixel for every pixel on your screen.",
+      "above": "The scene is drawn with more pixels than your screen has, then shrunk down (supersampling). Smoother edges, but much slower.",
+      "filter": "Upscaling filter",
+      "smooth": "Smooth",
+      "sharp": "Sharp",
+      "filterHint": "How the small image is stretched: Smooth blends neighbouring pixels, Sharp just makes each pixel bigger.",
+      "filterOff": "Only used when the render scale is below 100%.",
+      "internal": "Internal resolution",
+      "pixels": "Pixels to draw",
+      "pixelsValue": "{{percent}}% of native"
+    }
+  },
   "settings": {
     "resolution": {
       "name": "Resolution & Render Scale",

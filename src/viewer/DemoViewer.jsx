@@ -1,6 +1,6 @@
 import { OrbitControls } from '@react-three/drei'
 import { Canvas } from '@react-three/fiber'
-import { useRef, useState } from 'react'
+import { useCallback, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import CameraSync from './CameraSync.jsx'
 import CompareDivider from './CompareDivider.jsx'
@@ -8,16 +8,30 @@ import FpsMeter from './FpsMeter.jsx'
 import styles from './DemoViewer.module.css'
 
 const DEFAULT_CAMERA = { position: [5, 3.5, 6], fov: 45 }
+const DEFAULT_TARGET = [0, 0, 0]
 
 // compare = { scene, canvasProps?, labels? } describes the "off" side.
 // it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas
-function DemoViewer({ children, panel, camera = DEFAULT_CAMERA, canvasProps, compare }) {
+function DemoViewer({
+  children,
+  panel,
+  camera = DEFAULT_CAMERA,
+  target = DEFAULT_TARGET,
+  canvasProps,
+  compare,
+}) {
   const { t } = useTranslation()
   const controlsRef = useRef(null)
   const fpsRef = useRef(null)
   const surfaceRef = useRef(null)
   const [comparing, setComparing] = useState(false)
   const [split, setSplit] = useState(50)
+
+  // save again once the target prop is applied, otherwise "Reset view" aims at 0,0,0
+  const attachControls = useCallback((controls) => {
+    controlsRef.current = controls
+    controls?.saveState()
+  }, [])
 
   const showCompare = Boolean(compare) && comparing
   const [offLabel, onLabel] = compare?.labels ?? [t('viewer.off'), t('viewer.on')]
@@ -38,8 +52,9 @@ function DemoViewer({ children, panel, camera = DEFAULT_CAMERA, canvasProps, com
             <Canvas camera={camera} eventSource={surfaceRef} {...canvasProps}>
               {children}
               <OrbitControls
-                ref={controlsRef}
+                ref={attachControls}
                 makeDefault
+                target={target}
                 enableDamping
                 minDistance={2}
                 maxDistance={20}

@@ -17,7 +17,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 
 - [x] 3D viewer: rotate, zoom and pan the camera, reset view
 - [ ] Interactive 3D demo tailored to each setting
-- [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off
+- [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off (done for render scale)
 - [x] Optional before/after comparison slider
 - [x] FPS / frame time indicator
 - [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it
@@ -29,15 +29,15 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 
 The first release focuses on **graphics settings**.
 
-| Setting                                                                | Status  |
-| ---------------------------------------------------------------------- | ------- |
-| Resolution / render scale                                              | Planned |
-| Anti-aliasing (FXAA, SMAA, MSAA)                                       | Planned |
-| Texture filtering (bilinear → 16x AF)                                  | Planned |
-| Shadow quality                                                         | Planned |
-| Bloom                                                                  | Planned |
-| Ambient occlusion, depth of field, motion blur, fog, LOD, reflections… | Later   |
-| Upscalers (DLSS / FSR), ray tracing                                    | Later   |
+| Setting                                                                | Status     |
+| ---------------------------------------------------------------------- | ---------- |
+| Resolution / render scale                                              | Demo ready |
+| Anti-aliasing (FXAA, SMAA, MSAA)                                       | Planned    |
+| Texture filtering (bilinear → 16x AF)                                  | Planned    |
+| Shadow quality                                                         | Planned    |
+| Bloom                                                                  | Planned    |
+| Ambient occlusion, depth of field, motion blur, fog, LOD, reflections… | Later      |
+| Upscalers (DLSS / FSR), ray tracing                                    | Later      |
 
 ## Tech stack
 
@@ -112,6 +112,8 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 - **Theme:** dark by default. The choice is saved in `localStorage`, and a tiny script in `index.html` applies it before the page appears, so there is no flash of the wrong theme.
 - **3D viewer:** `src/viewer/DemoViewer.jsx` is the frame every demo lives in: a React Three Fiber `<Canvas>` with orbit camera controls, a "Reset view" button, an FPS meter and the options panel on the right. A demo only provides its scene (as children) and its controls (the `panel` prop), so every setting page looks and behaves the same.
 - **Comparison slider:** a demo can pass a `compare` prop describing the "off" version of its scene. A "Compare" button then shows both versions side by side, split by a line you can drag (or move with the arrow keys). It uses two separate canvases stacked on top of each other, and the top one is cut with CSS `clip-path`. Two canvases are needed because some settings, like MSAA or render resolution, are fixed per canvas and can't differ inside one image. Only the top canvas has camera controls; the bottom one copies its camera every frame, so both halves always show the same view. While comparing, the scene is drawn twice, so the FPS meter is hidden to avoid showing a misleading number.
+- **Options panel:** demos build their controls from `src/viewer/OptionGroup.jsx`, a row of buttons that is really a group of radio inputs underneath, so it works with the keyboard and screen readers out of the box.
+- **Render scale demo:** the canvas has a _device pixel ratio_ (DPR), the number of real pixels drawn per CSS pixel. 100% render scale uses the screen's own ratio, 50% halves it, so the GPU draws a smaller image and the browser stretches it to fill the canvas. The "Sharp" upscaling filter is the CSS property `image-rendering: pixelated`, which turns that stretching from smooth blending into big square pixels. The scene is built to show the difference: an eye chart (letters get smaller each row), a chain-link fence, thin power line wires and a checkerboard floor. All of its textures are drawn in code with the 2D canvas API, so nothing is downloaded.
 - **FPS meter:** counts rendered frames every half second and shows frames per second and milliseconds per frame. It writes the number straight into the page instead of using React state, because re-rendering React on every frame would itself cost performance. The FPS is capped by your monitor's refresh rate (e.g. 60 or 144), so the _frame time_ is the more honest number for comparing settings.
 - **Lazy loading:** Three.js is large (~250 kB gzipped), so demos are loaded with `React.lazy` only when a setting page is opened. The home page stays light. Each setting's demo is registered in `src/demos/index.js`; settings without one show a generic preview scene.
 
@@ -129,6 +131,8 @@ Vite's `base` is set to `'./'` (relative paths), so the build works under the `/
 ## Assets and credits
 
 Only assets that are free to use (CC0 / public domain) or made for this project are used, so the project has no copyright issues. Every third-party asset will be listed here with its source.
+
+So far no third-party assets are used: all textures (eye chart, fence, checkerboard) are generated in code.
 
 ## License
 

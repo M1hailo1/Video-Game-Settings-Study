@@ -56,6 +56,22 @@
     "text": "Ova stranica (još) ne postoji.",
     "back": "Nazad na sva podešavanja"
   },
+  "demos": {
+    "resolution": {
+      "scale": "Skala renderovanja",
+      "below": "Scena se iscrtava sa manje piksela, pa se razvlači preko celog ekrana. Brže, ali mutnije.",
+      "native": "Jedan iscrtani piksel za svaki piksel tvog ekrana.",
+      "above": "Scena se iscrtava sa više piksela nego što tvoj ekran ima, pa se smanjuje (supersampling). Glađe ivice, ali mnogo sporije.",
+      "filter": "Filter za uvećanje",
+      "smooth": "Glatko",
+      "sharp": "Oštro",
+      "filterHint": "Kako se mala slika razvlači: Glatko meša susedne piksele, Oštro samo uvećava svaki piksel.",
+      "filterOff": "Koristi se samo kada je skala renderovanja ispod 100%.",
+      "internal": "Interna rezolucija",
+      "pixels": "Piksela za iscrtavanje",
+      "pixelsValue": "{{percent}}% od izvorne"
+    }
+  },
   "settings": {
     "resolution": {
       "name": "Rezolucija i skala renderovanja",
