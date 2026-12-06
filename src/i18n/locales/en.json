@@ -1,0 +1,69 @@
+{
+  "nav": {
+    "settings": "Settings",
+    "playground": "Playground",
+    "main": "Main"
+  },
+  "theme": {
+    "toLight": "Switch to light theme",
+    "toDark": "Switch to dark theme"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "footer": {
+    "tagline": "Settings Lab: learn video game settings by trying them.",
+    "source": "Source on GitHub"
+  },
+  "home": {
+    "eyebrow": "Interactive guide",
+    "title": "What does that setting <hl>actually</hl> do?",
+    "lead": "Anti-aliasing, anisotropic filtering, bloom… Every game's options menu is full of them. Pick a setting, change it in a live 3D scene, see the difference, and learn how it works.",
+    "graphicsHeading": "Graphics settings",
+    "count_one": "{{count}} setting",
+    "count_other": "{{count}} settings"
+  },
+  "card": {
+    "comingSoon": "Coming soon"
+  },
+  "settingPage": {
+    "breadcrumb": "Breadcrumb",
+    "demoPlaceholder": "Interactive 3D demo coming soon",
+    "options": "Options",
+    "optionsLabel": "Setting controls",
+    "optionsPlaceholder": "Controls for this setting will appear here.",
+    "theoryHeading": "How it works",
+    "theoryPlaceholder": "The explanation for this setting is being written."
+  },
+  "playground": {
+    "title": "Playground",
+    "text": "Soon you'll be able to combine every setting in a single scene and build your own graphics preset. Come back once a few settings are ready!"
+  },
+  "notFound": {
+    "title": "404: Page not found",
+    "text": "This page doesn't exist (yet).",
+    "back": "Back to all settings"
+  },
+  "settings": {
+    "resolution": {
+      "name": "Resolution & Render Scale",
+      "summary": "How many pixels the game draws, and why fewer pixels means more frames."
+    },
+    "anti-aliasing": {
+      "name": "Anti-Aliasing",
+      "summary": "Smoothing the jagged \"staircase\" edges that appear on diagonal lines."
+    },
+    "texture-filtering": {
+      "name": "Texture Filtering",
+      "summary": "Keeping surfaces sharp when you look at them from a steep angle."
+    },
+    "shadows": {
+      "name": "Shadow Quality",
+      "summary": "The resolution and softness of shadows, and their surprising cost."
+    },
+    "bloom": {
+      "name": "Bloom",
+      "summary": "The glow that bleeds around bright lights, imitating a real camera lens."
+    }
+  }
+}

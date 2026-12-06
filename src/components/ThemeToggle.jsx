@@ -1,3 +1,4 @@
+import { useTranslation } from 'react-i18next'
 import { useTheme } from '../hooks/useTheme.js'
 import styles from './ThemeToggle.module.css'
 
@@ -38,16 +39,17 @@ function MoonIcon() {
 }
 
 function ThemeToggle() {
+  const { t } = useTranslation()
   const { theme, toggleTheme } = useTheme()
-  const nextTheme = theme === 'dark' ? 'light' : 'dark'
+  const label = theme === 'dark' ? t('theme.toLight') : t('theme.toDark')
 
   return (
     <button
       type="button"
       className={styles.toggle}
       onClick={toggleTheme}
-      aria-label={`Switch to ${nextTheme} theme`}
-      title={`Switch to ${nextTheme} theme`}
+      aria-label={label}
+      title={label}
     >
       {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
     </button>

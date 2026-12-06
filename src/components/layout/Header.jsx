@@ -1,4 +1,6 @@
+import { useTranslation } from 'react-i18next'
 import { Link, NavLink } from 'react-router'
+import LanguageSwitch from '../LanguageSwitch.jsx'
 import ThemeToggle from '../ThemeToggle.jsx'
 import styles from './Header.module.css'
 
@@ -6,6 +8,8 @@ const navLinkClass = ({ isActive }) =>
   isActive ? `${styles.navLink} ${styles.active}` : styles.navLink
 
 function Header() {
+  const { t } = useTranslation()
+
   return (
     <header className={styles.header}>
       <div className={`container ${styles.inner}`}>
@@ -14,16 +18,17 @@ function Header() {
           Settings Lab
         </Link>
 
-        <nav className={styles.nav} aria-label="Main">
+        <nav className={styles.nav} aria-label={t('nav.main')}>
           <NavLink to="/" end className={navLinkClass}>
-            Settings
+            {t('nav.settings')}
           </NavLink>
           <NavLink to="/playground" className={navLinkClass}>
-            Playground
+            {t('nav.playground')}
           </NavLink>
         </nav>
 
         <div className={styles.actions}>
+          <LanguageSwitch />
           <ThemeToggle />
         </div>
       </div>

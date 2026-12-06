@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "settings": "Podešavanja",
+    "playground": "Poligon",
+    "main": "Glavni meni"
+  },
+  "theme": {
+    "toLight": "Prebaci na svetlu temu",
+    "toDark": "Prebaci na tamnu temu"
+  },
+  "language": {
+    "label": "Jezik"
+  },
+  "footer": {
+    "tagline": "Settings Lab: nauči podešavanja video igara tako što ćeš ih isprobati.",
+    "source": "Izvorni kod na GitHub-u"
+  },
+  "home": {
+    "eyebrow": "Interaktivni vodič",
+    "title": "Šta to podešavanje <hl>zapravo</hl> radi?",
+    "lead": "Anti-aliasing, anizotropno filtriranje, bloom… Meni sa opcijama svake igre je pun ovakvih stvari. Izaberi podešavanje, menjaj ga u živoj 3D sceni, uoči razliku i saznaj kako radi.",
+    "graphicsHeading": "Grafička podešavanja",
+    "count_one": "{{count}} podešavanje",
+    "count_few": "{{count}} podešavanja",
+    "count_other": "{{count}} podešavanja"
+  },
+  "card": {
+    "comingSoon": "Uskoro"
+  },
+  "settingPage": {
+    "breadcrumb": "Putanja",
+    "demoPlaceholder": "Interaktivna 3D demonstracija stiže uskoro",
+    "options": "Opcije",
+    "optionsLabel": "Kontrole podešavanja",
+    "optionsPlaceholder": "Ovde će se pojaviti kontrole za ovo podešavanje.",
+    "theoryHeading": "Kako radi",
+    "theoryPlaceholder": "Objašnjenje za ovo podešavanje je u pripremi."
+  },
+  "playground": {
+    "title": "Poligon",
+    "text": "Uskoro ćeš moći da kombinuješ sva podešavanja u jednoj sceni i napraviš sopstveni grafički profil. Svrati ponovo kada nekoliko podešavanja bude spremno!"
+  },
+  "notFound": {
+    "title": "404: Stranica nije pronađena",
+    "text": "Ova stranica (još) ne postoji.",
+    "back": "Nazad na sva podešavanja"
+  },
+  "settings": {
+    "resolution": {
+      "name": "Rezolucija i skala renderovanja",
+      "summary": "Koliko piksela igra iscrtava i zašto manje piksela znači više frejmova."
+    },
+    "anti-aliasing": {
+      "name": "Anti-aliasing",
+      "summary": "Uglađivanje nazubljenih ivica u obliku „stepenica” koje se javljaju na kosim linijama."
+    },
+    "texture-filtering": {
+      "name": "Filtriranje tekstura",
+      "summary": "Kako površine ostaju oštre kada ih gledaš pod velikim uglom."
+    },
+    "shadows": {
+      "name": "Kvalitet senki",
+      "summary": "Rezolucija i mekoća senki, i njihova iznenađujuće visoka cena."
+    },
+    "bloom": {
+      "name": "Bloom",
+      "summary": "Sjaj koji se razliva oko jakih svetala, kao kod pravog sočiva kamere."
+    }
+  }
+}

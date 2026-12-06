@@ -1,12 +1,15 @@
+import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 import styles from './SimplePage.module.css'
 
 function NotFoundPage() {
+  const { t } = useTranslation()
+
   return (
     <div className={`container ${styles.page}`}>
-      <h1>404: Page not found</h1>
+      <h1>{t('notFound.title')}</h1>
       <p className={styles.text}>
-        This page doesn&apos;t exist (yet). <Link to="/">Back to all settings</Link>
+        {t('notFound.text')} <Link to="/">{t('notFound.back')}</Link>
       </p>
     </div>
   )

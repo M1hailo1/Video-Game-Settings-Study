@@ -18,7 +18,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 - [ ] Optional before/after comparison slider
 - [ ] FPS / performance indicator
 - [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it
-- [ ] English and Serbian (Latin) language switch
+- [x] English and Serbian (Latin) language switch, remembered between visits
 - [x] Dark theme (default) and light theme, remembered between visits
 - [ ] Playground: combine many settings in one scene
 
@@ -42,6 +42,7 @@ The first release focuses on **graphics settings**.
 | ---------------------------------------------------------- | -------------------------------------------------- |
 | [React](https://react.dev)                                 | UI components                                      |
 | [React Router](https://reactrouter.com)                    | Page navigation                                    |
+| [i18next](https://www.i18next.com) + react-i18next         | Translations (English / Serbian)                   |
 | [Vite](https://vite.dev)                                   | Fast dev server and build tool                     |
 | [Three.js](https://threejs.org)                            | 3D rendering in the browser (WebGL)                |
 | [React Three Fiber](https://r3f.docs.pmnd.rs)              | Lets you write Three.js scenes as React components |
@@ -84,6 +85,9 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 │   ├── index.css            Global styles and theme colors (design tokens)
 │   ├── settings/
 │   │   └── registry.js      List of all settings: the site is generated from it
+│   ├── i18n/
+│   │   ├── index.js         Translation setup and the list of languages
+│   │   └── locales/         en.json and sr.json, all text on the site
 │   ├── pages/               One component per page (Home, Setting, Playground, 404)
 │   ├── components/          Reusable UI pieces (cards, theme toggle…)
 │   │   └── layout/          Header, footer and the shared page frame
@@ -94,7 +98,8 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 
 ### How it fits together
 
-- **Settings registry:** every setting (its id, name, short summary and status) is defined once in `src/settings/registry.js`. The home page grid and the `/settings/:id` pages are generated from that list, so adding a setting starts with one new entry there.
+- **Settings registry:** every setting (its id, badge, category and status) is defined once in `src/settings/registry.js`. The home page grid and the `/settings/:id` pages are generated from that list, so adding a setting starts with one new entry there, plus its name and summary in each language file.
+- **Translations:** components never contain text directly. They call `t('some.key')`, and the text comes from `src/i18n/locales/en.json` or `sr.json`. English is the default, and the chosen language is saved in `localStorage`. Serbian plural forms (1 podešavanje / 3 podešavanja / 5 podešavanja) are handled by i18next. To add a language, add a JSON file and one entry in `src/i18n/index.js`.
 - **Routing:** the site uses a _hash router_, so URLs look like `/#/settings/bloom`. GitHub Pages only serves real files, so a normal `/settings/bloom` URL would return a 404 on refresh. With the hash, the browser always loads `index.html` and React picks the page.
 - **Styling:** each component has its own [CSS Module](https://vite.dev/guide/features#css-modules) (`*.module.css`), so class names never clash. All colors come from CSS variables in `index.css`, and switching theme just changes the `data-theme` attribute on `<html>`.
 - **Theme:** dark by default. The choice is saved in `localStorage`, and a tiny script in `index.html` applies it before the page appears, so there is no flash of the wrong theme.
