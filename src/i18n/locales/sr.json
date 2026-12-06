@@ -29,12 +29,17 @@
   },
   "settingPage": {
     "breadcrumb": "Putanja",
-    "demoPlaceholder": "Interaktivna 3D demonstracija stiže uskoro",
-    "options": "Opcije",
-    "optionsLabel": "Kontrole podešavanja",
-    "optionsPlaceholder": "Ovde će se pojaviti kontrole za ovo podešavanje.",
     "theoryHeading": "Kako radi",
     "theoryPlaceholder": "Objašnjenje za ovo podešavanje je u pripremi."
+  },
+  "viewer": {
+    "options": "Opcije",
+    "optionsLabel": "Kontrole podešavanja",
+    "noOptions": "Ovde će se pojaviti kontrole za ovo podešavanje. Za sada probaj da pomeraš kameru.",
+    "resetView": "Resetuj pogled",
+    "hint": "Prevuci za rotaciju · Točkić za zum · Desni klik i prevuci za pomeranje",
+    "loading": "Učitavanje 3D scene…",
+    "fpsTitle": "Broj frejmova u sekundi i vreme po frejmu"
   },
   "playground": {
     "title": "Poligon",

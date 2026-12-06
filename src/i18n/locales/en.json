@@ -28,12 +28,17 @@
   },
   "settingPage": {
     "breadcrumb": "Breadcrumb",
-    "demoPlaceholder": "Interactive 3D demo coming soon",
-    "options": "Options",
-    "optionsLabel": "Setting controls",
-    "optionsPlaceholder": "Controls for this setting will appear here.",
     "theoryHeading": "How it works",
     "theoryPlaceholder": "The explanation for this setting is being written."
+  },
+  "viewer": {
+    "options": "Options",
+    "optionsLabel": "Setting controls",
+    "noOptions": "Controls for this setting will appear here. For now, try moving the camera around.",
+    "resetView": "Reset view",
+    "hint": "Drag to rotate · Scroll to zoom · Right-drag to pan",
+    "loading": "Loading 3D scene…",
+    "fpsTitle": "Frames per second and time per frame"
   },
   "playground": {
     "title": "Playground",

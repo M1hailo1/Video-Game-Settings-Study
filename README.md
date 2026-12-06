@@ -15,10 +15,11 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 
 ## Features
 
-- [ ] Interactive 3D demo for each setting (rotate and zoom the camera)
+- [x] 3D viewer: rotate, zoom and pan the camera, reset view
+- [ ] Interactive 3D demo tailored to each setting
 - [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off
 - [ ] Optional before/after comparison slider
-- [ ] FPS / performance indicator
+- [x] FPS / frame time indicator
 - [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it
 - [x] English and Serbian (Latin) language switch, remembered between visits
 - [x] Dark theme (default) and light theme, remembered between visits
@@ -48,6 +49,7 @@ The first release focuses on **graphics settings**.
 | [Vite](https://vite.dev)                                   | Fast dev server and build tool                     |
 | [Three.js](https://threejs.org)                            | 3D rendering in the browser (WebGL)                |
 | [React Three Fiber](https://r3f.docs.pmnd.rs)              | Lets you write Three.js scenes as React components |
+| [drei](https://drei.docs.pmnd.rs)                          | Ready-made R3F helpers (camera controls…)          |
 | [oxlint](https://oxc.rs) + [Prettier](https://prettier.io) | Linting and consistent code formatting             |
 | [GitHub Pages](https://pages.github.com)                   | Free static hosting                                |
 
@@ -91,6 +93,8 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 │   ├── i18n/
 │   │   ├── index.js         Translation setup and the list of languages
 │   │   └── locales/         en.json and sr.json, all text on the site
+│   ├── viewer/              The 3D demo frame shared by every setting (canvas, camera, FPS)
+│   ├── demos/               One interactive scene per setting (+ a generic preview scene)
 │   ├── pages/               One component per page (Home, Setting, Playground, 404)
 │   ├── components/          Reusable UI pieces (cards, theme toggle…)
 │   │   └── layout/          Header, footer and the shared page frame
@@ -106,6 +110,9 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 - **Routing:** the site uses a _hash router_, so URLs look like `/#/settings/bloom`. GitHub Pages only serves real files, so a normal `/settings/bloom` URL would return a 404 on refresh. With the hash, the browser always loads `index.html` and React picks the page.
 - **Styling:** each component has its own [CSS Module](https://vite.dev/guide/features#css-modules) (`*.module.css`), so class names never clash. All colors come from CSS variables in `index.css`, and switching theme just changes the `data-theme` attribute on `<html>`.
 - **Theme:** dark by default. The choice is saved in `localStorage`, and a tiny script in `index.html` applies it before the page appears, so there is no flash of the wrong theme.
+- **3D viewer:** `src/viewer/DemoViewer.jsx` is the frame every demo lives in: a React Three Fiber `<Canvas>` with orbit camera controls, a "Reset view" button, an FPS meter and the options panel on the right. A demo only provides its scene (as children) and its controls (the `panel` prop), so every setting page looks and behaves the same.
+- **FPS meter:** counts rendered frames every half second and shows frames per second and milliseconds per frame. It writes the number straight into the page instead of using React state, because re-rendering React on every frame would itself cost performance. The FPS is capped by your monitor's refresh rate (e.g. 60 or 144), so the _frame time_ is the more honest number for comparing settings.
+- **Lazy loading:** Three.js is large (~250 kB gzipped), so demos are loaded with `React.lazy` only when a setting page is opened. The home page stays light. Each setting's demo is registered in `src/demos/index.js`; settings without one show a generic preview scene.
 
 ## Deployment
 

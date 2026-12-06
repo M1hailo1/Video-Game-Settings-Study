@@ -1,0 +1,6 @@
+import { lazy } from 'react'
+
+// lazy so three.js only downloads when a setting page is opened, not on the home page
+export const PreviewDemo = lazy(() => import('./PreviewDemo.jsx'))
+
+export const demos = {}
