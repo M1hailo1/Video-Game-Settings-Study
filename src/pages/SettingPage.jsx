@@ -1,4 +1,4 @@
-import { Suspense } from 'react'
+import { lazy, Suspense } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router'
 import { demos, PreviewDemo } from '../demos/index.js'
@@ -6,6 +6,8 @@ import { getSettingById } from '../settings/registry.js'
 import ViewerSkeleton from '../viewer/ViewerSkeleton.jsx'
 import NotFoundPage from './NotFoundPage.jsx'
 import styles from './SettingPage.module.css'
+
+const Theory = lazy(() => import('../theory/Theory.jsx'))
 
 function SettingPage() {
   const { t } = useTranslation()
@@ -36,7 +38,9 @@ function SettingPage() {
 
       <section className={styles.theory} aria-labelledby="theory-heading">
         <h2 id="theory-heading">{t('settingPage.theoryHeading')}</h2>
-        <p className={styles.muted}>{t('settingPage.theoryPlaceholder')}</p>
+        <Suspense fallback={null}>
+          <Theory id={setting.id} />
+        </Suspense>
       </section>
     </div>
   )

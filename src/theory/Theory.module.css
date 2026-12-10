@@ -1,0 +1,57 @@
+.theory {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 1.05rem;
+}
+
+.theory h3 {
+  margin-top: 28px;
+  font-size: 1.35rem;
+}
+
+.theory h3:first-child {
+  margin-top: 0;
+}
+
+.theory ul {
+  margin: 0;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.theory strong {
+  color: var(--color-text);
+}
+
+.theory em {
+  color: var(--color-text-muted);
+}
+
+.theory table {
+  border-collapse: collapse;
+  width: fit-content;
+  font-size: 0.95rem;
+}
+
+.theory th,
+.theory td {
+  padding: 6px 18px 6px 0;
+  border-bottom: 1px solid var(--color-border);
+  text-align: left;
+}
+
+.theory th {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.theory td:last-child {
+  font-family: var(--font-mono);
+}
+
+.muted {
+  color: var(--color-text-muted);
+}

@@ -20,7 +20,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 - [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off (done for render scale)
 - [x] Optional before/after comparison slider
 - [x] FPS / frame time indicator
-- [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it
+- [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it (done for render scale)
 - [x] English and Serbian (Latin) language switch, remembered between visits
 - [x] Dark theme (default) and light theme, remembered between visits
 - [ ] Playground: combine many settings in one scene
@@ -29,29 +29,30 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 
 The first release focuses on **graphics settings**.
 
-| Setting                                                                | Status     |
-| ---------------------------------------------------------------------- | ---------- |
-| Resolution / render scale                                              | Demo ready |
-| Anti-aliasing (FXAA, SMAA, MSAA)                                       | Planned    |
-| Texture filtering (bilinear → 16x AF)                                  | Planned    |
-| Shadow quality                                                         | Planned    |
-| Bloom                                                                  | Planned    |
-| Ambient occlusion, depth of field, motion blur, fog, LOD, reflections… | Later      |
-| Upscalers (DLSS / FSR), ray tracing                                    | Later      |
+| Setting                                                                | Status  |
+| ---------------------------------------------------------------------- | ------- |
+| Resolution / render scale                                              | Done    |
+| Anti-aliasing (FXAA, SMAA, MSAA)                                       | Planned |
+| Texture filtering (bilinear → 16x AF)                                  | Planned |
+| Shadow quality                                                         | Planned |
+| Bloom                                                                  | Planned |
+| Ambient occlusion, depth of field, motion blur, fog, LOD, reflections… | Later   |
+| Upscalers (DLSS / FSR), ray tracing                                    | Later   |
 
 ## Tech stack
 
-| Tool                                                       | Why                                                |
-| ---------------------------------------------------------- | -------------------------------------------------- |
-| [React](https://react.dev)                                 | UI components                                      |
-| [React Router](https://reactrouter.com)                    | Page navigation                                    |
-| [i18next](https://www.i18next.com) + react-i18next         | Translations (English / Serbian)                   |
-| [Vite](https://vite.dev)                                   | Fast dev server and build tool                     |
-| [Three.js](https://threejs.org)                            | 3D rendering in the browser (WebGL)                |
-| [React Three Fiber](https://r3f.docs.pmnd.rs)              | Lets you write Three.js scenes as React components |
-| [drei](https://drei.docs.pmnd.rs)                          | Ready-made R3F helpers (camera controls…)          |
-| [oxlint](https://oxc.rs) + [Prettier](https://prettier.io) | Linting and consistent code formatting             |
-| [GitHub Pages](https://pages.github.com)                   | Free static hosting                                |
+| Tool                                                                      | Why                                                |
+| ------------------------------------------------------------------------- | -------------------------------------------------- |
+| [React](https://react.dev)                                                | UI components                                      |
+| [React Router](https://reactrouter.com)                                   | Page navigation                                    |
+| [i18next](https://www.i18next.com) + react-i18next                        | Translations (English / Serbian)                   |
+| [Vite](https://vite.dev)                                                  | Fast dev server and build tool                     |
+| [Three.js](https://threejs.org)                                           | 3D rendering in the browser (WebGL)                |
+| [React Three Fiber](https://r3f.docs.pmnd.rs)                             | Lets you write Three.js scenes as React components |
+| [drei](https://drei.docs.pmnd.rs)                                         | Ready-made R3F helpers (camera controls…)          |
+| [react-markdown](https://github.com/remarkjs/react-markdown) + remark-gfm | Renders the theory text written in Markdown        |
+| [oxlint](https://oxc.rs) + [Prettier](https://prettier.io)                | Linting and consistent code formatting             |
+| [GitHub Pages](https://pages.github.com)                                  | Free static hosting                                |
 
 The site is fully static: there is no backend or database. Preferences such as language and theme are stored in the browser.
 
@@ -95,6 +96,7 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 │   │   └── locales/         en.json and sr.json, all text on the site
 │   ├── viewer/              The 3D demo frame shared by every setting (canvas, camera, FPS)
 │   ├── demos/               One interactive scene per setting (+ a generic preview scene)
+│   ├── theory/              Theory text per setting and language (resolution.en.md, resolution.sr.md…)
 │   ├── pages/               One component per page (Home, Setting, Playground, 404)
 │   ├── components/          Reusable UI pieces (cards, theme toggle…)
 │   │   └── layout/          Header, footer and the shared page frame
@@ -114,6 +116,7 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 - **Comparison slider:** a demo can pass a `compare` prop describing the "off" version of its scene. A "Compare" button then shows both versions side by side, split by a line you can drag (or move with the arrow keys). It uses two separate canvases stacked on top of each other, and the top one is cut with CSS `clip-path`. Two canvases are needed because some settings, like MSAA or render resolution, are fixed per canvas and can't differ inside one image. Only the top canvas has camera controls; the bottom one copies its camera every frame, so both halves always show the same view. While comparing, the scene is drawn twice, so the FPS meter is hidden to avoid showing a misleading number.
 - **Options panel:** demos build their controls from `src/viewer/OptionGroup.jsx`, a row of buttons that is really a group of radio inputs underneath, so it works with the keyboard and screen readers out of the box.
 - **Render scale demo:** the canvas has a _device pixel ratio_ (DPR), the number of real pixels drawn per CSS pixel. 100% render scale uses the screen's own ratio, 50% halves it, so the GPU draws a smaller image and the browser stretches it to fill the canvas. The "Sharp" upscaling filter is the CSS property `image-rendering: pixelated`, which turns that stretching from smooth blending into big square pixels. The scene is built to show the difference: an eye chart (letters get smaller each row), a chain-link fence, thin power line wires and a checkerboard floor. All of its textures are drawn in code with the 2D canvas API, so nothing is downloaded.
+- **Theory text:** each setting's explanation is a Markdown file per language in `src/theory/` (e.g. `resolution.en.md` and `resolution.sr.md`), so long text is easy to write and review. Vite's `import.meta.glob` finds the files, and only the one for the current page and language is downloaded. `react-markdown` turns it into React elements (no raw HTML is injected), and `remark-gfm` adds table support. If a translation is missing, the English file is shown.
 - **FPS meter:** counts rendered frames every half second and shows frames per second and milliseconds per frame. It writes the number straight into the page instead of using React state, because re-rendering React on every frame would itself cost performance. The FPS is capped by your monitor's refresh rate (e.g. 60 or 144), so the _frame time_ is the more honest number for comparing settings.
 - **Lazy loading:** Three.js is large (~250 kB gzipped), so demos are loaded with `React.lazy` only when a setting page is opened. The home page stays light. Each setting's demo is registered in `src/demos/index.js`; settings without one show a generic preview scene.
 

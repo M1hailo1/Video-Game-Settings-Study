@@ -31,14 +31,11 @@
 }
 
 .theory {
-  margin-top: 48px;
+  margin-block: 56px 32px;
   max-width: 760px;
 }
 
 .theory h2 {
-  margin-bottom: 12px;
-}
-
-.muted {
-  color: var(--color-text-muted);
+  margin-bottom: 20px;
+  font-size: 1.8rem;
 }
