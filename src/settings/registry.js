@@ -1,4 +1,7 @@
-// name + summary live in the locale files under settings.<id>
+// names live in the locale files under categories.<id>; a category without settings shows as "soon"
+export const categories = [{ id: 'graphics' }, { id: 'audio' }, { id: 'gameplay' }]
+
+// name, summary and levels live in the locale files under settings.<id>
 // status: 'planned' until the demo exists, then 'ready'
 export const settings = [
   { id: 'resolution', badge: 'RES', category: 'graphics', status: 'ready' },

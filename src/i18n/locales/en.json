@@ -19,12 +19,26 @@
     "eyebrow": "Interactive guide",
     "title": "What does that setting <hl>actually</hl> do?",
     "lead": "Anti-aliasing, anisotropic filtering, bloom… Every game's options menu is full of them. Pick a setting, change it in a live 3D scene, see the difference, and learn how it works.",
-    "graphicsHeading": "Graphics settings",
     "count_one": "{{count}} setting",
-    "count_other": "{{count}} settings"
-  },
-  "card": {
-    "comingSoon": "Coming soon"
+    "count_other": "{{count}} settings",
+    "menu": {
+      "title": "Options",
+      "tabs": "Setting categories",
+      "soon": "Soon",
+      "empty": "{{category}} settings are coming later. The graphics settings are ready to explore.",
+      "emptyAction": "Go to Graphics",
+      "ready": "Live demo",
+      "planned": "Coming soon",
+      "open": "Open",
+      "prev": "Previous level of {{name}}",
+      "next": "Next level of {{name}}",
+      "previewLabel": "Selected setting",
+      "levels": "Levels",
+      "keyTabs": "Switch tab",
+      "keySelect": "Select",
+      "keyChange": "Change level",
+      "keyOpen": "Open"
+    }
   },
   "settingPage": {
     "breadcrumb": "Breadcrumb",
@@ -71,26 +85,36 @@
       "pixelsValue": "{{percent}}% of native"
     }
   },
+  "categories": {
+    "graphics": "Graphics",
+    "audio": "Audio",
+    "gameplay": "Gameplay"
+  },
   "settings": {
     "resolution": {
       "name": "Resolution & Render Scale",
-      "summary": "How many pixels the game draws, and why fewer pixels means more frames."
+      "summary": "How many pixels the game draws, and why fewer pixels means more frames.",
+      "levels": ["25%", "50%", "75%", "100%"]
     },
     "anti-aliasing": {
       "name": "Anti-Aliasing",
-      "summary": "Smoothing the jagged \"staircase\" edges that appear on diagonal lines."
+      "summary": "Smoothing the jagged \"staircase\" edges that appear on diagonal lines.",
+      "levels": ["Off", "2x", "4x", "8x"]
     },
     "texture-filtering": {
       "name": "Texture Filtering",
-      "summary": "Keeping surfaces sharp when you look at them from a steep angle."
+      "summary": "Keeping surfaces sharp when you look at them from a steep angle.",
+      "levels": ["Bilinear", "Trilinear", "4x", "16x"]
     },
     "shadows": {
       "name": "Shadow Quality",
-      "summary": "The resolution and softness of shadows, and their surprising cost."
+      "summary": "The resolution and softness of shadows, and their surprising cost.",
+      "levels": ["Low", "Medium", "High", "Ultra"]
     },
     "bloom": {
       "name": "Bloom",
-      "summary": "The glow that bleeds around bright lights, imitating a real camera lens."
+      "summary": "The glow that bleeds around bright lights, imitating a real camera lens.",
+      "levels": ["Off", "Low", "High"]
     }
   }
 }

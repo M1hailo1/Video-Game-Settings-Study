@@ -19,13 +19,27 @@
     "eyebrow": "Interaktivni vodič",
     "title": "Šta to podešavanje <hl>zapravo</hl> radi?",
     "lead": "Anti-aliasing, anizotropno filtriranje, bloom… Meni sa opcijama svake igre je pun ovakvih stvari. Izaberi podešavanje, menjaj ga u živoj 3D sceni, uoči razliku i saznaj kako radi.",
-    "graphicsHeading": "Grafička podešavanja",
     "count_one": "{{count}} podešavanje",
     "count_few": "{{count}} podešavanja",
-    "count_other": "{{count}} podešavanja"
-  },
-  "card": {
-    "comingSoon": "Uskoro"
+    "count_other": "{{count}} podešavanja",
+    "menu": {
+      "title": "Opcije",
+      "tabs": "Kategorije podešavanja",
+      "soon": "Uskoro",
+      "empty": "Podešavanja iz kategorije {{category}} stižu kasnije. Grafička podešavanja su spremna za istraživanje.",
+      "emptyAction": "Idi na Grafiku",
+      "ready": "Živi demo",
+      "planned": "Uskoro",
+      "open": "Otvori",
+      "prev": "Prethodni nivo: {{name}}",
+      "next": "Sledeći nivo: {{name}}",
+      "previewLabel": "Izabrano podešavanje",
+      "levels": "Nivoi",
+      "keyTabs": "Promeni karticu",
+      "keySelect": "Izaberi",
+      "keyChange": "Promeni nivo",
+      "keyOpen": "Otvori"
+    }
   },
   "settingPage": {
     "breadcrumb": "Putanja",
@@ -72,26 +86,36 @@
       "pixelsValue": "{{percent}}% od izvorne"
     }
   },
+  "categories": {
+    "graphics": "Grafika",
+    "audio": "Zvuk",
+    "gameplay": "Igranje"
+  },
   "settings": {
     "resolution": {
       "name": "Rezolucija i skala renderovanja",
-      "summary": "Koliko piksela igra iscrtava i zašto manje piksela znači više frejmova."
+      "summary": "Koliko piksela igra iscrtava i zašto manje piksela znači više frejmova.",
+      "levels": ["25%", "50%", "75%", "100%"]
     },
     "anti-aliasing": {
       "name": "Anti-aliasing",
-      "summary": "Uglađivanje nazubljenih ivica u obliku „stepenica” koje se javljaju na kosim linijama."
+      "summary": "Uglađivanje nazubljenih ivica u obliku „stepenica” koje se javljaju na kosim linijama.",
+      "levels": ["Isključeno", "2x", "4x", "8x"]
     },
     "texture-filtering": {
       "name": "Filtriranje tekstura",
-      "summary": "Kako površine ostaju oštre kada ih gledaš pod velikim uglom."
+      "summary": "Kako površine ostaju oštre kada ih gledaš pod velikim uglom.",
+      "levels": ["Bilinearno", "Trilinearno", "4x", "16x"]
     },
     "shadows": {
       "name": "Kvalitet senki",
-      "summary": "Rezolucija i mekoća senki, i njihova iznenađujuće visoka cena."
+      "summary": "Rezolucija i mekoća senki, i njihova iznenađujuće visoka cena.",
+      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
     },
     "bloom": {
       "name": "Bloom",
-      "summary": "Sjaj koji se razliva oko jakih svetala, kao kod pravog sočiva kamere."
+      "summary": "Sjaj koji se razliva oko jakih svetala, kao kod pravog sočiva kamere.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
     }
   }
 }

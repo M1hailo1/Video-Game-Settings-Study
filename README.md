@@ -98,7 +98,8 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 │   ├── demos/               One interactive scene per setting (+ a generic preview scene)
 │   ├── theory/              Theory text per setting and language (resolution.en.md, resolution.sr.md…)
 │   ├── pages/               One component per page (Home, Setting, Playground, 404)
-│   ├── components/          Reusable UI pieces (cards, theme toggle…)
+│   ├── components/          Reusable UI pieces (theme toggle, language switch…)
+│   │   ├── home/            The home page options menu (tabs, setting rows, preview pane)
 │   │   └── layout/          Header, footer and the shared page frame
 │   └── hooks/               Reusable logic (e.g. useTheme)
 ├── index.html               HTML shell
@@ -107,7 +108,8 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 
 ### How it fits together
 
-- **Settings registry:** every setting (its id, badge, category and status) is defined once in `src/settings/registry.js`. The home page grid and the `/settings/:id` pages are generated from that list, so adding a setting starts with one new entry there, plus its name and summary in each language file.
+- **Settings registry:** every setting (its id, badge, category and status) is defined once in `src/settings/registry.js`, together with the list of categories (Graphics, Audio, Gameplay). The home page menu and the `/settings/:id` pages are generated from it, so adding a setting starts with one new entry there, plus its name, summary and level names in each language file. A category with no settings yet still gets a tab, marked "Soon".
+- **Home page:** styled like the options screen of a game. Categories are tabs (switch with the Q / E keys, like the bumper buttons in console menus), each setting is a row with a `‹ value ›` picker, and the pane on the right shows the hovered or focused setting. Everything works with the keyboard: ↑ ↓ moves between rows, ← → changes the level and Enter opens the setting. The tabs follow the ARIA tabs pattern so screen readers announce them correctly.
 - **Translations:** components never contain text directly. They call `t('some.key')`, and the text comes from `src/i18n/locales/en.json` or `sr.json`. English is the default, and the chosen language is saved in `localStorage`. Serbian plural forms (1 podešavanje / 3 podešavanja / 5 podešavanja) are handled by i18next. To add a language, add a JSON file and one entry in `src/i18n/index.js`.
 - **Routing:** the site uses a _hash router_, so URLs look like `/#/settings/bloom`. GitHub Pages only serves real files, so a normal `/settings/bloom` URL would return a 404 on refresh. With the hash, the browser always loads `index.html` and React picks the page.
 - **Styling:** each component has its own [CSS Module](https://vite.dev/guide/features#css-modules) (`*.module.css`), so class names never clash. All colors come from CSS variables in `index.css`, and switching theme just changes the `data-theme` attribute on `<html>`.
