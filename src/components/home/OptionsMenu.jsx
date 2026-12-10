@@ -1,5 +1,6 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useNavigate } from 'react-router'
 import { categories, settings } from '../../settings/registry.js'
 import PreviewPane from './PreviewPane.jsx'
 import SettingRow from './SettingRow.jsx'
@@ -11,6 +12,9 @@ function wrap(index, length) {
 
 function OptionsMenu() {
   const { t } = useTranslation()
+  const navigate = useNavigate()
+  const menuRef = useRef(null)
+  const keyHandlerRef = useRef(null)
   const [categoryId, setCategoryId] = useState(categories[0].id)
   const [activeId, setActiveId] = useState(null)
   const [levels, setLevels] = useState({})
@@ -53,26 +57,61 @@ function OptionsMenu() {
     return () => clearInterval(timer)
   }, [autoId, autoCount])
 
-  // Q / E switch tabs, like the bumper buttons in console game menus
-  useEffect(() => {
-    function onKeyDown(event) {
-      if (event.ctrlKey || event.metaKey || event.altKey) return
-      if (event.target.closest?.('input, textarea, select, [contenteditable]')) return
-      const key = event.key.toLowerCase()
-      if (key !== 'q' && key !== 'e') return
-      setCategoryId((current) => {
-        const index = categories.findIndex((category) => category.id === current)
-        return categories[wrap(index + (key === 'e' ? 1 : -1), categories.length)].id
-      })
+  function moveRow(step) {
+    const index = items.findIndex((setting) => setting.id === active.id)
+    const next = items[wrap(index + step, items.length)].id
+    setActiveId(next)
+    // keep keyboard focus on the highlighted row if the user was tabbing through
+    if (menuRef.current.contains(document.activeElement)) {
+      document.getElementById(`row-${next}`)?.focus()
     }
-    window.addEventListener('keydown', onKeyDown)
-    return () => window.removeEventListener('keydown', onKeyDown)
+  }
+
+  function onKeyDown(event) {
+    if (event.ctrlKey || event.metaKey || event.altKey) return
+    const target = event.target
+    if (target.closest?.('input, textarea, select, [contenteditable]')) return
+
+    const key = event.key.toLowerCase()
+    // Q / E switch tabs from anywhere, like the bumper buttons in console game menus
+    if (key === 'q' || key === 'e') {
+      moveCategory(key === 'e' ? 1 : -1)
+      return
+    }
+
+    // the rest only when nothing else on the page has focus and the menu is on screen
+    const inMenu = menuRef.current.contains(target)
+    if (!inMenu && target !== document.body) return
+    if (target.closest?.('[role="tablist"]')) return
+    const { top, bottom } = menuRef.current.getBoundingClientRect()
+    if (bottom < 0 || top > window.innerHeight) return
+    if (!active) return
+
+    const actions = {
+      arrowup: () => moveRow(-1),
+      arrowdown: () => moveRow(1),
+      arrowleft: () => changeLevel(active.id, -1),
+      arrowright: () => changeLevel(active.id, 1),
+      // a focused link or button already reacts to Enter by itself
+      enter: () => !target.closest?.('a, button') && navigate(`/settings/${active.id}`),
+    }
+    if (!actions[key]) return
+    if (key !== 'enter') event.preventDefault()
+    actions[key]()
+  }
+
+  useEffect(() => {
+    keyHandlerRef.current = onKeyDown
+  })
+
+  useEffect(() => {
+    const listener = (event) => keyHandlerRef.current?.(event)
+    window.addEventListener('keydown', listener)
+    return () => window.removeEventListener('keydown', listener)
   }, [])
 
-  const categoryName = t(`categories.${categoryId}`)
-
   return (
-    <section className={styles.menu} aria-labelledby="menu-title">
+    <section ref={menuRef} className={styles.menu} aria-labelledby="menu-title">
       <div className={styles.topBar}>
         <h2 id="menu-title" className={styles.title}>
           {t('home.menu.title')}
@@ -107,7 +146,7 @@ function OptionsMenu() {
                   role="tab"
                   id={`tab-${category.id}`}
                   aria-selected={selected}
-                  aria-controls="menu-panel"
+                  aria-controls={`panel-${category.id}`}
                   tabIndex={selected ? 0 : -1}
                   className={styles.tab}
                   onClick={() => setCategoryId(category.id)}
@@ -130,50 +169,63 @@ function OptionsMenu() {
         </div>
       </div>
 
-      <div
-        id="menu-panel"
-        role="tabpanel"
-        aria-labelledby={`tab-${categoryId}`}
-        className={styles.body}
-      >
-        {items.length > 0 ? (
-          <>
-            <div className={styles.listWrap}>
-              <p className={styles.count}>
-                {categoryName} · {t('home.count', { count: items.length })}
-              </p>
-              <ul className={styles.list}>
-                {items.map((setting) => (
-                  <SettingRow
-                    key={setting.id}
-                    setting={setting}
-                    labels={getLabels(setting.id)}
-                    level={getLevel(setting.id)}
-                    active={setting.id === active.id}
-                    onActivate={() => setActiveId(setting.id)}
-                    onLevel={(step) => changeLevel(setting.id, step)}
-                  />
-                ))}
-              </ul>
-            </div>
-            <PreviewPane
-              setting={active}
-              labels={getLabels(active.id)}
-              level={getLevel(active.id)}
-            />
-          </>
-        ) : (
-          <div className={styles.empty}>
-            <p>{t('home.menu.empty', { category: categoryName })}</p>
-            <button
-              type="button"
-              className={styles.emptyButton}
-              onClick={() => setCategoryId(categories[0].id)}
+      {/* every panel sits in the same grid cell, so the menu keeps the height of the tallest one */}
+      <div className={styles.panels}>
+        {categories.map((category) => {
+          const categoryItems = settings.filter((setting) => setting.category === category.id)
+          const selected = category.id === categoryId
+          const categoryName = t(`categories.${category.id}`)
+          const shown = categoryItems.find((setting) => setting.id === activeId) ?? categoryItems[0]
+          return (
+            <div
+              key={category.id}
+              id={`panel-${category.id}`}
+              role="tabpanel"
+              aria-labelledby={`tab-${category.id}`}
+              className={`${styles.body} ${selected ? '' : styles.hiddenPanel}`}
+              inert={!selected}
             >
-              {t('home.menu.emptyAction')}
-            </button>
-          </div>
-        )}
+              {categoryItems.length > 0 ? (
+                <>
+                  <div className={styles.listWrap}>
+                    <p className={styles.count}>
+                      {categoryName} · {t('home.count', { count: categoryItems.length })}
+                    </p>
+                    <ul className={styles.list}>
+                      {categoryItems.map((setting) => (
+                        <SettingRow
+                          key={setting.id}
+                          setting={setting}
+                          labels={getLabels(setting.id)}
+                          level={getLevel(setting.id)}
+                          active={setting.id === shown.id}
+                          onActivate={() => setActiveId(setting.id)}
+                          onLevel={(step) => changeLevel(setting.id, step)}
+                        />
+                      ))}
+                    </ul>
+                  </div>
+                  <PreviewPane
+                    setting={shown}
+                    labels={getLabels(shown.id)}
+                    level={getLevel(shown.id)}
+                  />
+                </>
+              ) : (
+                <div className={styles.empty}>
+                  <p>{t('home.menu.empty', { category: categoryName })}</p>
+                  <button
+                    type="button"
+                    className={styles.emptyButton}
+                    onClick={() => setCategoryId(categories[0].id)}
+                  >
+                    {t('home.menu.emptyAction')}
+                  </button>
+                </div>
+              )}
+            </div>
+          )
+        })}
       </div>
 
       <div className={styles.keys} aria-hidden="true">

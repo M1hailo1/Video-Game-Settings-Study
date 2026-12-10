@@ -2,37 +2,17 @@ import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
 import styles from './OptionsMenu.module.css'
 
-function focusSibling(row, step) {
-  const rows = [...row.parentElement.children]
-  const next = rows[rows.indexOf(row) + step]
-  next?.querySelector('a')?.focus()
-}
-
 function SettingRow({ setting, labels, level, active, onActivate, onLevel }) {
   const { t } = useTranslation()
   const name = t(`settings.${setting.id}.name`)
-
-  function onKeyDown(event) {
-    const row = event.currentTarget
-    const actions = {
-      ArrowLeft: () => onLevel(-1),
-      ArrowRight: () => onLevel(1),
-      ArrowUp: () => focusSibling(row, -1),
-      ArrowDown: () => focusSibling(row, 1),
-    }
-    if (!actions[event.key]) return
-    event.preventDefault()
-    actions[event.key]()
-  }
 
   return (
     <li
       className={`${styles.row} ${active ? styles.active : ''}`}
       onPointerEnter={onActivate}
       onFocus={onActivate}
-      onKeyDown={onKeyDown}
     >
-      <Link to={`/settings/${setting.id}`} className={styles.rowLink}>
+      <Link to={`/settings/${setting.id}`} id={`row-${setting.id}`} className={styles.rowLink}>
         <span className={styles.badge}>{setting.badge}</span>
         <span className={styles.rowName}>{name}</span>
         {setting.status === 'planned' && (
@@ -40,7 +20,7 @@ function SettingRow({ setting, labels, level, active, onActivate, onLevel }) {
         )}
       </Link>
 
-      {/* arrow buttons are for the mouse, the keyboard uses ← → on the row */}
+      {/* arrow buttons are for the mouse, the keyboard uses ← → */}
       <div className={styles.picker}>
         <button
           type="button"

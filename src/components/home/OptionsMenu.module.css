@@ -104,10 +104,19 @@
   color: var(--color-text-muted);
 }
 
+.panels {
+  display: grid;
+}
+
 .body {
+  grid-area: 1 / 1;
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
   min-height: 440px;
+}
+
+.hiddenPanel {
+  visibility: hidden;
 }
 
 .listWrap {
@@ -353,6 +362,8 @@
 }
 
 .previewSummary {
+  /* fixed room for the longest summary, so hovering rows never changes the menu height */
+  min-height: 4.8em;
   color: var(--color-text-muted);
 }
 
