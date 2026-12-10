@@ -1,53 +1,108 @@
-.page {
-  --content-width: var(--wide-width);
-}
-
-/* exactly one screen tall, the viewer takes whatever height is left */
+/* exactly one screen tall, edge to edge like the home menu; the viewer takes what is left */
 .screen {
   display: flex;
   flex-direction: column;
   height: 100svh;
   min-height: 560px;
-  padding-bottom: 20px;
+  background: var(--color-surface);
 }
 
-.breadcrumb {
+.topBar,
+.bottomBar {
   display: flex;
-  gap: 8px;
-  padding-top: 16px;
-  font-size: 0.9rem;
-  color: var(--color-text-muted);
+  align-items: center;
+  gap: 24px;
+  padding: 0 24px;
+  background: var(--color-surface-2);
 }
 
-.breadcrumb a {
+.topBar {
+  min-height: 58px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.back {
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
   color: var(--color-text-muted);
   text-decoration: none;
 }
 
-.breadcrumb a:hover {
+.back:hover {
   color: var(--color-accent);
 }
 
-.header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  column-gap: 20px;
-  padding-block: 2px 14px;
-}
-
-.header h1 {
-  font-size: 1.75rem;
-  letter-spacing: -0.02em;
+.title {
+  flex-shrink: 0;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
 }
 
 .summary {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   color: var(--color-text-muted);
 }
 
+.bottomBar {
+  padding-block: 8px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.more {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px 4px 8px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.more:hover {
+  filter: brightness(1.15);
+}
+
+.moreArrow {
+  display: inline-block;
+  animation: nudge 1.6s ease-in-out infinite;
+}
+
+/* a small hop now and then, so it reads as "there is more below" */
+@keyframes nudge {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moreArrow {
+    animation: none;
+  }
+}
+
+.hint {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
 .theory {
-  margin-block: 40px 32px;
-  max-width: 800px;
+  max-width: 848px;
+  margin-inline: 0;
+  padding-block: 48px 64px;
 }
 
 .theory h2 {

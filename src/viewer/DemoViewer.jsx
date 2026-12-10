@@ -95,8 +95,6 @@ function DemoViewer({
           </button>
         </div>
 
-        <p className={styles.hint}>{t('viewer.hint')}</p>
-
         {showCompare && (
           <>
             <CompareDivider value={split} onChange={setSplit} />

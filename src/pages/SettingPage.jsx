@@ -9,6 +9,12 @@ import styles from './SettingPage.module.css'
 
 const Theory = lazy(() => import('../theory/Theory.jsx'))
 
+// a normal #theory link would clash with the hash router, so scroll by hand
+function scrollToTheory() {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  document.getElementById('theory').scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' })
+}
+
 function SettingPage() {
   const { t } = useTranslation()
   const { settingId } = useParams()
@@ -20,25 +26,36 @@ function SettingPage() {
   const Demo = demos[setting.id] ?? PreviewDemo
 
   return (
-    <div className={`container ${styles.page}`}>
+    <div className={styles.page}>
       <div className={styles.screen}>
-        <nav className={styles.breadcrumb} aria-label={t('settingPage.breadcrumb')}>
-          <Link to="/">{t('nav.settings')}</Link>
-          <span aria-hidden="true">/</span>
-          <span>{name}</span>
-        </nav>
-
-        <header className={styles.header}>
-          <h1>{name}</h1>
+        <header className={styles.topBar}>
+          <Link to="/" className={styles.back}>
+            <span aria-hidden="true">←</span> {t('nav.settings')}
+          </Link>
+          <h1 className={styles.title}>{name}</h1>
           <p className={styles.summary}>{t(`settings.${setting.id}.summary`)}</p>
         </header>
 
         <Suspense fallback={<ViewerSkeleton />}>
           <Demo />
         </Suspense>
+
+        <div className={styles.bottomBar}>
+          <button type="button" className={styles.more} onClick={scrollToTheory}>
+            <span className={styles.moreArrow} aria-hidden="true">
+              ↓
+            </span>
+            {t('settingPage.readMore')}
+          </button>
+          <p className={styles.hint}>{t('viewer.hint')}</p>
+        </div>
       </div>
 
-      <section className={styles.theory} aria-labelledby="theory-heading">
+      <section
+        id="theory"
+        className={`container ${styles.theory}`}
+        aria-labelledby="theory-heading"
+      >
         <h2 id="theory-heading">{t('settingPage.theoryHeading')}</h2>
         <Suspense fallback={null}>
           <Theory id={setting.id} />
