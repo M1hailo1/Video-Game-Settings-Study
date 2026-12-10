@@ -16,9 +16,8 @@
     "source": "Source on GitHub"
   },
   "home": {
-    "eyebrow": "Interactive guide",
     "title": "What does that setting <hl>actually</hl> do?",
-    "lead": "Anti-aliasing, anisotropic filtering, bloom… Every game's options menu is full of them. Pick a setting, change it in a live 3D scene, see the difference, and learn how it works.",
+    "lead": "Pick a setting, change it in a live 3D scene and see the difference for yourself.",
     "count_one": "{{count}} setting",
     "count_other": "{{count}} settings",
     "menu": {

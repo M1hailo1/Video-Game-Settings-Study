@@ -6,9 +6,8 @@ function HomePage() {
   const { t } = useTranslation()
 
   return (
-    <div className="container">
+    <div className={`container ${styles.page}`}>
       <section className={styles.hero}>
-        <p className={styles.eyebrow}>{t('home.eyebrow')}</p>
         <h1 className={styles.title}>
           <Trans i18nKey="home.title" components={{ hl: <span className={styles.highlight} /> }} />
         </h1>

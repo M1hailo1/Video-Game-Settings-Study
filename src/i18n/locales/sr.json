@@ -16,9 +16,8 @@
     "source": "Izvorni kod na GitHub-u"
   },
   "home": {
-    "eyebrow": "Interaktivni vodič",
     "title": "Šta to podešavanje <hl>zapravo</hl> radi?",
-    "lead": "Anti-aliasing, anizotropno filtriranje, bloom… Meni sa opcijama svake igre je pun ovakvih stvari. Izaberi podešavanje, menjaj ga u živoj 3D sceni, uoči razliku i saznaj kako radi.",
+    "lead": "Izaberi podešavanje, menjaj ga u živoj 3D sceni i sam uoči razliku.",
     "count_one": "{{count}} podešavanje",
     "count_few": "{{count}} podešavanja",
     "count_other": "{{count}} podešavanja",

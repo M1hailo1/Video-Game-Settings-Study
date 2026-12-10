@@ -1,21 +1,25 @@
-.hero {
-  padding-block: 56px 36px;
-  max-width: 880px;
+.page {
+  --content-width: var(--wide-width);
+  display: flex;
+  flex-direction: column;
+  height: calc(100svh - var(--header-height));
+  min-height: 640px;
+  padding-bottom: 20px;
 }
 
-.eyebrow {
-  color: var(--color-accent);
-  font-weight: 600;
-  font-size: 0.85rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  margin-bottom: 12px;
+/* kept small on purpose: the menu is the main thing on this page */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 20px;
+  row-gap: 4px;
+  padding-block: 20px 16px;
 }
 
 .title {
-  font-size: clamp(2.2rem, 4vw, 3.2rem);
-  letter-spacing: -0.02em;
-  margin-bottom: 20px;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
 }
 
 .highlight {
@@ -23,6 +27,5 @@
 }
 
 .lead {
-  font-size: 1.15rem;
   color: var(--color-text-muted);
 }
