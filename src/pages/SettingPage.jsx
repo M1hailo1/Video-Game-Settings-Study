@@ -20,21 +20,23 @@ function SettingPage() {
   const Demo = demos[setting.id] ?? PreviewDemo
 
   return (
-    <div className="container">
-      <nav className={styles.breadcrumb} aria-label={t('settingPage.breadcrumb')}>
-        <Link to="/">{t('nav.settings')}</Link>
-        <span aria-hidden="true">/</span>
-        <span>{name}</span>
-      </nav>
+    <div className={`container ${styles.page}`}>
+      <div className={styles.screen}>
+        <nav className={styles.breadcrumb} aria-label={t('settingPage.breadcrumb')}>
+          <Link to="/">{t('nav.settings')}</Link>
+          <span aria-hidden="true">/</span>
+          <span>{name}</span>
+        </nav>
 
-      <header className={styles.header}>
-        <h1>{name}</h1>
-        <p className={styles.summary}>{t(`settings.${setting.id}.summary`)}</p>
-      </header>
+        <header className={styles.header}>
+          <h1>{name}</h1>
+          <p className={styles.summary}>{t(`settings.${setting.id}.summary`)}</p>
+        </header>
 
-      <Suspense fallback={<ViewerSkeleton />}>
-        <Demo />
-      </Suspense>
+        <Suspense fallback={<ViewerSkeleton />}>
+          <Demo />
+        </Suspense>
+      </div>
 
       <section className={styles.theory} aria-labelledby="theory-heading">
         <h2 id="theory-heading">{t('settingPage.theoryHeading')}</h2>

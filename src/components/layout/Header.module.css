@@ -9,6 +9,7 @@
 }
 
 .inner {
+  --content-width: var(--wide-width);
   display: flex;
   align-items: center;
   gap: 32px;
