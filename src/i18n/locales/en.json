@@ -86,9 +86,13 @@
     }
   },
   "categories": {
+    "display": "Display",
     "graphics": "Graphics",
+    "effects": "Effects",
     "audio": "Audio",
-    "gameplay": "Gameplay"
+    "controls": "Controls",
+    "gameplay": "Gameplay",
+    "accessibility": "Accessibility"
   },
   "settings": {
     "resolution": {
@@ -96,10 +100,50 @@
       "summary": "How many pixels the game draws, and why fewer pixels means more frames.",
       "levels": ["25%", "50%", "75%", "100%"]
     },
+    "display-mode": {
+      "name": "Display Mode",
+      "summary": "Fullscreen, borderless or windowed, and why it can change input lag.",
+      "levels": ["Windowed", "Borderless", "Fullscreen"]
+    },
+    "vsync": {
+      "name": "V-Sync",
+      "summary": "Stopping screen tearing by waiting for the monitor, at the cost of input lag.",
+      "levels": ["Off", "On", "Adaptive"]
+    },
+    "frame-rate-limit": {
+      "name": "Frame Rate Limit",
+      "summary": "Capping the FPS for steadier frames, less heat and less fan noise.",
+      "levels": ["30", "60", "144", "Unlimited"]
+    },
+    "brightness": {
+      "name": "Brightness & Gamma",
+      "summary": "Why games ask you to make a logo \"barely visible\" on first launch.",
+      "levels": ["Dark", "Default", "Bright"]
+    },
+    "hdr": {
+      "name": "HDR",
+      "summary": "Brighter highlights and richer colors, if your screen can really show them.",
+      "levels": ["Off", "On"]
+    },
     "anti-aliasing": {
       "name": "Anti-Aliasing",
       "summary": "Smoothing the jagged \"staircase\" edges that appear on diagonal lines.",
       "levels": ["Off", "2x", "4x", "8x"]
+    },
+    "upscaling": {
+      "name": "Upscaling (DLSS / FSR / XeSS)",
+      "summary": "Drawing fewer pixels and rebuilding the rest, for a big FPS boost.",
+      "levels": ["Off", "Quality", "Balanced", "Performance"]
+    },
+    "frame-generation": {
+      "name": "Frame Generation",
+      "summary": "Inventing extra frames between real ones: smoother motion, but not a faster response.",
+      "levels": ["Off", "On"]
+    },
+    "texture-quality": {
+      "name": "Texture Quality",
+      "summary": "The resolution of surface images, and why it depends on video memory, not GPU speed.",
+      "levels": ["Low", "Medium", "High", "Ultra"]
     },
     "texture-filtering": {
       "name": "Texture Filtering",
@@ -111,10 +155,165 @@
       "summary": "The resolution and softness of shadows, and their surprising cost.",
       "levels": ["Low", "Medium", "High", "Ultra"]
     },
+    "ambient-occlusion": {
+      "name": "Ambient Occlusion",
+      "summary": "Soft contact shadows in corners and creases that make objects feel grounded.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "reflections": {
+      "name": "Reflections",
+      "summary": "How mirrors, water and shiny floors reflect the world, and where cheap tricks fail.",
+      "levels": ["Low", "Medium", "High"]
+    },
+    "global-illumination": {
+      "name": "Global Illumination",
+      "summary": "Light bouncing off surfaces to brighten and tint everything around them.",
+      "levels": ["Low", "Medium", "High"]
+    },
+    "ray-tracing": {
+      "name": "Ray Tracing",
+      "summary": "Simulating real rays of light for lifelike lighting, at a huge cost.",
+      "levels": ["Off", "Low", "High", "Path tracing"]
+    },
+    "draw-distance": {
+      "name": "Draw Distance & Level of Detail",
+      "summary": "How far away things appear, and how much simpler they get in the distance.",
+      "levels": ["Low", "Medium", "High", "Ultra"]
+    },
+    "volumetrics": {
+      "name": "Volumetric Fog & Lighting",
+      "summary": "Visible light shafts and fog, like sunbeams in a dusty room.",
+      "levels": ["Off", "Low", "High"]
+    },
     "bloom": {
       "name": "Bloom",
       "summary": "The glow that bleeds around bright lights, imitating a real camera lens.",
       "levels": ["Off", "Low", "High"]
+    },
+    "motion-blur": {
+      "name": "Motion Blur",
+      "summary": "Smearing fast movement to look like film: loved by some, turned off by many.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "depth-of-field": {
+      "name": "Depth of Field",
+      "summary": "Blurring what is out of focus, like a real camera lens.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "lens-flare": {
+      "name": "Lens Flare",
+      "summary": "The streaks and rings that appear when you look toward a bright light.",
+      "levels": ["Off", "On"]
+    },
+    "chromatic-aberration": {
+      "name": "Chromatic Aberration",
+      "summary": "Color fringes near the screen edges, copying a cheap lens on purpose.",
+      "levels": ["Off", "On"]
+    },
+    "film-grain": {
+      "name": "Film Grain",
+      "summary": "Moving noise over the image for a cinematic look.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "vignette": {
+      "name": "Vignette",
+      "summary": "Darkened screen corners that pull your eye to the center.",
+      "levels": ["Off", "On"]
+    },
+    "sharpening": {
+      "name": "Sharpening",
+      "summary": "Bringing back detail that anti-aliasing or upscaling blurred away.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "volume-mix": {
+      "name": "Volume Mix",
+      "summary": "Master, music, effects and dialogue sliders, and how to balance them.",
+      "levels": ["Balanced", "Music", "Dialogue"]
+    },
+    "speaker-setup": {
+      "name": "Speaker Setup",
+      "summary": "Headphones, stereo or surround: matching the sound to what you actually use.",
+      "levels": ["Headphones", "Stereo", "5.1", "7.1"]
+    },
+    "spatial-audio": {
+      "name": "Spatial Audio",
+      "summary": "Hearing where sounds come from, even above and behind you, on ordinary headphones.",
+      "levels": ["Off", "On"]
+    },
+    "dynamic-range": {
+      "name": "Dynamic Range",
+      "summary": "Why explosions are deafening and whispers too quiet, and what \"night mode\" does.",
+      "levels": ["Wide", "Medium", "Night"]
+    },
+    "mouse-sensitivity": {
+      "name": "Mouse Sensitivity",
+      "summary": "How far the camera turns when you move the mouse, and what DPI has to do with it.",
+      "levels": ["Low", "Medium", "High"]
+    },
+    "mouse-acceleration": {
+      "name": "Mouse Acceleration",
+      "summary": "Why fast flicks turning further than slow ones ruins muscle memory.",
+      "levels": ["Off", "On"]
+    },
+    "invert-y": {
+      "name": "Invert Y-Axis",
+      "summary": "Pushing up to look down: the flight-sim habit some players swear by.",
+      "levels": ["Off", "On"]
+    },
+    "deadzone": {
+      "name": "Stick Dead Zone",
+      "summary": "Ignoring tiny stick movements so the camera does not drift on its own.",
+      "levels": ["Small", "Medium", "Large"]
+    },
+    "aim-assist": {
+      "name": "Aim Assist",
+      "summary": "How games quietly help controller players hit their targets.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "vibration": {
+      "name": "Vibration",
+      "summary": "Rumble and haptic feedback: feeling the game in your hands.",
+      "levels": ["Off", "Low", "High"]
+    },
+    "field-of-view": {
+      "name": "Field of View",
+      "summary": "How much of the world fits on screen, and why a narrow view can cause motion sickness.",
+      "levels": ["70°", "90°", "110°"]
+    },
+    "camera-shake": {
+      "name": "Camera Shake & Head Bob",
+      "summary": "Shaking and bobbing that add impact but can make you dizzy.",
+      "levels": ["Off", "Low", "Full"]
+    },
+    "hud": {
+      "name": "HUD",
+      "summary": "Health bars, minimap and markers drawn over the game, and when less is more.",
+      "levels": ["Off", "Minimal", "Full"]
+    },
+    "difficulty": {
+      "name": "Difficulty",
+      "summary": "What actually changes behind Easy, Normal and Hard.",
+      "levels": ["Easy", "Normal", "Hard"]
+    },
+    "subtitles": {
+      "name": "Subtitles",
+      "summary": "Size, background and speaker names: what makes subtitles actually readable.",
+      "levels": ["Off", "On", "Large"]
+    },
+    "colorblind-mode": {
+      "name": "Colorblind Mode",
+      "summary": "Filters and color swaps that keep important colors easy to tell apart.",
+      "levels": ["Off", "Protanopia", "Deuteranopia", "Tritanopia"]
+    },
+    "ui-scale": {
+      "name": "UI & Text Size",
+      "summary": "Making menus and text bigger, especially on a TV across the room.",
+      "levels": ["Small", "Default", "Large"]
+    },
+    "hold-toggle": {
+      "name": "Hold or Toggle",
+      "summary": "Whether aiming, sprinting and crouching need a held button or a single press.",
+      "levels": ["Hold", "Toggle"]
     }
   }
 }

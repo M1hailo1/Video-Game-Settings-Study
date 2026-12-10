@@ -15,9 +15,7 @@ function SettingRow({ setting, labels, level, active, onActivate, onLevel }) {
       <Link to={`/settings/${setting.id}`} id={`row-${setting.id}`} className={styles.rowLink}>
         <span className={styles.badge}>{setting.badge}</span>
         <span className={styles.rowName}>{name}</span>
-        {setting.status === 'planned' && (
-          <span className={styles.planned}>{t('home.menu.planned')}</span>
-        )}
+        {setting.status === 'ready' && <span className={styles.live}>{t('home.menu.ready')}</span>}
       </Link>
 
       {/* arrow buttons are for the mouse, the keyboard uses ← → */}

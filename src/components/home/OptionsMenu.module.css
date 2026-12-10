@@ -24,6 +24,7 @@
 }
 
 .tabsWrap {
+  min-width: 0;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -55,10 +56,15 @@
 }
 
 .tabs {
+  position: relative;
   display: flex;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
 }
 
 .tab {
+  flex-shrink: 0;
   position: relative;
   display: flex;
   align-items: center;
@@ -142,7 +148,7 @@
   align-items: center;
   gap: 16px;
   padding: 0 24px;
-  height: 64px;
+  height: 52px;
   transition: background 0.15s;
 }
 
@@ -221,10 +227,23 @@
   text-overflow: ellipsis;
 }
 
-.planned {
+.live {
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font-size: 0.7rem;
-  color: var(--color-text-muted);
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.live::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 0 6px var(--color-accent);
 }
 
 .picker {
@@ -265,7 +284,7 @@
   flex-direction: column;
   align-items: center;
   gap: 5px;
-  width: 104px;
+  width: 120px;
   font-family: var(--font-mono);
   font-size: 0.85rem;
   font-weight: 600;
@@ -453,4 +472,10 @@
 
 .keys kbd:last-of-type {
   margin-right: 4px;
+}
+
+@media (max-width: 1100px) {
+  .title {
+    display: none;
+  }
 }

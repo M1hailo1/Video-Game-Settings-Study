@@ -87,9 +87,13 @@
     }
   },
   "categories": {
+    "display": "Ekran",
     "graphics": "Grafika",
+    "effects": "Efekti",
     "audio": "Zvuk",
-    "gameplay": "Igranje"
+    "controls": "Kontrole",
+    "gameplay": "Igranje",
+    "accessibility": "Pristupačnost"
   },
   "settings": {
     "resolution": {
@@ -97,10 +101,50 @@
       "summary": "Koliko piksela igra iscrtava i zašto manje piksela znači više frejmova.",
       "levels": ["25%", "50%", "75%", "100%"]
     },
+    "display-mode": {
+      "name": "Režim prikaza",
+      "summary": "Ceo ekran, bez okvira ili u prozoru, i zašto to može da utiče na kašnjenje unosa.",
+      "levels": ["Prozor", "Bez okvira", "Ceo ekran"]
+    },
+    "vsync": {
+      "name": "V-Sync",
+      "summary": "Uklanjanje kidanja slike čekanjem na monitor, po cenu kašnjenja unosa.",
+      "levels": ["Isključeno", "Uključeno", "Adaptivno"]
+    },
+    "frame-rate-limit": {
+      "name": "Ograničenje FPS-a",
+      "summary": "Ograničavanje FPS-a radi ravnomernijih frejmova, manje toplote i buke ventilatora.",
+      "levels": ["30", "60", "144", "Bez limita"]
+    },
+    "brightness": {
+      "name": "Osvetljenost i gama",
+      "summary": "Zašto te igre pri prvom pokretanju traže da logo bude „jedva vidljiv”.",
+      "levels": ["Tamno", "Podrazumevano", "Svetlo"]
+    },
+    "hdr": {
+      "name": "HDR",
+      "summary": "Svetlija svetla i bogatije boje, ako tvoj ekran zaista može da ih prikaže.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
     "anti-aliasing": {
       "name": "Anti-aliasing",
       "summary": "Uglađivanje nazubljenih ivica u obliku „stepenica” koje se javljaju na kosim linijama.",
       "levels": ["Isključeno", "2x", "4x", "8x"]
+    },
+    "upscaling": {
+      "name": "Upscaling (DLSS / FSR / XeSS)",
+      "summary": "Crtanje manje piksela i rekonstrukcija ostatka, za veliki skok FPS-a.",
+      "levels": ["Isključeno", "Kvalitet", "Balans", "Performanse"]
+    },
+    "frame-generation": {
+      "name": "Generisanje frejmova",
+      "summary": "Izmišljanje dodatnih frejmova između pravih: glatkiji pokret, ali ne i brži odziv.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "texture-quality": {
+      "name": "Kvalitet tekstura",
+      "summary": "Rezolucija slika na površinama i zašto zavisi od video memorije, a ne od brzine grafičke.",
+      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
     },
     "texture-filtering": {
       "name": "Filtriranje tekstura",
@@ -112,10 +156,165 @@
       "summary": "Rezolucija i mekoća senki, i njihova iznenađujuće visoka cena.",
       "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
     },
+    "ambient-occlusion": {
+      "name": "Ambijentalna okluzija",
+      "summary": "Meke senke u uglovima i pregibima zbog kojih objekti deluju kao da stoje na tlu.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "reflections": {
+      "name": "Refleksije",
+      "summary": "Kako ogledala, voda i sjajni podovi odražavaju svet i gde jeftini trikovi zakazuju.",
+      "levels": ["Nisko", "Srednje", "Visoko"]
+    },
+    "global-illumination": {
+      "name": "Globalno osvetljenje",
+      "summary": "Svetlost koja se odbija od površina i osvetljava i boji sve oko njih.",
+      "levels": ["Nisko", "Srednje", "Visoko"]
+    },
+    "ray-tracing": {
+      "name": "Ray tracing",
+      "summary": "Simulacija pravih zraka svetlosti za verno osvetljenje, po ogromnoj ceni.",
+      "levels": ["Isključeno", "Nisko", "Visoko", "Path tracing"]
+    },
+    "draw-distance": {
+      "name": "Daljina prikaza i nivo detalja",
+      "summary": "Koliko daleko se stvari vide i koliko se pojednostave u daljini.",
+      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
+    },
+    "volumetrics": {
+      "name": "Volumetrijska magla i svetlo",
+      "summary": "Vidljivi snopovi svetlosti i magla, kao sunčevi zraci u prašnjavoj sobi.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
     "bloom": {
       "name": "Bloom",
       "summary": "Sjaj koji se razliva oko jakih svetala, kao kod pravog sočiva kamere.",
       "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "motion-blur": {
+      "name": "Zamućenje pokreta",
+      "summary": "Razmazivanje brzog pokreta da liči na film: neki ga vole, mnogi ga isključe.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "depth-of-field": {
+      "name": "Dubinska oštrina",
+      "summary": "Zamućivanje onoga što nije u fokusu, kao kod pravog objektiva.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "lens-flare": {
+      "name": "Odsjaj sočiva",
+      "summary": "Pruge i krugovi koji se pojave kad pogledaš ka jakom svetlu.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "chromatic-aberration": {
+      "name": "Hromatska aberacija",
+      "summary": "Obojene ivice na krajevima ekrana, namerna imitacija jeftinog sočiva.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "film-grain": {
+      "name": "Filmsko zrno",
+      "summary": "Pokretni šum preko slike za filmski izgled.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "vignette": {
+      "name": "Vinjeta",
+      "summary": "Zatamnjeni uglovi ekrana koji vuku pogled ka centru.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "sharpening": {
+      "name": "Izoštravanje",
+      "summary": "Vraćanje detalja koje su anti-aliasing ili upscaling zamutili.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "volume-mix": {
+      "name": "Jačina zvuka",
+      "summary": "Klizači za ukupni zvuk, muziku, efekte i dijalog, i kako da ih uskladiš.",
+      "levels": ["Balansirano", "Muzika", "Dijalog"]
+    },
+    "speaker-setup": {
+      "name": "Podešavanje zvučnika",
+      "summary": "Slušalice, stereo ili surround: kako da zvuk odgovara opremi koju koristiš.",
+      "levels": ["Slušalice", "Stereo", "5.1", "7.1"]
+    },
+    "spatial-audio": {
+      "name": "Prostorni zvuk",
+      "summary": "Čuješ odakle zvuk dolazi, čak i iznad i iza tebe, na običnim slušalicama.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "dynamic-range": {
+      "name": "Dinamički opseg",
+      "summary": "Zašto su eksplozije zaglušujuće a šapat pretih, i šta radi „noćni režim”.",
+      "levels": ["Širok", "Srednji", "Noćni"]
+    },
+    "mouse-sensitivity": {
+      "name": "Osetljivost miša",
+      "summary": "Koliko se kamera okrene kad pomeriš miš i kakve veze ima DPI.",
+      "levels": ["Nisko", "Srednje", "Visoko"]
+    },
+    "mouse-acceleration": {
+      "name": "Ubrzanje miša",
+      "summary": "Zašto brzi pokreti koji okreću više od sporih kvare mišićnu memoriju.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "invert-y": {
+      "name": "Obrnuta Y osa",
+      "summary": "Gurneš gore da bi pogledao dole: navika iz simulatora letenja koju neki igrači obožavaju.",
+      "levels": ["Isključeno", "Uključeno"]
+    },
+    "deadzone": {
+      "name": "Mrtva zona palice",
+      "summary": "Ignorisanje sitnih pomeraja palice da kamera ne bi sama klizila.",
+      "levels": ["Mala", "Srednja", "Velika"]
+    },
+    "aim-assist": {
+      "name": "Pomoć pri nišanjenju",
+      "summary": "Kako igre tiho pomažu igračima sa kontrolerom da pogode metu.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "vibration": {
+      "name": "Vibracija",
+      "summary": "Vibracija i haptički odziv: kad igru osetiš u rukama.",
+      "levels": ["Isključeno", "Nisko", "Visoko"]
+    },
+    "field-of-view": {
+      "name": "Vidno polje",
+      "summary": "Koliko sveta stane na ekran i zašto usko vidno polje može da izazove mučninu.",
+      "levels": ["70°", "90°", "110°"]
+    },
+    "camera-shake": {
+      "name": "Drmanje kamere i ljuljanje",
+      "summary": "Drmanje i ljuljanje koje pojačava utisak, ali može da izazove vrtoglavicu.",
+      "levels": ["Isključeno", "Nisko", "Puno"]
+    },
+    "hud": {
+      "name": "HUD",
+      "summary": "Trake zdravlja, mini-mapa i oznake preko igre, i kada je manje više.",
+      "levels": ["Isključeno", "Minimalno", "Puno"]
+    },
+    "difficulty": {
+      "name": "Težina",
+      "summary": "Šta se zapravo menja iza Lako, Normalno i Teško.",
+      "levels": ["Lako", "Normalno", "Teško"]
+    },
+    "subtitles": {
+      "name": "Titlovi",
+      "summary": "Veličina, pozadina i imena govornika: šta titlove čini zaista čitljivim.",
+      "levels": ["Isključeno", "Uključeno", "Veliki"]
+    },
+    "colorblind-mode": {
+      "name": "Režim za daltoniste",
+      "summary": "Filteri i zamene boja da se bitne boje lako razlikuju.",
+      "levels": ["Isključeno", "Protanopija", "Deuteranopija", "Tritanopija"]
+    },
+    "ui-scale": {
+      "name": "Veličina interfejsa i teksta",
+      "summary": "Uvećavanje menija i teksta, posebno na televizoru preko puta sobe.",
+      "levels": ["Malo", "Podrazumevano", "Veliko"]
+    },
+    "hold-toggle": {
+      "name": "Drži ili pritisni",
+      "summary": "Da li nišanjenje, trčanje i čučanje traže držanje dugmeta ili jedan pritisak.",
+      "levels": ["Drži", "Pritisni"]
     }
   }
 }

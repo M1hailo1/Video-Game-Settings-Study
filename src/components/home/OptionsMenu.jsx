@@ -22,7 +22,6 @@ function OptionsMenu() {
 
   const items = settings.filter((setting) => setting.category === categoryId)
   const active = items.find((setting) => setting.id === activeId) ?? items[0]
-  const categoryIndex = categories.findIndex((category) => category.id === categoryId)
 
   const getLabels = (id) => t(`settings.${id}.levels`, { returnObjects: true })
   const getLevel = (id) => {
@@ -36,11 +35,20 @@ function OptionsMenu() {
     setLevels((current) => ({ ...current, [id]: wrap(getLevel(id) + step, count) }))
   }
 
-  function moveCategory(step, focus = false) {
-    const next = categories[wrap(categoryIndex + step, categories.length)].id
-    setCategoryId(next)
-    if (focus) document.getElementById(`tab-${next}`)?.focus()
+  function moveCategory(step) {
+    setCategoryId((current) => {
+      const index = categories.findIndex((category) => category.id === current)
+      return categories[wrap(index + step, categories.length)].id
+    })
   }
+
+  // keep the chosen tab in view when the tab row scrolls, without scrolling the page
+  useEffect(() => {
+    const tab = document.getElementById(`tab-${categoryId}`)
+    const row = tab.parentElement
+    row.scrollTo({ left: tab.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2 })
+    if (row.contains(document.activeElement)) tab.focus()
+  }, [categoryId])
 
   // the selected setting shows off its levels by itself until the user picks one
   const autoId = active && !(active.id in levels) ? active.id : null
@@ -132,8 +140,8 @@ function OptionsMenu() {
             role="tablist"
             aria-label={t('home.menu.tabs')}
             onKeyDown={(event) => {
-              if (event.key === 'ArrowRight') moveCategory(1, true)
-              if (event.key === 'ArrowLeft') moveCategory(-1, true)
+              if (event.key === 'ArrowRight') moveCategory(1)
+              if (event.key === 'ArrowLeft') moveCategory(-1)
             }}
           >
             {categories.map((category) => {

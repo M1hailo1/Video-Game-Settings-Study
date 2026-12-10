@@ -1,6 +1,6 @@
 # Settings Lab
 
-**Learn what every video game graphics setting actually does, by trying it yourself.**
+**Learn what every video game setting actually does, by trying it yourself.**
 
 **Live site: [m1hailo1.github.io/Video-Game-Settings-Study](https://m1hailo1.github.io/Video-Game-Settings-Study/)**
 
@@ -27,17 +27,17 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 
 ## Settings covered
 
-The first release focuses on **graphics settings**.
+The site covers the settings found in the options menu of most PC and console games, grouped the same way games group them. Each one gets its own page with an interactive demo and an explanation.
 
-| Setting                                                                | Status  |
-| ---------------------------------------------------------------------- | ------- |
-| Resolution / render scale                                              | Done    |
-| Anti-aliasing (FXAA, SMAA, MSAA)                                       | Planned |
-| Texture filtering (bilinear → 16x AF)                                  | Planned |
-| Shadow quality                                                         | Planned |
-| Bloom                                                                  | Planned |
-| Ambient occlusion, depth of field, motion blur, fog, LOD, reflections… | Later   |
-| Upscalers (DLSS / FSR), ray tracing                                    | Later   |
+- **Display** (6): Resolution & Render Scale ✅, Display Mode, V-Sync, Frame Rate Limit, Brightness & Gamma, HDR
+- **Graphics** (12): Anti-Aliasing, Upscaling (DLSS / FSR / XeSS), Frame Generation, Texture Quality, Texture Filtering, Shadow Quality, Ambient Occlusion, Reflections, Global Illumination, Ray Tracing, Draw Distance & Level of Detail, Volumetric Fog & Lighting
+- **Effects** (8): Bloom, Motion Blur, Depth of Field, Lens Flare, Chromatic Aberration, Film Grain, Vignette, Sharpening
+- **Audio** (4): Volume Mix, Speaker Setup, Spatial Audio, Dynamic Range
+- **Controls** (6): Mouse Sensitivity, Mouse Acceleration, Invert Y-Axis, Stick Dead Zone, Aim Assist, Vibration
+- **Gameplay** (4): Field of View, Camera Shake & Head Bob, HUD, Difficulty
+- **Accessibility** (4): Subtitles, Colorblind Mode, UI & Text Size, Hold or Toggle
+
+✅ = finished (demo and theory). The others are listed in the menu and will be built one by one.
 
 ## Tech stack
 
@@ -108,7 +108,7 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 
 ### How it fits together
 
-- **Settings registry:** every setting (its id, badge, category and status) is defined once in `src/settings/registry.js`, together with the list of categories (Graphics, Audio, Gameplay). The home page menu and the `/settings/:id` pages are generated from it, so adding a setting starts with one new entry there, plus its name, summary and level names in each language file. A category with no settings yet still gets a tab, marked "Soon".
+- **Settings registry:** every setting (its id, badge, category and status) is defined once in `src/settings/registry.js`, together with the list of categories (Display, Graphics, Effects, Audio, Controls, Gameplay, Accessibility). The home page menu and the `/settings/:id` pages are generated from it, so adding a setting starts with one new entry there, plus its name, summary and level names in each language file. Finished settings get a "Live demo" tag in the menu; the rest open a placeholder scene until their demo is built.
 - **Home page:** styled like the options screen of a game. Categories are tabs (switch with the Q / E keys, like the bumper buttons in console menus), each setting is a row with a `‹ value ›` picker, and the pane on the right shows the hovered or focused setting. Everything works with the keyboard, like in a game, without clicking into the menu first: ↑ ↓ moves between rows, ← → changes the level and Enter opens the setting (these keys are ignored while another control on the page has focus or the menu is scrolled out of view). All tab panels are stacked in the same grid cell with the hidden ones made invisible and `inert`, so the menu always has the height of the tallest tab and doesn't jump when switching. The tabs follow the ARIA tabs pattern so screen readers announce them correctly.
 - **Menu previews:** the preview pane shows a small picture of each setting that changes with the selected level. They are drawn with the 2D canvas API (`src/components/home/previews/`), using simplified versions of the real techniques: render scale draws the picture smaller and stretches it, anti-aliasing shows a zoomed-in pixel grid where each pixel's color comes from 1, 2, 4 or 8 sample points (8x uses the standard Direct3D sample pattern), texture filtering calculates how many texels each pixel covers and blurs the checkerboard by that amount, shadows are drawn into a tiny shadow map that gets stretched (Ultra averages nine shifted copies, like PCF filtering), and bloom keeps only the bright parts, shrinks them a few times and adds the blurry copies back. Until you pick a level yourself, the selected setting cycles through its levels every 1.4 s (turned off if your system asks for reduced motion).
 - **Translations:** components never contain text directly. They call `t('some.key')`, and the text comes from `src/i18n/locales/en.json` or `sr.json`. English is the default, and the chosen language is saved in `localStorage`. Serbian plural forms (1 podešavanje / 3 podešavanja / 5 podešavanja) are handled by i18next. To add a language, add a JSON file and one entry in `src/i18n/index.js`.
