@@ -4,7 +4,13 @@
     "playground": "Playground",
     "main": "Main"
   },
+  "rail": {
+    "expand": "Expand sidebar",
+    "collapse": "Collapse sidebar"
+  },
   "theme": {
+    "light": "Light theme",
+    "dark": "Dark theme",
     "toLight": "Switch to light theme",
     "toDark": "Switch to dark theme"
   },
@@ -12,13 +18,13 @@
     "label": "Language"
   },
   "github": {
+    "short": "Source code",
     "label": "Source code on GitHub"
   },
   "home": {
     "title": "What does that setting <hl>actually</hl> do?",
     "lead": "Pick a setting, change it in a live 3D scene and see the difference for yourself.",
     "menu": {
-      "title": "Options",
       "tabs": "Setting categories",
       "soon": "Soon",
       "empty": "{{category}} settings are coming later. The graphics settings are ready to explore.",

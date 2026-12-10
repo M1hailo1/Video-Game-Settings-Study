@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Trans, useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router'
 import { categories, settings } from '../../settings/registry.js'
 import PreviewPane from './PreviewPane.jsx'
@@ -121,9 +121,9 @@ function OptionsMenu() {
   return (
     <section ref={menuRef} className={styles.menu} aria-labelledby="menu-title">
       <div className={styles.topBar}>
-        <h2 id="menu-title" className={styles.title}>
-          {t('home.menu.title')}
-        </h2>
+        <h1 id="menu-title" className={styles.title}>
+          <Trans i18nKey="home.title" components={{ hl: <span className={styles.highlight} /> }} />
+        </h1>
 
         <div className={styles.tabsWrap}>
           <button
@@ -237,22 +237,25 @@ function OptionsMenu() {
         })}
       </div>
 
-      <div className={styles.keys} aria-hidden="true">
-        <span>
-          <kbd>Q</kbd>
-          <kbd>E</kbd> {t('home.menu.keyTabs')}
-        </span>
-        <span>
-          <kbd>↑</kbd>
-          <kbd>↓</kbd> {t('home.menu.keySelect')}
-        </span>
-        <span>
-          <kbd>←</kbd>
-          <kbd>→</kbd> {t('home.menu.keyChange')}
-        </span>
-        <span>
-          <kbd>Enter</kbd> {t('home.menu.keyOpen')}
-        </span>
+      <div className={styles.bottomBar}>
+        <p className={styles.lead}>{t('home.lead')}</p>
+        <div className={styles.keys} aria-hidden="true">
+          <span>
+            <kbd>Q</kbd>
+            <kbd>E</kbd> {t('home.menu.keyTabs')}
+          </span>
+          <span>
+            <kbd>↑</kbd>
+            <kbd>↓</kbd> {t('home.menu.keySelect')}
+          </span>
+          <span>
+            <kbd>←</kbd>
+            <kbd>→</kbd> {t('home.menu.keyChange')}
+          </span>
+          <span>
+            <kbd>Enter</kbd> {t('home.menu.keyOpen')}
+          </span>
+        </div>
       </div>
     </section>
   )

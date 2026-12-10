@@ -4,7 +4,13 @@
     "playground": "Poligon",
     "main": "Glavni meni"
   },
+  "rail": {
+    "expand": "Proširi bočnu traku",
+    "collapse": "Skupi bočnu traku"
+  },
   "theme": {
+    "light": "Svetla tema",
+    "dark": "Tamna tema",
     "toLight": "Prebaci na svetlu temu",
     "toDark": "Prebaci na tamnu temu"
   },
@@ -12,13 +18,13 @@
     "label": "Jezik"
   },
   "github": {
+    "short": "Izvorni kod",
     "label": "Izvorni kod na GitHub-u"
   },
   "home": {
     "title": "Šta to podešavanje <hl>zapravo</hl> radi?",
     "lead": "Izaberi podešavanje, menjaj ga u živoj 3D sceni i sam uoči razliku.",
     "menu": {
-      "title": "Opcije",
       "tabs": "Kategorije podešavanja",
       "soon": "Uskoro",
       "empty": "Podešavanja iz kategorije {{category}} stižu kasnije. Grafička podešavanja su spremna za istraživanje.",

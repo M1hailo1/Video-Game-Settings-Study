@@ -37,7 +37,8 @@
   --radius-lg: 16px;
   --content-width: 1200px;
   --wide-width: 1800px;
-  --header-height: 64px;
+  --rail-width: 64px;
+  --rail-width-open: 232px;
 }
 
 *,

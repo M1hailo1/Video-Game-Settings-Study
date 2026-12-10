@@ -1,0 +1,115 @@
+.rail {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: var(--rail-width);
+  padding: 12px;
+  overflow: hidden;
+  border-left: 1px solid var(--color-border);
+  background: var(--color-surface);
+  transition:
+    width 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* opens over the page instead of pushing it, so the menu and canvases keep their size */
+.rail[data-expanded] {
+  width: var(--rail-width-open);
+  box-shadow: -16px 0 40px rgba(0, 0, 0, 0.35);
+}
+
+.group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bottom {
+  margin-top: auto;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 14px;
+  width: 100%;
+  height: 40px;
+  /* centres the 20px icon in the collapsed 40px column, so icons never move */
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color 0.15s,
+    background 0.15s;
+}
+
+.item svg,
+.item img {
+  flex-shrink: 0;
+}
+
+.item:hover {
+  color: var(--color-text);
+  background: var(--color-surface-2);
+}
+
+.active,
+.active:hover {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.logo {
+  margin-bottom: 4px;
+  padding-inline: 9px;
+  color: var(--color-text);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.logo:hover {
+  background: none;
+}
+
+.toggle {
+  margin-bottom: 12px;
+}
+
+.toggle svg {
+  transition: transform 0.2s ease;
+}
+
+.rail[data-expanded] .toggle svg {
+  transform: rotate(180deg);
+}
+
+.label {
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.rail[data-expanded] .label {
+  opacity: 1;
+}
+
+.lang {
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+.rail[data-expanded] .lang {
+  flex-direction: row;
+}

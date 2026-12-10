@@ -6,7 +6,7 @@
 .screen {
   display: flex;
   flex-direction: column;
-  height: calc(100svh - var(--header-height));
+  height: 100svh;
   min-height: 560px;
   padding-bottom: 20px;
 }

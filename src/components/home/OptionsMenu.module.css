@@ -3,10 +3,7 @@
   min-height: 0;
   display: flex;
   flex-direction: column;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
   background: var(--color-surface);
-  box-shadow: var(--shadow-card-hover);
   overflow: hidden;
 }
 
@@ -20,11 +17,14 @@
 }
 
 .title {
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
+  flex-shrink: 0;
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.highlight {
+  color: var(--color-accent);
 }
 
 .tabsWrap {
@@ -462,16 +462,29 @@
   cursor: pointer;
 }
 
-.keys {
+.bottomBar {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  gap: 8px 24px;
+  align-items: center;
+  gap: 24px;
   padding: 12px 24px;
   border-top: 1px solid var(--color-border);
   background: var(--color-surface-2);
   font-size: 0.8rem;
   color: var(--color-text-muted);
+}
+
+.lead {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.keys {
+  flex-shrink: 0;
+  display: flex;
+  gap: 8px 24px;
+  margin-left: auto;
 }
 
 .keys span {
@@ -490,9 +503,14 @@
   margin-right: 4px;
 }
 
-@media (max-width: 1100px) {
+/* narrow screens: the tabs need the room, the heading stays for screen readers */
+@media (max-width: 1300px) {
   .title {
-    display: none;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
   }
 }
 

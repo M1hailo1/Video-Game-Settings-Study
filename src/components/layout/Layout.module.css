@@ -1,9 +1,5 @@
 .layout {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
-
-.main {
-  flex: 1;
+  min-height: 100svh;
+  /* room for the fixed rail on the right */
+  padding-right: var(--rail-width);
 }

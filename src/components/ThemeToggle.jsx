@@ -1,13 +1,12 @@
 import { useTranslation } from 'react-i18next'
 import { useTheme } from '../hooks/useTheme.js'
-import styles from './ThemeToggle.module.css'
 
 function SunIcon() {
   return (
     <svg
       viewBox="0 0 24 24"
-      width="18"
-      height="18"
+      width="20"
+      height="20"
       fill="none"
       stroke="currentColor"
       strokeWidth="2"
@@ -24,8 +23,8 @@ function MoonIcon() {
   return (
     <svg
       viewBox="0 0 24 24"
-      width="18"
-      height="18"
+      width="20"
+      height="20"
       fill="none"
       stroke="currentColor"
       strokeWidth="2"
@@ -38,7 +37,7 @@ function MoonIcon() {
   )
 }
 
-function ThemeToggle() {
+function ThemeToggle({ className, labelClassName, showTitle }) {
   const { t } = useTranslation()
   const { theme, toggleTheme } = useTheme()
   const label = theme === 'dark' ? t('theme.toLight') : t('theme.toDark')
@@ -46,12 +45,15 @@ function ThemeToggle() {
   return (
     <button
       type="button"
-      className={styles.toggle}
+      className={className}
       onClick={toggleTheme}
       aria-label={label}
-      title={label}
+      title={showTitle ? label : undefined}
     >
       {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+      <span className={labelClassName} aria-hidden="true">
+        {t(theme === 'dark' ? 'theme.light' : 'theme.dark')}
+      </span>
     </button>
   )
 }
