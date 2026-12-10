@@ -11,16 +11,12 @@
   "language": {
     "label": "Jezik"
   },
-  "footer": {
-    "tagline": "Settings Lab: nauči podešavanja video igara tako što ćeš ih isprobati.",
-    "source": "Izvorni kod na GitHub-u"
+  "github": {
+    "label": "Izvorni kod na GitHub-u"
   },
   "home": {
     "title": "Šta to podešavanje <hl>zapravo</hl> radi?",
     "lead": "Izaberi podešavanje, menjaj ga u živoj 3D sceni i sam uoči razliku.",
-    "count_one": "{{count}} podešavanje",
-    "count_few": "{{count}} podešavanja",
-    "count_other": "{{count}} podešavanja",
     "menu": {
       "title": "Opcije",
       "tabs": "Kategorije podešavanja",

@@ -28,6 +28,7 @@
 }
 
 .tabsWrap {
+  flex: 1;
   min-width: 0;
   display: flex;
   align-items: center;
@@ -60,6 +61,7 @@
 }
 
 .tabs {
+  flex: 1;
   position: relative;
   display: flex;
   min-width: 0;
@@ -68,7 +70,8 @@
 }
 
 .tab {
-  flex-shrink: 0;
+  flex: 1 0 auto;
+  justify-content: center;
   position: relative;
   display: flex;
   align-items: center;
@@ -136,14 +139,15 @@
 .listWrap {
   min-height: 0;
   overflow-y: auto;
-  padding: 20px 0;
+  padding: 12px 0;
   border-right: 1px solid var(--color-border);
 }
 
-.count {
-  padding: 0 24px 10px;
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
+.tabCount {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  opacity: 0.5;
 }
 
 .list {
@@ -331,7 +335,7 @@
   display: grid;
   place-items: center;
   flex: 1;
-  min-height: 180px;
+  min-height: 100px;
   border-radius: var(--radius-md);
   overflow: hidden;
   background:
@@ -489,5 +493,16 @@
 @media (max-width: 1100px) {
   .title {
     display: none;
+  }
+}
+
+/* short screens: the row picker already shows the level, so the chips can go */
+@media (max-height: 720px) {
+  .levels {
+    display: none;
+  }
+
+  .preview {
+    gap: 14px;
   }
 }

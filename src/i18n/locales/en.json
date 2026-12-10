@@ -11,15 +11,12 @@
   "language": {
     "label": "Language"
   },
-  "footer": {
-    "tagline": "Settings Lab: learn video game settings by trying them.",
-    "source": "Source on GitHub"
+  "github": {
+    "label": "Source code on GitHub"
   },
   "home": {
     "title": "What does that setting <hl>actually</hl> do?",
     "lead": "Pick a setting, change it in a live 3D scene and see the difference for yourself.",
-    "count_one": "{{count}} setting",
-    "count_other": "{{count}} settings",
     "menu": {
       "title": "Options",
       "tabs": "Setting categories",

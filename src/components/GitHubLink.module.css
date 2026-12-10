@@ -1,0 +1,3 @@
+.link {
+  composes: toggle from './ThemeToggle.module.css';
+}

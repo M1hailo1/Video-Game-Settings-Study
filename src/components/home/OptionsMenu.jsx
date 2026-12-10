@@ -160,7 +160,11 @@ function OptionsMenu() {
                   onClick={() => setCategoryId(category.id)}
                 >
                   {t(`categories.${category.id}`)}
-                  {count === 0 && <span className={styles.soon}>{t('home.menu.soon')}</span>}
+                  {count === 0 ? (
+                    <span className={styles.soon}>{t('home.menu.soon')}</span>
+                  ) : (
+                    <span className={styles.tabCount}>{count}</span>
+                  )}
                 </button>
               )
             })}
@@ -196,9 +200,6 @@ function OptionsMenu() {
               {categoryItems.length > 0 ? (
                 <>
                   <div className={styles.listWrap}>
-                    <p className={styles.count}>
-                      {categoryName} · {t('home.count', { count: categoryItems.length })}
-                    </p>
                     <ul className={styles.list}>
                       {categoryItems.map((setting) => (
                         <SettingRow

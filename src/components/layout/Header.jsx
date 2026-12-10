@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { Link, NavLink } from 'react-router'
+import GitHubLink from '../GitHubLink.jsx'
 import LanguageSwitch from '../LanguageSwitch.jsx'
 import ThemeToggle from '../ThemeToggle.jsx'
 import styles from './Header.module.css'
@@ -30,6 +31,7 @@ function Header() {
         <div className={styles.actions}>
           <LanguageSwitch />
           <ThemeToggle />
+          <GitHubLink />
         </div>
       </div>
     </header>
