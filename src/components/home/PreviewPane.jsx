@@ -1,15 +1,22 @@
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router'
+import PreviewCanvas from './PreviewCanvas.jsx'
+import { previews } from './previews/index.js'
 import styles from './OptionsMenu.module.css'
 
 function PreviewPane({ setting, labels, level }) {
   const { t } = useTranslation()
   const ready = setting.status === 'ready'
+  const draw = previews[setting.id]
 
   return (
     <aside className={styles.preview} aria-label={t('home.menu.previewLabel')}>
       <div className={styles.visual}>
-        <span className={styles.visualBadge}>{setting.badge}</span>
+        {draw ? (
+          <PreviewCanvas draw={draw} level={level} className={styles.canvas} />
+        ) : (
+          <span className={styles.visualBadge}>{setting.badge}</span>
+        )}
         <span className={styles.visualLevel}>{labels[level]}</span>
       </div>
 

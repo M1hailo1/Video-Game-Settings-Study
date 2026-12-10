@@ -1,0 +1,14 @@
+import { drawAntiAliasing } from './antiAliasing.js'
+import { drawBloom } from './bloom.js'
+import { drawResolution } from './resolution.js'
+import { drawShadowQuality } from './shadows.js'
+import { drawTextureFiltering } from './textureFiltering.js'
+
+// draw(ctx, width, height, levelIndex, dpr); the level index matches settings.<id>.levels
+export const previews = {
+  resolution: drawResolution,
+  'anti-aliasing': drawAntiAliasing,
+  'texture-filtering': drawTextureFiltering,
+  shadows: drawShadowQuality,
+  bloom: drawBloom,
+}

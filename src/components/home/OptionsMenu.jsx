@@ -14,13 +14,18 @@ function OptionsMenu() {
   const [categoryId, setCategoryId] = useState(categories[0].id)
   const [activeId, setActiveId] = useState(null)
   const [levels, setLevels] = useState({})
+  const [auto, setAuto] = useState({ id: null, index: 0 })
 
   const items = settings.filter((setting) => setting.category === categoryId)
   const active = items.find((setting) => setting.id === activeId) ?? items[0]
   const categoryIndex = categories.findIndex((category) => category.id === categoryId)
 
   const getLabels = (id) => t(`settings.${id}.levels`, { returnObjects: true })
-  const getLevel = (id) => levels[id] ?? getLabels(id).length - 1
+  const getLevel = (id) => {
+    if (id in levels) return levels[id]
+    if (id === auto.id) return auto.index
+    return getLabels(id).length - 1
+  }
 
   function changeLevel(id, step) {
     const count = getLabels(id).length
@@ -32,6 +37,21 @@ function OptionsMenu() {
     setCategoryId(next)
     if (focus) document.getElementById(`tab-${next}`)?.focus()
   }
+
+  // the selected setting shows off its levels by itself until the user picks one
+  const autoId = active && !(active.id in levels) ? active.id : null
+  const autoCount = autoId ? getLabels(autoId).length : 0
+  useEffect(() => {
+    if (!autoId || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    const step = () =>
+      setAuto((current) => ({
+        id: autoId,
+        index: current.id === autoId ? (current.index + 1) % autoCount : 0,
+      }))
+    step()
+    const timer = setInterval(step, 1400)
+    return () => clearInterval(timer)
+  }, [autoId, autoCount])
 
   // Q / E switch tabs, like the bumper buttons in console game menus
   useEffect(() => {
