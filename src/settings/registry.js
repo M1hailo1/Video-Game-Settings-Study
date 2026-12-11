@@ -18,7 +18,7 @@ export const settings = [
   { id: 'frame-rate-limit', badge: 'FPS', category: 'display', status: 'planned' },
   { id: 'brightness', badge: 'GAM', category: 'display', status: 'planned' },
   { id: 'hdr', badge: 'HDR', category: 'display', status: 'planned' },
-  { id: 'anti-aliasing', badge: 'AA', category: 'graphics', status: 'planned' },
+  { id: 'anti-aliasing', badge: 'AA', category: 'graphics', status: 'ready' },
   { id: 'upscaling', badge: 'UPS', category: 'graphics', status: 'planned' },
   { id: 'frame-generation', badge: 'FG', category: 'graphics', status: 'planned' },
   { id: 'texture-quality', badge: 'TEX', category: 'graphics', status: 'planned' },

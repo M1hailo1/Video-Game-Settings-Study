@@ -85,6 +85,32 @@
       "internal": "Internal resolution",
       "pixels": "Pixels to draw",
       "pixelsValue": "{{percent}}% of native"
+    },
+    "anti-aliasing": {
+      "method": "Method",
+      "methods": {
+        "off": "Off",
+        "fxaa": "FXAA",
+        "smaa": "SMAA",
+        "taa": "TAA"
+      },
+      "hints": {
+        "off": "Every pixel is either fully inside an edge or fully outside it, so diagonal edges become staircases.",
+        "fxaa": "Fast Approximate AA: a quick blur along edges found in the finished image. Very cheap, but softens everything a little.",
+        "smaa": "Subpixel Morphological AA: also works on the finished image, but recognises edge shapes, so it stays sharper than FXAA.",
+        "msaa": "Multisample AA: the GPU checks several points inside each pixel on the edges of objects. Clean geometry edges, but it can't help the fence's cut-out texture.",
+        "taa": "Temporal AA: the camera shifts by a fraction of a pixel every frame and frames are blended over time. Very smooth when still, but it smears moving things."
+      },
+      "samples": "MSAA samples",
+      "samplesHint": "More samples per pixel means smoother edges and more memory and work.",
+      "samplesOff": "Only used with MSAA.",
+      "zoom": "Pixel zoom",
+      "zoomOff": "Off",
+      "zoomHint": "Draws the scene with bigger pixels so the edges are easier to see. Not part of anti-aliasing itself.",
+      "motion": "Windmill",
+      "spin": "Spinning",
+      "pause": "Paused",
+      "motionHint": "Moving thin lines flicker (\"crawl\") without anti-aliasing, and show TAA's smearing."
     }
   },
   "categories": {

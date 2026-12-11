@@ -85,6 +85,32 @@
       "internal": "Interna rezolucija",
       "pixels": "Piksela za iscrtavanje",
       "pixelsValue": "{{percent}}% od izvorne"
+    },
+    "anti-aliasing": {
+      "method": "Metoda",
+      "methods": {
+        "off": "Isključeno",
+        "fxaa": "FXAA",
+        "smaa": "SMAA",
+        "taa": "TAA"
+      },
+      "hints": {
+        "off": "Svaki piksel je ili potpuno unutar ivice ili potpuno van nje, pa kose ivice postaju stepenice.",
+        "fxaa": "Fast Approximate AA: brzo zamućenje duž ivica pronađenih na gotovoj slici. Veoma jeftino, ali malo omekša sve.",
+        "smaa": "Subpixel Morphological AA: takođe radi na gotovoj slici, ali prepoznaje oblike ivica, pa ostaje oštrije od FXAA.",
+        "msaa": "Multisample AA: grafička karta proverava nekoliko tačaka unutar svakog piksela na ivicama objekata. Čiste ivice geometrije, ali ne pomaže ogradi koja je isečena iz teksture.",
+        "taa": "Temporal AA: kamera se svakog frejma pomeri za deo piksela, a frejmovi se mešaju kroz vreme. Veoma glatko kad stoji, ali razmazuje ono što se kreće."
+      },
+      "samples": "MSAA uzorci",
+      "samplesHint": "Više uzoraka po pikselu znači glađe ivice, ali i više memorije i posla.",
+      "samplesOff": "Koristi se samo uz MSAA.",
+      "zoom": "Uvećanje piksela",
+      "zoomOff": "Isključeno",
+      "zoomHint": "Iscrtava scenu sa većim pikselima da bi se ivice bolje videle. Nije deo samog anti-aliasinga.",
+      "motion": "Vetrenjača",
+      "spin": "Okreće se",
+      "pause": "Pauzirano",
+      "motionHint": "Tanke linije u pokretu trepere bez anti-aliasinga i pokazuju kako TAA razmazuje sliku."
     }
   },
   "categories": {
