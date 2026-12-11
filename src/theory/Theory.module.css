@@ -49,7 +49,7 @@
 }
 
 .theory td:last-child {
-  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
 .muted {
