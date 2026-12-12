@@ -22,7 +22,7 @@ export const settings = [
   { id: 'upscaling', badge: 'UPS', category: 'graphics', status: 'planned' },
   { id: 'frame-generation', badge: 'FG', category: 'graphics', status: 'planned' },
   { id: 'texture-quality', badge: 'TEX', category: 'graphics', status: 'planned' },
-  { id: 'texture-filtering', badge: 'AF', category: 'graphics', status: 'planned' },
+  { id: 'texture-filtering', badge: 'AF', category: 'graphics', status: 'ready' },
   { id: 'shadows', badge: 'SHD', category: 'graphics', status: 'planned' },
   { id: 'ambient-occlusion', badge: 'AO', category: 'graphics', status: 'planned' },
   { id: 'reflections', badge: 'REF', category: 'graphics', status: 'planned' },

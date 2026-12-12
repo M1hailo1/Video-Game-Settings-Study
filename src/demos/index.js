@@ -6,4 +6,5 @@ export const PreviewDemo = lazy(() => import('./PreviewDemo.jsx'))
 export const demos = {
   resolution: lazy(() => import('./resolution/ResolutionDemo.jsx')),
   'anti-aliasing': lazy(() => import('./anti-aliasing/AntiAliasingDemo.jsx')),
+  'texture-filtering': lazy(() => import('./texture-filtering/TextureFilteringDemo.jsx')),
 }

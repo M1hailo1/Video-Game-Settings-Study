@@ -29,7 +29,6 @@
       "soon": "Soon",
       "empty": "{{category}} settings are coming later. The graphics settings are ready to explore.",
       "emptyAction": "Go to Graphics",
-      "ready": "Live demo",
       "planned": "Coming soon",
       "open": "Open",
       "prev": "Previous level of {{name}}",
@@ -111,6 +110,41 @@
       "spin": "Spinning",
       "pause": "Paused",
       "motionHint": "Moving thin lines flicker (\"crawl\") without anti-aliasing, and show TAA's smearing."
+    },
+    "texture-filtering": {
+      "filter": "Filter",
+      "filters": {
+        "point": "Point",
+        "bilinear": "Bilinear",
+        "trilinear": "Trilinear",
+        "anisotropic": "Anisotropic"
+      },
+      "hints": {
+        "point": "Each pixel takes the colour of the single closest texel, with no mipmaps. Blocky up close, a shimmering, noisy mess in the distance.",
+        "bilinear": "Blends the 4 closest texels from one mipmap. Smooth, but you can see sharp lines where the GPU jumps to the next, blurrier mipmap.",
+        "trilinear": "Also blends between two mipmaps, so the jumps fade into a smooth gradient. The far road is still blurry.",
+        "anisotropic": "Takes extra samples along the direction the surface stretches away from you, so the far road stays sharp."
+      },
+      "level": "Anisotropy",
+      "levelHint": "How many samples a pixel may take along the stretched direction. 16x is the usual maximum.",
+      "levelOff": "Only used with anisotropic filtering.",
+      "levelCapped": "Your GPU supports up to {{max}}x, so this looks the same as {{max}}x.",
+      "texture": "Texture",
+      "textures": {
+        "road": "Road",
+        "checker": "Checker",
+        "bricks": "Bricks"
+      },
+      "mips": "Mipmap colours",
+      "mipsOff": "Off",
+      "mipsOn": "On",
+      "mipsHint": "Tints each mipmap level in its own colour, so you can see which one the GPU reads where.",
+      "mipsPoint": "Point doesn't use mipmaps, so everything stays at level 0.",
+      "legend": "Mipmap levels, from sharpest to smallest",
+      "motion": "Driving",
+      "drive": "Moving",
+      "stop": "Stopped",
+      "motionHint": "Without mipmaps, fine detail in the distance crawls and flickers as you move."
     }
   },
   "categories": {

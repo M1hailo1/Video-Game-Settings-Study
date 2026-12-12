@@ -29,7 +29,6 @@
       "soon": "Uskoro",
       "empty": "Podešavanja iz kategorije {{category}} stižu kasnije. Grafička podešavanja su spremna za istraživanje.",
       "emptyAction": "Idi na Grafiku",
-      "ready": "Živi demo",
       "planned": "Uskoro",
       "open": "Otvori",
       "prev": "Prethodni nivo: {{name}}",
@@ -111,6 +110,41 @@
       "spin": "Okreće se",
       "pause": "Pauzirano",
       "motionHint": "Tanke linije u pokretu trepere bez anti-aliasinga i pokazuju kako TAA razmazuje sliku."
+    },
+    "texture-filtering": {
+      "filter": "Filter",
+      "filters": {
+        "point": "Point",
+        "bilinear": "Bilinear",
+        "trilinear": "Trilinear",
+        "anisotropic": "Anizotropni"
+      },
+      "hints": {
+        "point": "Svaki piksel uzima boju jednog najbližeg teksela, bez mipmapa. Kockasto izbliza, a u daljini treperi i šumi.",
+        "bilinear": "Meša 4 najbliža teksela iz jedne mipmape. Glatko, ali se vide oštre linije gde grafička prelazi na sledeću, mutniju mipmapu.",
+        "trilinear": "Meša i dve susedne mipmape, pa se ti prelazi stapaju u glatki prelaz. Put u daljini je i dalje mutan.",
+        "anisotropic": "Uzima dodatne uzorke u pravcu u kom se površina izdužuje od tebe, pa put u daljini ostaje oštar."
+      },
+      "level": "Anizotropija",
+      "levelHint": "Koliko uzoraka piksel sme da uzme u pravcu izduženja. 16x je uobičajeni maksimum.",
+      "levelOff": "Koristi se samo uz anizotropno filtriranje.",
+      "levelCapped": "Tvoja grafička podržava najviše {{max}}x, pa ovo izgleda isto kao {{max}}x.",
+      "texture": "Tekstura",
+      "textures": {
+        "road": "Put",
+        "checker": "Šahovnica",
+        "bricks": "Cigle"
+      },
+      "mips": "Boje mipmapa",
+      "mipsOff": "Isključeno",
+      "mipsOn": "Uključeno",
+      "mipsHint": "Boji svaki nivo mipmape svojom bojom, pa vidiš koji nivo grafička čita na kom mestu.",
+      "mipsPoint": "Point ne koristi mipmape, pa sve ostaje na nivou 0.",
+      "legend": "Nivoi mipmapa, od najoštrijeg do najmanjeg",
+      "motion": "Vožnja",
+      "drive": "Vozi",
+      "stop": "Stoji",
+      "motionHint": "Bez mipmapa sitni detalji u daljini puze i trepere dok se krećeš."
     }
   },
   "categories": {

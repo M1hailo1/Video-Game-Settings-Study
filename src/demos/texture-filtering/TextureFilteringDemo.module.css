@@ -1,0 +1,19 @@
+.legend {
+  display: flex;
+  gap: 4px;
+  margin: -8px 0 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.legend li {
+  flex: 1;
+  padding: 3px 0;
+  border-radius: var(--radius-sm);
+  background: var(--mip);
+  color: #111;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+}

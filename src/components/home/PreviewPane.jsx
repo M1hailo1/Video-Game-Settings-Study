@@ -21,9 +21,7 @@ function PreviewPane({ setting, labels, level }) {
       </div>
 
       <div className={styles.info}>
-        <span className={ready ? styles.statusReady : styles.status}>
-          {t(ready ? 'home.menu.ready' : 'home.menu.planned')}
-        </span>
+        {!ready && <span className={styles.status}>{t('home.menu.planned')}</span>}
         <h3 className={styles.previewName}>{t(`settings.${setting.id}.name`)}</h3>
         <p className={styles.previewSummary}>{t(`settings.${setting.id}.summary`)}</p>
 
