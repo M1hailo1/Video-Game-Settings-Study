@@ -15,7 +15,8 @@
     "toDark": "Switch to dark theme"
   },
   "language": {
-    "label": "Language"
+    "label": "Language",
+    "soon": "Coming soon"
   },
   "github": {
     "short": "Source code",

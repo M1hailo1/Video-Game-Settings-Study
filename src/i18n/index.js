@@ -4,18 +4,25 @@ import en from './locales/en.json'
 import sr from './locales/sr.json'
 
 export const languages = [
-  { code: 'en', label: 'EN', name: 'English' },
   { code: 'sr-Latn', label: 'SR', name: 'Srpski' },
+  { code: 'en', label: 'EN', name: 'English' },
+  // shown but disabled until their translations exist
+  { code: 'de', label: 'DE', name: 'Deutsch', disabled: true },
+  { code: 'fr', label: 'FR', name: 'Français', disabled: true },
+  { code: 'es', label: 'ES', name: 'Español', disabled: true },
+  { code: 'it', label: 'IT', name: 'Italiano', disabled: true },
 ]
+
+const DEFAULT_LANGUAGE = 'sr-Latn'
 
 const STORAGE_KEY = 'lang'
 
 function getSavedLanguage() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY)
-    return languages.some((lang) => lang.code === saved) ? saved : 'en'
+    return languages.some((lang) => lang.code === saved && !lang.disabled) ? saved : DEFAULT_LANGUAGE
   } catch {
-    return 'en'
+    return DEFAULT_LANGUAGE
   }
 }
 

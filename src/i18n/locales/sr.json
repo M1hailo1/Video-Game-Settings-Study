@@ -15,7 +15,8 @@
     "toDark": "Prebaci na tamnu temu"
   },
   "language": {
-    "label": "Jezik"
+    "label": "Jezik",
+    "soon": "Uskoro"
   },
   "github": {
     "short": "Izvorni kod",

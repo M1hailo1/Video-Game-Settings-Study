@@ -18,8 +18,9 @@ function LanguageSwitch({ className }) {
             key={lang.code}
             type="button"
             lang={lang.code}
-            title={lang.name}
+            title={lang.disabled ? `${lang.name} (${t('language.soon')})` : lang.name}
             aria-pressed={isActive}
+            disabled={lang.disabled}
             className={isActive ? `${styles.option} ${styles.active}` : styles.option}
             onClick={() => i18n.changeLanguage(lang.code)}
           >
