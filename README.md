@@ -20,7 +20,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 - [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off (done for render scale, anti-aliasing, texture filtering and shadows)
 - [x] Optional before/after comparison slider
 - [x] FPS / frame time indicator
-- [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it (done for render scale, anti-aliasing and texture filtering)
+- [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it (done for render scale, anti-aliasing, texture filtering and shadows)
 - [x] English and Serbian (Latin) language switch, remembered between visits
 - [x] Dark theme (default) and light theme, remembered between visits
 - [ ] Playground: combine many settings in one scene
