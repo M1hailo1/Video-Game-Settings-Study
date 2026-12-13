@@ -176,6 +176,30 @@
       "memoryValue": "{{mb}} MB",
       "texel": "One texel covers",
       "texelValue": "{{cm}} cm"
+    },
+    "bloom": {
+      "preset": "Quality",
+      "presetHint": "Sets the intensity, threshold and radius below, like the bloom option in a game's menu.",
+      "custom": "Custom",
+      "customHint": "Your intensity, threshold and radius don't match any preset.",
+      "intensity": "Intensity",
+      "intensityHint": "How strongly the blurred glow is added back on top of the image.",
+      "threshold": "Threshold",
+      "thresholdHint": "How bright a pixel must be to glow. 1 is the brightest white a screen can show, so at 1 and above only light sources glow. At 0.3 the windows and the lit road glow too, and the whole image looks hazy.",
+      "radius": "Radius",
+      "radii": {
+        "small": "Small",
+        "medium": "Medium",
+        "large": "Large"
+      },
+      "radiusHint": "The glow is blurred at 5 sizes, each half the previous one. A larger radius gives the bigger, blurrier ones more weight, so the glow spreads further.",
+      "view": "View",
+      "final": "Final image",
+      "glowOnly": "Glow only",
+      "viewHint": "Shows only the blurred bright parts, the layer bloom adds on top of the image.",
+      "glowSize": "Glow texture",
+      "passes": "Extra passes per frame",
+      "memory": "Extra memory"
     }
   },
   "categories": {

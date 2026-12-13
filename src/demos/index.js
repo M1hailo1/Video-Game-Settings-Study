@@ -8,4 +8,5 @@ export const demos = {
   'anti-aliasing': lazy(() => import('./anti-aliasing/AntiAliasingDemo.jsx')),
   'texture-filtering': lazy(() => import('./texture-filtering/TextureFilteringDemo.jsx')),
   shadows: lazy(() => import('./shadows/ShadowsDemo.jsx')),
+  bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
 }

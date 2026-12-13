@@ -30,7 +30,7 @@ export const settings = [
   { id: 'ray-tracing', badge: 'RT', category: 'graphics', status: 'planned' },
   { id: 'draw-distance', badge: 'LOD', category: 'graphics', status: 'planned' },
   { id: 'volumetrics', badge: 'VOL', category: 'graphics', status: 'planned' },
-  { id: 'bloom', badge: 'BLM', category: 'effects', status: 'planned' },
+  { id: 'bloom', badge: 'BLM', category: 'effects', status: 'ready' },
   { id: 'motion-blur', badge: 'MB', category: 'effects', status: 'planned' },
   { id: 'depth-of-field', badge: 'DOF', category: 'effects', status: 'planned' },
   { id: 'lens-flare', badge: 'LF', category: 'effects', status: 'planned' },

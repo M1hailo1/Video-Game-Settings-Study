@@ -176,6 +176,30 @@
       "memoryValue": "{{mb}} MB",
       "texel": "Jedan texel pokriva",
       "texelValue": "{{cm}} cm"
+    },
+    "bloom": {
+      "preset": "Kvalitet",
+      "presetHint": "Podešava intenzitet, prag i radijus ispod, kao opcija za bloom u meniju igre.",
+      "custom": "Prilagođeno",
+      "customHint": "Tvoj intenzitet, prag i radijus ne odgovaraju nijednom presetu.",
+      "intensity": "Intenzitet",
+      "intensityHint": "Koliko jako se zamućeni sjaj dodaje preko slike.",
+      "threshold": "Prag",
+      "thresholdHint": "Koliko piksel mora da bude svetao da bi sijao. 1 je najsvetlija bela koju ekran može da prikaže, pa na 1 i više sijaju samo izvori svetla. Na 0,3 sijaju i prozori i osvetljeni put, pa cela slika izgleda maglovito.",
+      "radius": "Radijus",
+      "radii": {
+        "small": "Mali",
+        "medium": "Srednji",
+        "large": "Veliki"
+      },
+      "radiusHint": "Sjaj se zamućuje u 5 veličina, svaka upola manja od prethodne. Veći radijus daje veću težinu većim, mutnijim kopijama, pa se sjaj širi dalje.",
+      "view": "Prikaz",
+      "final": "Konačna slika",
+      "glowOnly": "Samo sjaj",
+      "viewHint": "Prikazuje samo zamućene svetle delove, sloj koji bloom dodaje preko slike.",
+      "glowSize": "Tekstura sjaja",
+      "passes": "Dodatnih prolaza po frejmu",
+      "memory": "Dodatna memorija"
     }
   },
   "categories": {
