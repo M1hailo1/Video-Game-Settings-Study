@@ -146,6 +146,36 @@
       "drive": "Moving",
       "stop": "Stopped",
       "motionHint": "Without mipmaps, fine detail in the distance crawls and flickers as you move."
+    },
+    "shadows": {
+      "preset": "Quality",
+      "presetHint": "Sets the map size and filtering below, like the shadow option in a game's menu.",
+      "custom": "Custom",
+      "customHint": "Your map size and filtering don't match any preset.",
+      "mapSize": "Shadow map size",
+      "mapSizeHint": "The scene is drawn from the sun into a depth texture this many pixels wide. More pixels give sharper edges, but each step uses 4 times the memory.",
+      "filter": "Filtering",
+      "filters": {
+        "hard": "Hard",
+        "pcf": "PCF",
+        "soft": "Soft"
+      },
+      "hints": {
+        "hard": "One lookup per pixel: either fully lit or fully in shadow, so you can see the blocky texels of the shadow map.",
+        "pcf": "Percentage-closer filtering: several lookups around the pixel are averaged, which smooths out the stair steps.",
+        "soft": "The same PCF, but the lookups are spread over a wider area. Edges turn soft like under a real sun and hide the low resolution. In games this usually also means more lookups."
+      },
+      "distance": "Shadow distance",
+      "distanceHint": "How far from the centre shadows are drawn. The same map stretched over a bigger area gets blurrier, and past the edge objects have no shadows at all.",
+      "sun": "Sun",
+      "moving": "Moving",
+      "stopped": "Stopped",
+      "sunHint": "As the sun moves, low resolution shadow edges crawl and flicker.",
+      "map": "Shadow map",
+      "memory": "Memory",
+      "memoryValue": "{{mb}} MB",
+      "texel": "One texel covers",
+      "texelValue": "{{cm}} cm"
     }
   },
   "categories": {

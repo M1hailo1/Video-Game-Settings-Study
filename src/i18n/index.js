@@ -20,7 +20,9 @@ const STORAGE_KEY = 'lang'
 function getSavedLanguage() {
   try {
     const saved = localStorage.getItem(STORAGE_KEY)
-    return languages.some((lang) => lang.code === saved && !lang.disabled) ? saved : DEFAULT_LANGUAGE
+    return languages.some((lang) => lang.code === saved && !lang.disabled)
+      ? saved
+      : DEFAULT_LANGUAGE
   } catch {
     return DEFAULT_LANGUAGE
   }

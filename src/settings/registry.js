@@ -23,7 +23,7 @@ export const settings = [
   { id: 'frame-generation', badge: 'FG', category: 'graphics', status: 'planned' },
   { id: 'texture-quality', badge: 'TEX', category: 'graphics', status: 'planned' },
   { id: 'texture-filtering', badge: 'AF', category: 'graphics', status: 'ready' },
-  { id: 'shadows', badge: 'SHD', category: 'graphics', status: 'planned' },
+  { id: 'shadows', badge: 'SHD', category: 'graphics', status: 'ready' },
   { id: 'ambient-occlusion', badge: 'AO', category: 'graphics', status: 'planned' },
   { id: 'reflections', badge: 'REF', category: 'graphics', status: 'planned' },
   { id: 'global-illumination', badge: 'GI', category: 'graphics', status: 'planned' },
