@@ -22,7 +22,7 @@ Starije igre su često imale samo **zamućenje kamere**, koje pokret svakog piks
 
 ## Uticaj na performanse
 
-Zamućenje pokreta je prilično jeftin **post-processing** efekat, ali nije besplatan. Scena mora da se nacrta i u bafer brzina (u mnogim endžinima se to ionako radi, jer **TAA** i **upscaleri** kao DLSS i FSR trebaju iste vektore kretanja). Posle toga dolaze mali prolazi za pločice i konačno zamućenje, gde svaki piksel čita sliku 2 × broj uzoraka puta. U demou, High (16 uzoraka) znači oko 35 čitanja teksture po pikselu, a dodatne teksture zauzimaju nekoliko megabajta video memorije.
+Zamućenje pokreta je prilično jeftin **post-processing** efekat, ali nije besplatan. Scena mora da se nacrta i u bafer brzina (u mnogim endžinima se to ionako radi, jer su **TAA**-u i **upscalerima** kao DLSS i FSR potrebni isti vektori kretanja). Posle toga dolaze mali prolazi za pločice i konačno zamućenje, gde svaki piksel čita sliku 2 × broj uzoraka puta. U demou, High (16 uzoraka) znači oko 35 čitanja teksture po pikselu, a dodatne teksture zauzimaju nekoliko megabajta video memorije.
 
 U tipičnoj igri zamućenje pokreta košta nekoliko procenata frejmova. Pikseli koji se ne pomeraju potpuno preskaču zamućenje, pa mirna slika ne košta skoro ništa.
 

@@ -107,7 +107,7 @@
         "off": "Svaki piksel je ili potpuno unutar ivice ili potpuno van nje, pa kose ivice postaju stepenice.",
         "fxaa": "Fast Approximate AA: brzo zamućenje duž ivica pronađenih na gotovoj slici. Veoma jeftino, ali malo omekša sve.",
         "smaa": "Subpixel Morphological AA: takođe radi na gotovoj slici, ali prepoznaje oblike ivica, pa ostaje oštrije od FXAA.",
-        "msaa": "Multisample AA: grafička karta proverava nekoliko tačaka unutar svakog piksela na ivicama objekata. Čiste ivice geometrije, ali ne pomaže ogradi koja je isečena iz teksture.",
+        "msaa": "Multisample AA: grafička kartica proverava nekoliko tačaka unutar svakog piksela na ivicama objekata. Čiste ivice geometrije, ali ne pomaže ogradi koja je isečena iz teksture.",
         "taa": "Temporal AA: kamera se svakog frejma pomeri za deo piksela, a frejmovi se mešaju kroz vreme. Veoma glatko kad stoji, ali razmazuje ono što se kreće."
       },
       "samples": "MSAA uzorci",
@@ -170,7 +170,7 @@
         "soft": "Meke"
       },
       "hints": {
-        "hard": "Jedno čitanje po pikselu: tačka je ili potpuno osvetljena ili potpuno u senci, pa se vide kockasti texeli shadow mape.",
+        "hard": "Jedno čitanje po pikselu: tačka je ili potpuno osvetljena ili potpuno u senci, pa se vide kockasti tekseli shadow mape.",
         "pcf": "Percentage-closer filtering: više čitanja oko piksela se uprosečava, pa se stepenice izglade.",
         "soft": "Isti PCF, ali su čitanja raširena na veću površinu. Ivice postaju meke kao pod pravim suncem i skrivaju nisku rezoluciju. U igrama ovo obično znači i više čitanja."
       },
@@ -183,7 +183,7 @@
       "map": "Shadow mapa",
       "memory": "Memorija",
       "memoryValue": "{{mb}} MB",
-      "texel": "Jedan texel pokriva",
+      "texel": "Jedan teksel pokriva",
       "texelValue": "{{cm}} cm"
     },
     "bloom": {
