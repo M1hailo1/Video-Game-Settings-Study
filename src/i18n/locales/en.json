@@ -260,6 +260,57 @@
       "focusDistance": "Focus",
       "backgroundBlur": "Background blur radius",
       "reads": "Texture reads per pixel"
+    },
+    "spatial": {
+      "mode": "Sound mode",
+      "modes": {
+        "mono": "Mono",
+        "stereo": "Stereo panning",
+        "hrtf": "Spatial (HRTF)"
+      },
+      "modeHints": {
+        "mono": "Both ears get exactly the same sound. You can hear how far the drone is, but not where.",
+        "stereo": "What most games do with spatial audio off: the sound only gets louder in one ear. Left and right work, but a sound in front and one behind you sound the same, and above you is just the middle.",
+        "hrtf": "Each ear gets the sound filtered the way your head and ears would change it from that direction. On headphones you can hear front, back and above. Close your eyes and try to point at the drone."
+      },
+      "sound": "Sound",
+      "sounds": {
+        "drone": "Drone",
+        "footsteps": "Footsteps",
+        "clock": "Ticking clock"
+      },
+      "soundHint": "Sounds with a wide range of frequencies, like footsteps and clicks, are easier to place than a smooth tone.",
+      "path": "Drone path",
+      "paths": {
+        "around": "Around the head",
+        "overhead": "Over the head",
+        "hold": "Hold still"
+      },
+      "pathHints": {
+        "around": "A circle at ear height. Stereo panning handles this one quite well.",
+        "overhead": "From the front, over the top, behind and below. With stereo panning the sound barely changes; with HRTF you hear it pass.",
+        "hold": "Click anywhere in the room to send the drone there."
+      },
+      "falloff": "Distance falloff",
+      "falloffHint": "Sounds get quieter as they move away. Off keeps the volume the same at any distance, so only the direction changes.",
+      "playback": "Playback",
+      "play": "Play",
+      "pause": "Pause",
+      "volume": "Volume",
+      "volumeHint": "Only how loud you hear the demo. The ear meters show the sound before this, so they stay the same.",
+      "ears": {
+        "left": "Left ear",
+        "right": "Right ear"
+      },
+      "direction": "Direction",
+      "elevation": "Height angle",
+      "distance": "Distance",
+      "ahead": "ahead",
+      "behind": "behind",
+      "left": "{{degrees}}° left",
+      "right": "{{degrees}}° right",
+      "start": "Start the sound",
+      "headphones": "Use headphones for spatial audio"
     }
   },
   "categories": {
@@ -450,7 +501,12 @@
     "spatial-audio": {
       "name": "Spatial Audio",
       "summary": "Hearing where sounds come from, even above and behind you, on ordinary headphones.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "Hearing where sounds come from, including behind and above you",
+        "recommended": "On when you use headphones, especially in shooters, where footsteps tell you where enemies are. On speakers, use the game's speaker or surround option instead.",
+        "aliases": "Spatial Audio, 3D Audio, HRTF, Binaural, Headphone Mode, Windows Sonic, Dolby Atmos for Headphones"
+      }
     },
     "dynamic-range": {
       "name": "Dynamic Range",

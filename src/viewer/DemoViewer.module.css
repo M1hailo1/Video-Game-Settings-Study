@@ -28,6 +28,19 @@
   clip-path: inset(0 0 0 var(--split));
 }
 
+/* only the overlay's own controls catch clicks, the scene behind stays usable */
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.overlay > * {
+  pointer-events: auto;
+}
+
 .fps,
 .button,
 .sideLabel {

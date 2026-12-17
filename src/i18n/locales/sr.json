@@ -260,6 +260,57 @@
       "focusDistance": "Fokus",
       "backgroundBlur": "Radijus zamućenja pozadine",
       "reads": "Čitanja teksture po pikselu"
+    },
+    "spatial": {
+      "mode": "Režim zvuka",
+      "modes": {
+        "mono": "Mono",
+        "stereo": "Stereo panovanje",
+        "hrtf": "Prostorni (HRTF)"
+      },
+      "modeHints": {
+        "mono": "Oba uva dobijaju potpuno isti zvuk. Čuješ koliko je dron daleko, ali ne i gde je.",
+        "stereo": "Ono što većina igara radi kad je prostorni zvuk isključen: zvuk je samo glasniji u jednom uvu. Levo i desno rade, ali zvuk ispred i zvuk iza tebe zvuče isto, a iznad tebe je samo sredina.",
+        "hrtf": "Svako uvo dobija zvuk filtriran onako kako bi ga tvoja glava i uši promenili iz tog pravca. Na slušalicama čuješ napred, nazad i gore. Zatvori oči i pokušaj da pokažeš gde je dron."
+      },
+      "sound": "Zvuk",
+      "sounds": {
+        "drone": "Dron",
+        "footsteps": "Koraci",
+        "clock": "Sat koji kuca"
+      },
+      "soundHint": "Zvukovi sa širokim opsegom frekvencija, kao koraci i klikovi, lakše se lociraju od glatkog tona.",
+      "path": "Putanja drona",
+      "paths": {
+        "around": "Oko glave",
+        "overhead": "Preko glave",
+        "hold": "Stoji u mestu"
+      },
+      "pathHints": {
+        "around": "Krug u visini ušiju. Stereo panovanje ovo radi prilično dobro.",
+        "overhead": "Od napred, preko vrha, iza i ispod. Sa stereo panovanjem zvuk se jedva menja, a sa HRTF-om čuješ kako prolazi.",
+        "hold": "Klikni bilo gde u sobi da pošalješ dron tamo."
+      },
+      "falloff": "Slabljenje sa udaljenošću",
+      "falloffHint": "Zvukovi postaju tiši kako se udaljavaju. Isključeno drži istu jačinu na svakoj udaljenosti, pa se menja samo pravac.",
+      "playback": "Reprodukcija",
+      "play": "Pusti",
+      "pause": "Pauza",
+      "volume": "Jačina zvuka",
+      "volumeHint": "Samo koliko glasno čuješ demo. Merači za uši prikazuju zvuk pre ovoga, pa se ne menjaju.",
+      "ears": {
+        "left": "Levo uvo",
+        "right": "Desno uvo"
+      },
+      "direction": "Pravac",
+      "elevation": "Ugao visine",
+      "distance": "Udaljenost",
+      "ahead": "ispred",
+      "behind": "iza",
+      "left": "{{degrees}}° levo",
+      "right": "{{degrees}}° desno",
+      "start": "Pokreni zvuk",
+      "headphones": "Za prostorni zvuk koristi slušalice"
     }
   },
   "categories": {
@@ -450,7 +501,12 @@
     "spatial-audio": {
       "name": "Prostorni zvuk",
       "summary": "Čuješ odakle zvuk dolazi, čak i iznad i iza tebe, na običnim slušalicama.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Da čuješ odakle dolaze zvuci, i iza i iznad tebe",
+        "recommended": "Uključeno kad koristiš slušalice, naročito u pucačinama, gde ti koraci govore gde su protivnici. Na zvučnicima umesto toga koristi opciju igre za zvučnike ili surround.",
+        "aliases": "Spatial Audio, 3D Audio, HRTF, Binaural, Headphone Mode, Windows Sonic, Dolby Atmos for Headphones"
+      }
     },
     "dynamic-range": {
       "name": "Dinamički opseg",

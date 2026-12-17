@@ -40,7 +40,7 @@ export const settings = [
   { id: 'sharpening', badge: 'SHP', category: 'effects', status: 'planned' },
   { id: 'volume-mix', badge: 'MIX', category: 'audio', status: 'planned' },
   { id: 'speaker-setup', badge: 'SPK', category: 'audio', status: 'planned' },
-  { id: 'spatial-audio', badge: '3D', category: 'audio', status: 'planned' },
+  { id: 'spatial-audio', badge: '3D', category: 'audio', status: 'ready' },
   { id: 'dynamic-range', badge: 'DR', category: 'audio', status: 'planned' },
   { id: 'mouse-sensitivity', badge: 'SEN', category: 'controls', status: 'planned' },
   { id: 'mouse-acceleration', badge: 'ACC', category: 'controls', status: 'planned' },
@@ -67,6 +67,7 @@ export const costs = {
   bloom: { performance: 1, memory: 1 },
   'motion-blur': { performance: 2, memory: 1 },
   'depth-of-field': { performance: 2, memory: 1 },
+  'spatial-audio': { performance: 1, memory: 1 },
 }
 
 export function getSettingById(id) {

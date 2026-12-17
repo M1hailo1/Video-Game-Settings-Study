@@ -11,7 +11,8 @@ const DEFAULT_CAMERA = { position: [5, 3.5, 6], fov: 45 }
 const DEFAULT_TARGET = [0, 0, 0]
 
 // compare = { scene, canvasProps?, labels? } describes the "off" side.
-// it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas
+// it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas.
+// overlay is shown centred over the scene, e.g. a button the demo needs pressed first
 function DemoViewer({
   children,
   panel,
@@ -19,6 +20,7 @@ function DemoViewer({
   target = DEFAULT_TARGET,
   canvasProps,
   compare,
+  overlay,
 }) {
   const { t } = useTranslation()
   const controlsRef = useRef(null)
@@ -94,6 +96,8 @@ function DemoViewer({
             {t('viewer.resetView')}
           </button>
         </div>
+
+        {overlay && <div className={styles.overlay}>{overlay}</div>}
 
         {showCompare && (
           <>

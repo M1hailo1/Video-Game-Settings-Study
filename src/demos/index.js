@@ -11,4 +11,5 @@ export const demos = {
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
   'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
   'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),
+  'spatial-audio': lazy(() => import('./spatial-audio/SpatialAudioDemo.jsx')),
 }
