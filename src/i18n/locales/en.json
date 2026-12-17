@@ -225,6 +225,32 @@
       "velocityBuffer": "Velocity buffer",
       "reads": "Texture reads per pixel",
       "memory": "Extra memory"
+    },
+    "dof": {
+      "preset": "Quality",
+      "presetHint": "Low blurs one smaller copy of the image and mixes it in. High builds every out-of-focus pixel from many samples, so bright lights turn into sharp-edged bokeh discs.",
+      "shape": "Blur type",
+      "shapes": {
+        "gaussian": "Gaussian",
+        "circle": "Circle",
+        "hexagon": "Hexagon"
+      },
+      "shapeHints": {
+        "gaussian": "Cheap: the image is blurred once at half resolution and mixed in by distance. Lights become soft smudges, and blurry things in front get sharp edges.",
+        "circle": "Bokeh: every pixel gathers 192 samples in a disc, so each bright light becomes a disc the size of its blur. Like a lens with a round opening.",
+        "hexagon": "The same as Circle, with samples spread in a hexagon. Real lenses with six aperture blades give exactly this shape."
+      },
+      "aperture": "Aperture",
+      "apertureHint": "How wide the lens opens, named like on a camera: a smaller f-number is a wider opening, a stronger blur and a thinner sharp zone. f/16 keeps almost everything sharp.",
+      "focus": "Focus distance",
+      "focusHint": "Or click anything in the scene to focus on it.",
+      "view": "View",
+      "final": "Final image",
+      "focusMap": "Focus map",
+      "viewHint": "Shows the blur size per pixel: orange is in front of the focus, blue behind it, dark is sharp.",
+      "focusDistance": "Focus",
+      "backgroundBlur": "Background blur radius",
+      "reads": "Texture reads per pixel"
     }
   },
   "categories": {

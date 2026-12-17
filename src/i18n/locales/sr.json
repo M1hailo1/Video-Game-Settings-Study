@@ -225,6 +225,32 @@
       "velocityBuffer": "Bafer brzina",
       "reads": "Čitanja teksture po pikselu",
       "memory": "Dodatna memorija"
+    },
+    "dof": {
+      "preset": "Kvalitet",
+      "presetHint": "Nisko zamuti jednu manju kopiju slike i umeša je. Visoko gradi svaki piksel van fokusa iz mnogo uzoraka, pa jaka svetla postaju bokeh krugovi oštrih ivica.",
+      "shape": "Vrsta zamućenja",
+      "shapes": {
+        "gaussian": "Gausovo",
+        "circle": "Krug",
+        "hexagon": "Šestougao"
+      },
+      "shapeHints": {
+        "gaussian": "Jeftino: slika se jednom zamuti u pola rezolucije i umeša prema udaljenosti. Svetla postanu meke mrlje, a mutne stvari ispred dobiju oštre ivice.",
+        "circle": "Bokeh: svaki piksel skupi 192 uzorka u krugu, pa svako jako svetlo postane krug veličine svog zamućenja. Kao objektiv sa okruglim otvorom.",
+        "hexagon": "Isto kao Krug, ali su uzorci raspoređeni u šestougao. Pravi objektivi sa šest lamela blende daju baš ovaj oblik."
+      },
+      "aperture": "Blenda",
+      "apertureHint": "Koliko se objektiv otvori, označeno kao na fotoaparatu: manji f-broj je širi otvor, jače zamućenje i tanja oštra zona. f/16 drži skoro sve oštrim.",
+      "focus": "Udaljenost fokusa",
+      "focusHint": "Ili klikni bilo šta u sceni da ga izoštriš.",
+      "view": "Prikaz",
+      "final": "Konačna slika",
+      "focusMap": "Mapa fokusa",
+      "viewHint": "Prikazuje veličinu zamućenja po pikselu: narandžasto je ispred fokusa, plavo iza njega, a tamno je oštro.",
+      "focusDistance": "Fokus",
+      "backgroundBlur": "Radijus zamućenja pozadine",
+      "reads": "Čitanja teksture po pikselu"
     }
   },
   "categories": {

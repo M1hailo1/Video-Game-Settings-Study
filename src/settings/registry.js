@@ -32,7 +32,7 @@ export const settings = [
   { id: 'volumetrics', badge: 'VOL', category: 'graphics', status: 'planned' },
   { id: 'bloom', badge: 'BLM', category: 'effects', status: 'ready' },
   { id: 'motion-blur', badge: 'MB', category: 'effects', status: 'ready' },
-  { id: 'depth-of-field', badge: 'DOF', category: 'effects', status: 'planned' },
+  { id: 'depth-of-field', badge: 'DOF', category: 'effects', status: 'ready' },
   { id: 'lens-flare', badge: 'LF', category: 'effects', status: 'planned' },
   { id: 'chromatic-aberration', badge: 'CA', category: 'effects', status: 'planned' },
   { id: 'film-grain', badge: 'GRN', category: 'effects', status: 'planned' },

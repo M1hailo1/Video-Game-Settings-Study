@@ -10,4 +10,5 @@ export const demos = {
   shadows: lazy(() => import('./shadows/ShadowsDemo.jsx')),
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
   'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
+  'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),
 }

@@ -1,5 +1,6 @@
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
+import { drawDepthOfField } from './depthOfField.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
@@ -13,4 +14,5 @@ export const previews = {
   shadows: drawShadowQuality,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
+  'depth-of-field': drawDepthOfField,
 }
