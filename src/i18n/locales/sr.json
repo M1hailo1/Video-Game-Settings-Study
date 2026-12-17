@@ -47,6 +47,15 @@
     "theoryHeading": "Teorija",
     "theoryPlaceholder": "Objašnjenje za ovo podešavanje je u pripremi."
   },
+  "glance": {
+    "heading": "Ukratko",
+    "performance": "Cena u performansama",
+    "memory": "Video memorija",
+    "improves": "Poboljšava",
+    "recommended": "Preporuka",
+    "aliases": "U igrama se zove i",
+    "levels": ["Vrlo niska", "Niska", "Srednja", "Visoka", "Vrlo visoka"]
+  },
   "viewer": {
     "options": "Opcije",
     "optionsLabel": "Kontrole podešavanja",
@@ -266,7 +275,12 @@
     "resolution": {
       "name": "Rezolucija i skala renderovanja",
       "summary": "Koliko piksela igra iscrtava i zašto manje piksela znači više frejmova.",
-      "levels": ["25%", "50%", "75%", "100%"]
+      "levels": ["25%", "50%", "75%", "100%"],
+      "glance": {
+        "improves": "Oštrinu i detalje",
+        "recommended": "Izvorna (100%) ako dostižeš željeni broj frejmova. Ako ne, 70 do 85% ili upscaler (DLSS, FSR, XeSS) pre nego što smanjiš druga podešavanja.",
+        "aliases": "Render Scale, Resolution Scale, Render Resolution, Screen Percentage"
+      }
     },
     "display-mode": {
       "name": "Režim prikaza",
@@ -296,7 +310,12 @@
     "anti-aliasing": {
       "name": "Anti-aliasing",
       "summary": "Uglađivanje nazubljenih ivica u obliku „stepenica” koje se javljaju na kosim linijama.",
-      "levels": ["Isključeno", "2x", "4x", "8x"]
+      "levels": ["Isključeno", "2x", "4x", "8x"],
+      "glance": {
+        "improves": "Glatke ivice bez nazubljenih stepenica i treperenja",
+        "recommended": "TAA (ili DLAA / FSR native AA) u većini modernih igara. SMAA ako ti TAA izgleda previše mutno, MSAA samo u starijim ili jednostavnijim igrama.",
+        "aliases": "AA, FXAA, SMAA, TAA, MSAA, DLAA"
+      }
     },
     "upscaling": {
       "name": "Upscaling (DLSS / FSR / XeSS)",
@@ -316,12 +335,22 @@
     "texture-filtering": {
       "name": "Filtriranje tekstura",
       "summary": "Kako površine ostaju oštre kada ih gledaš pod velikim uglom.",
-      "levels": ["Bilinearno", "Trilinearno", "4x", "16x"]
+      "levels": ["Bilinearno", "Trilinearno", "4x", "16x"],
+      "glance": {
+        "improves": "Oštro tlo i zidove gledane pod uglom",
+        "recommended": "16x anizotropno. Ne košta skoro ništa na bilo kojoj grafičkoj kartici iz poslednjih deset godina.",
+        "aliases": "Anisotropic Filtering, AF, Texture Filtering"
+      }
     },
     "shadows": {
       "name": "Kvalitet senki",
       "summary": "Rezolucija i mekoća senki, i njihova iznenađujuće visoka cena.",
-      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
+      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"],
+      "glance": {
+        "improves": "Dubinu, realizam i koliko predmeti deluju čvrsto",
+        "recommended": "Srednje ili Visoko. Ultra retko izgleda drugačije i jedno je od najskupljih podešavanja u većini igara.",
+        "aliases": "Shadow Quality, Shadow Resolution, Shadow Detail, Shadow Distance"
+      }
     },
     "ambient-occlusion": {
       "name": "Ambijentalna okluzija",
@@ -356,17 +385,32 @@
     "bloom": {
       "name": "Bloom",
       "summary": "Sjaj koji se razliva oko jakih svetala, kao kod pravog sočiva kamere.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Koliko jaka svetla sijaju",
+        "recommended": "Uključeno, onako kako je igra zamišljena. Isključi ga samo ako ti sjaj smeta: ne oslobađa skoro nimalo performansi.",
+        "aliases": "Bloom, Bloom Intensity, Glow, Post-processing"
+      }
     },
     "motion-blur": {
       "name": "Zamućenje pokreta",
       "summary": "Razmazivanje brzog pokreta da liči na film: neki ga vole, mnogi ga isključe.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Glatkiji izgled pokreta pri malom broju frejmova",
+        "recommended": "Uključeno na 30 FPS. Nisko ili isključeno na 120 FPS i više, u takmičarskim igrama, ili ako ti od njega pozli.",
+        "aliases": "Motion Blur, Camera Motion Blur, Object Motion Blur, Per-Object Motion Blur"
+      }
     },
     "depth-of-field": {
       "name": "Dubinska oštrina",
       "summary": "Zamućivanje onoga što nije u fokusu, kao kod pravog objektiva.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Filmski fokus na ono što je bitno",
+        "recommended": "Uključeno za animacije i foto režim. Isključeno u takmičarskim igrama, gde može da sakrije protivnike u daljini.",
+        "aliases": "Depth of Field, DOF, Bokeh"
+      }
     },
     "lens-flare": {
       "name": "Odsjaj sočiva",

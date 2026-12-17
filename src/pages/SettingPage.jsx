@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router'
+import GlanceCard from '../components/GlanceCard.jsx'
 import { demos, PreviewDemo } from '../demos/index.js'
 import { getSettingById } from '../settings/registry.js'
 import ViewerSkeleton from '../viewer/ViewerSkeleton.jsx'
@@ -56,10 +57,15 @@ function SettingPage() {
         className={`container ${styles.theory}`}
         aria-labelledby="theory-heading"
       >
-        <h2 id="theory-heading">{t('settingPage.theoryHeading')}</h2>
-        <Suspense fallback={null}>
-          <Theory id={setting.id} />
-        </Suspense>
+        <div className={styles.theoryText}>
+          <h2 id="theory-heading">{t('settingPage.theoryHeading')}</h2>
+          <Suspense fallback={null}>
+            <Theory id={setting.id} />
+          </Suspense>
+        </div>
+        <div className={styles.theorySide}>
+          <GlanceCard id={setting.id} />
+        </div>
       </section>
     </div>
   )

@@ -47,6 +47,15 @@
     "theoryHeading": "The theory",
     "theoryPlaceholder": "The explanation for this setting is being written."
   },
+  "glance": {
+    "heading": "At a glance",
+    "performance": "Performance cost",
+    "memory": "Video memory",
+    "improves": "Improves",
+    "recommended": "Recommended",
+    "aliases": "Also called in games",
+    "levels": ["Very low", "Low", "Medium", "High", "Very high"]
+  },
   "viewer": {
     "options": "Options",
     "optionsLabel": "Setting controls",
@@ -266,7 +275,12 @@
     "resolution": {
       "name": "Resolution & Render Scale",
       "summary": "How many pixels the game draws, and why fewer pixels means more frames.",
-      "levels": ["25%", "50%", "75%", "100%"]
+      "levels": ["25%", "50%", "75%", "100%"],
+      "glance": {
+        "improves": "Sharpness and detail",
+        "recommended": "Native (100%) if you reach your target frame rate. If not, 70 to 85% or an upscaler (DLSS, FSR, XeSS) before lowering other settings.",
+        "aliases": "Render Scale, Resolution Scale, Render Resolution, Screen Percentage"
+      }
     },
     "display-mode": {
       "name": "Display Mode",
@@ -296,7 +310,12 @@
     "anti-aliasing": {
       "name": "Anti-Aliasing",
       "summary": "Smoothing the jagged \"staircase\" edges that appear on diagonal lines.",
-      "levels": ["Off", "2x", "4x", "8x"]
+      "levels": ["Off", "2x", "4x", "8x"],
+      "glance": {
+        "improves": "Smooth edges without jagged stairs or shimmering",
+        "recommended": "TAA (or DLAA / FSR native AA) in most modern games. SMAA if TAA looks too blurry to you, MSAA only in older or simpler games.",
+        "aliases": "AA, FXAA, SMAA, TAA, MSAA, DLAA"
+      }
     },
     "upscaling": {
       "name": "Upscaling (DLSS / FSR / XeSS)",
@@ -316,12 +335,22 @@
     "texture-filtering": {
       "name": "Texture Filtering",
       "summary": "Keeping surfaces sharp when you look at them from a steep angle.",
-      "levels": ["Bilinear", "Trilinear", "4x", "16x"]
+      "levels": ["Bilinear", "Trilinear", "4x", "16x"],
+      "glance": {
+        "improves": "Sharp ground and walls seen at an angle",
+        "recommended": "16x anisotropic. It costs almost nothing on any graphics card from the last ten years.",
+        "aliases": "Anisotropic Filtering, AF, Texture Filtering"
+      }
     },
     "shadows": {
       "name": "Shadow Quality",
       "summary": "The resolution and softness of shadows, and their surprising cost.",
-      "levels": ["Low", "Medium", "High", "Ultra"]
+      "levels": ["Low", "Medium", "High", "Ultra"],
+      "glance": {
+        "improves": "Depth, realism and how solid objects look",
+        "recommended": "Medium or High. Ultra rarely looks different and is one of the most expensive settings in most games.",
+        "aliases": "Shadow Quality, Shadow Resolution, Shadow Detail, Shadow Distance"
+      }
     },
     "ambient-occlusion": {
       "name": "Ambient Occlusion",
@@ -356,17 +385,32 @@
     "bloom": {
       "name": "Bloom",
       "summary": "The glow that bleeds around bright lights, imitating a real camera lens.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Low", "High"],
+      "glance": {
+        "improves": "How bright lights glow",
+        "recommended": "On, the way the game was designed. Turn it off only if the glow bothers you: it frees almost no performance.",
+        "aliases": "Bloom, Bloom Intensity, Glow, Post-processing"
+      }
     },
     "motion-blur": {
       "name": "Motion Blur",
       "summary": "Smearing fast movement to look like film: loved by some, turned off by many.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Low", "High"],
+      "glance": {
+        "improves": "Smooth-looking movement at low frame rates",
+        "recommended": "On at 30 FPS. Low or off at 120 FPS and above, in competitive games, or if it makes you feel sick.",
+        "aliases": "Motion Blur, Camera Motion Blur, Object Motion Blur, Per-Object Motion Blur"
+      }
     },
     "depth-of-field": {
       "name": "Depth of Field",
       "summary": "Blurring what is out of focus, like a real camera lens.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Low", "High"],
+      "glance": {
+        "improves": "A cinematic focus on what matters",
+        "recommended": "On for cutscenes and photo mode. Off in competitive games, where it can hide enemies in the distance.",
+        "aliases": "Depth of Field, DOF, Bokeh"
+      }
     },
     "lens-flare": {
       "name": "Lens Flare",

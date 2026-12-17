@@ -100,12 +100,41 @@
 }
 
 .theory {
-  max-width: 848px;
+  display: grid;
+  grid-template-columns: minmax(0, 800px) 320px;
+  gap: 32px 64px;
+  max-width: none;
   margin-inline: 0;
   padding-block: 48px 64px;
 }
 
-.theory h2 {
+.theoryText {
+  grid-row: 1;
+}
+
+/* the card stays in view while the text scrolls past */
+.theorySide {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+}
+
+@media (max-width: 1180px) {
+  .theory {
+    grid-template-columns: minmax(0, 800px);
+  }
+
+  .theorySide {
+    position: static;
+    grid-row: 1;
+  }
+
+  .theoryText {
+    grid-row: 2;
+  }
+}
+
+.theoryText h2 {
   margin-bottom: 20px;
   font-size: 1.8rem;
 }

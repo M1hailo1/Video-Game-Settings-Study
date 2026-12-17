@@ -58,6 +58,17 @@ export const settings = [
   { id: 'hold-toggle', badge: 'TGL', category: 'accessibility', status: 'planned' },
 ]
 
+// for the "At a glance" card next to the theory: cost from 1 (almost free) to 5 (very expensive)
+export const costs = {
+  resolution: { performance: 5, memory: 3 },
+  'anti-aliasing': { performance: 3, memory: 2 },
+  'texture-filtering': { performance: 1, memory: 1 },
+  shadows: { performance: 4, memory: 3 },
+  bloom: { performance: 1, memory: 1 },
+  'motion-blur': { performance: 2, memory: 1 },
+  'depth-of-field': { performance: 2, memory: 1 },
+}
+
 export function getSettingById(id) {
   return settings.find((setting) => setting.id === id)
 }
