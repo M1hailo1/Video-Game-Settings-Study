@@ -200,6 +200,31 @@
       "glowSize": "Tekstura sjaja",
       "passes": "Dodatnih prolaza po frejmu",
       "memory": "Dodatna memorija"
+    },
+    "motionBlur": {
+      "preset": "Kvalitet",
+      "presetHint": "Podešava jačinu i broj uzoraka ispod, kao opcija za zamućenje pokreta u meniju igre.",
+      "custom": "Prilagođeno",
+      "customHint": "Tvoja jačina i broj uzoraka ne odgovaraju nijednom presetu.",
+      "strength": "Jačina",
+      "strengthHint": "Koliki deo pokreta u svakom frejmu se razmaže. 100% zamućuje ceo put koji je objekat prešao od prošlog frejma, kao zatvarač kamere koji je otvoren sve vreme. Manje vrednosti manje zamućuju i čuvaju više detalja.",
+      "samples": "Uzorci",
+      "samplesHint": "Koliko puta svaki piksel čita sliku duž svog pokreta. Sa malo uzoraka, brzi objekti se raspadnu na odvojene kopije umesto u glatku mrlju.",
+      "view": "Prikaz",
+      "final": "Konačna slika",
+      "velocity": "Vektori kretanja",
+      "viewHint": "Prikazuje bafer brzina: koliko se svaki piksel pomerio od prošlog frejma. Boja je smer, a osvetljenost brzina. Crno znači da se nije pomerio.",
+      "frameRate": "Broj frejmova",
+      "uncapped": "Bez ograničenja",
+      "frameRateHint": "Na 30 FPS stvari skaču duplo dalje između frejmova, pa pokret izgleda seckano, a zamućenje je duplo duže. Zato konzolne igre zaključane na 30 FPS koriste zamućenje pokreta.",
+      "camera": "Kamera",
+      "follow": "Prati auto",
+      "trackside": "Pored staze",
+      "followHint": "Kamera se kreće sa autom: auto ostaje oštar (osim točkova koji se vrte), a svet oko njega se zamuti.",
+      "tracksideHint": "Kamera stoji u mestu: svet ostaje oštar, a zamuti se samo auto dok prolazi.",
+      "velocityBuffer": "Bafer brzina",
+      "reads": "Čitanja teksture po pikselu",
+      "memory": "Dodatna memorija"
     }
   },
   "categories": {

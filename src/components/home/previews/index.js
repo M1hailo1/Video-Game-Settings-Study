@@ -1,5 +1,6 @@
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
+import { drawMotionBlur } from './motionBlur.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
 import { drawTextureFiltering } from './textureFiltering.js'
@@ -11,4 +12,5 @@ export const previews = {
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,
   bloom: drawBloom,
+  'motion-blur': drawMotionBlur,
 }

@@ -9,4 +9,5 @@ export const demos = {
   'texture-filtering': lazy(() => import('./texture-filtering/TextureFilteringDemo.jsx')),
   shadows: lazy(() => import('./shadows/ShadowsDemo.jsx')),
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
+  'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
 }

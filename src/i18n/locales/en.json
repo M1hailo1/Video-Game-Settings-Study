@@ -200,6 +200,31 @@
       "glowSize": "Glow texture",
       "passes": "Extra passes per frame",
       "memory": "Extra memory"
+    },
+    "motionBlur": {
+      "preset": "Quality",
+      "presetHint": "Sets the strength and sample count below, like the motion blur option in a game's menu.",
+      "custom": "Custom",
+      "customHint": "Your strength and sample count don't match any preset.",
+      "strength": "Strength",
+      "strengthHint": "How much of each frame's movement gets smeared. 100% blurs the whole path an object took since the last frame, like a camera shutter open the whole time. Lower values blur less and keep more detail.",
+      "samples": "Samples",
+      "samplesHint": "How many times each pixel reads the image along its motion. With few samples, fast objects break into separate ghost copies instead of a smooth smear.",
+      "view": "View",
+      "final": "Final image",
+      "velocity": "Motion vectors",
+      "viewHint": "Shows the velocity buffer: how far each pixel moved since the last frame. The colour is the direction, the brightness the speed. Black means it didn't move.",
+      "frameRate": "Frame rate",
+      "uncapped": "Uncapped",
+      "frameRateHint": "At 30 FPS things jump twice as far between frames, so movement looks choppy and the blur gets twice as long. This is why console games locked to 30 FPS use motion blur.",
+      "camera": "Camera",
+      "follow": "Follow car",
+      "trackside": "Trackside",
+      "followHint": "The camera moves with the car: the car stays sharp (except its spinning wheels) while the world around it blurs.",
+      "tracksideHint": "The camera stands still: the world stays sharp and only the car blurs as it passes.",
+      "velocityBuffer": "Velocity buffer",
+      "reads": "Texture reads per pixel",
+      "memory": "Extra memory"
     }
   },
   "categories": {
