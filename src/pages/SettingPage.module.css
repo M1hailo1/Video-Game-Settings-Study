@@ -102,6 +102,8 @@
 .theory {
   display: grid;
   grid-template-columns: minmax(0, 800px) 320px;
+  /* the page is edge to edge, so the reading columns sit in the middle instead of hugging the left */
+  justify-content: center;
   gap: 32px 64px;
   max-width: none;
   margin-inline: 0;
