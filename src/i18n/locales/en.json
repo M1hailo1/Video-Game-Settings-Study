@@ -344,6 +344,38 @@
         "They're getting closer.",
         "On three, we move."
       ]
+    },
+    "volumeMix": {
+      "preset": "Mix preset",
+      "presets": {
+        "balanced": "Balanced",
+        "music": "Music",
+        "dialogue": "Dialogue"
+      },
+      "presetHints": {
+        "balanced": "Dialogue on top, effects a little lower and music lower still, roughly how most games start out. You can follow the conversation and still hear the world around you.",
+        "music": "Music at full volume, dialogue and effects lower. Nice while exploring, but now the villager is hard to understand.",
+        "dialogue": "Music and effects pulled well down, so every word is clear. Good for story-heavy games, a noisy room or if you find speech hard to follow.",
+        "custom": "Your own mix. The presets in games are only starting points for these same sliders."
+      },
+      "channels": {
+        "master": "Master",
+        "music": "Music",
+        "effects": "Effects",
+        "dialogue": "Dialogue"
+      },
+      "sliderHint": "The sliders follow loudness, not signal strength: 50% is about 12 dB quieter, which sounds roughly half as loud. Master turns everything down together, after the other sliders.",
+      "playback": "Playback",
+      "play": "Play",
+      "pause": "Pause",
+      "start": "Start the sound",
+      "startNote": "Then move the sliders and watch the rings above the sources",
+      "lines": [
+        "Welcome, traveller! You picked a loud evening to visit.",
+        "The smith works until the last light, every single day.",
+        "Can you even hear me over the music?",
+        "Try the sliders, then. Maybe the game lets you turn me up."
+      ]
     }
   },
   "categories": {
@@ -524,7 +556,12 @@
     "volume-mix": {
       "name": "Volume Mix",
       "summary": "Master, music, effects and dialogue sliders, and how to balance them.",
-      "levels": ["Balanced", "Music", "Dialogue"]
+      "levels": ["Balanced", "Music", "Dialogue"],
+      "glance": {
+        "improves": "Hearing what matters to you: the dialogue, the music or the world",
+        "recommended": "Dialogue at 100%, effects around 70 to 80% and music around 50 to 60%. Then use Master or your system volume for the overall loudness.",
+        "aliases": "Master Volume, Music Volume, SFX / Effects Volume, Dialogue / Voice Volume, Ambience, UI Sounds"
+      }
     },
     "speaker-setup": {
       "name": "Speaker Setup",

@@ -344,6 +344,38 @@
         "Sve su bliže.",
         "Na tri krećemo."
       ]
+    },
+    "volumeMix": {
+      "preset": "Preset miksa",
+      "presets": {
+        "balanced": "Balansirano",
+        "music": "Muzika",
+        "dialogue": "Dijalog"
+      },
+      "presetHints": {
+        "balanced": "Dijalog na vrhu, efekti malo niže, a muzika još niže, otprilike kako većina igara počinje. Možeš da pratiš razgovor, a i dalje čuješ svet oko sebe.",
+        "music": "Muzika punom jačinom, dijalog i efekti tiše. Lepo dok istražuješ, ali sada se seljanin teško razume.",
+        "dialogue": "Muzika i efekti dosta utišani, pa je svaka reč jasna. Dobro za igre sa puno priče, bučnu sobu ili ako ti je govor teško da pratiš.",
+        "custom": "Tvoj sopstveni miks. Preseti u igrama su samo početne vrednosti za ove iste klizače."
+      },
+      "channels": {
+        "master": "Ukupno",
+        "music": "Muzika",
+        "effects": "Efekti",
+        "dialogue": "Dijalog"
+      },
+      "sliderHint": "Klizači prate jačinu kakvu čuješ, a ne jačinu signala: 50% je oko 12 dB tiše, što zvuči otprilike upola tiše. Ukupno utišava sve zajedno, posle ostalih klizača.",
+      "playback": "Reprodukcija",
+      "play": "Pusti",
+      "pause": "Pauza",
+      "start": "Pokreni zvuk",
+      "startNote": "Onda pomeraj klizače i prati krugove iznad izvora zvuka",
+      "lines": [
+        "Dobro došao, putniče! Izabrao si glasno veče za posetu.",
+        "Kovač radi do poslednjeg zraka svetla, svakog dana.",
+        "Da li me uopšte čuješ od ove muzike?",
+        "Probaj onda klizače. Možda igra može da me pojača."
+      ]
     }
   },
   "categories": {
@@ -524,7 +556,12 @@
     "volume-mix": {
       "name": "Jačina zvuka",
       "summary": "Klizači za ukupni zvuk, muziku, efekte i dijalog, i kako da ih uskladiš.",
-      "levels": ["Balansirano", "Muzika", "Dijalog"]
+      "levels": ["Balansirano", "Muzika", "Dijalog"],
+      "glance": {
+        "improves": "Da čuješ ono što je tebi bitno: dijalog, muziku ili svet oko sebe",
+        "recommended": "Dijalog na 100%, efekti oko 70 do 80%, a muzika oko 50 do 60%. Za ukupnu jačinu onda koristi Master ili jačinu zvuka na računaru.",
+        "aliases": "Master Volume, Music Volume, SFX / Effects Volume, Dialogue / Voice Volume, Ambience, UI Sounds"
+      }
     },
     "speaker-setup": {
       "name": "Podešavanje zvučnika",

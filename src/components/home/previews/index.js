@@ -7,6 +7,7 @@ import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
 import { drawSpatialAudio } from './spatialAudio.js'
 import { drawTextureFiltering } from './textureFiltering.js'
+import { drawVolumeMix } from './volumeMix.js'
 
 // draw(ctx, width, height, levelIndex, dpr); the level index matches settings.<id>.levels
 export const previews = {
@@ -17,6 +18,7 @@ export const previews = {
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,
+  'volume-mix': drawVolumeMix,
   'spatial-audio': drawSpatialAudio,
   'dynamic-range': drawDynamicRange,
 }

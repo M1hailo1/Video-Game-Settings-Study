@@ -1,0 +1,71 @@
+.mixer {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.channel {
+  --channel: var(--color-text);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 8px;
+  font-size: 0.85rem;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.name::before {
+  content: '';
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 8px;
+  border-radius: 50%;
+  background: var(--channel);
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.channel input {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--channel);
+}
+
+.meter {
+  --level: 0;
+  grid-column: 1 / -1;
+  height: 6px;
+  border-radius: 3px;
+  background:
+    linear-gradient(var(--channel), var(--channel)) no-repeat left / calc(var(--level) * 100%) 100%,
+    var(--color-surface-2);
+}
+
+.note {
+  margin: 10px 0 20px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* the villager's subtitles */
+.bubble {
+  max-width: 260px;
+  padding: 4px 10px;
+  border-radius: 10px;
+  background: rgba(10, 12, 18, 0.75);
+  color: #e8eaf0;
+  font-size: 0.85rem;
+  text-align: center;
+  width: max-content;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}
