@@ -71,6 +71,7 @@
     "fpsHiddenTitle": "Both sides are rendered at the same time, so the FPS number would not be accurate",
     "dividerLabel": "Comparison divider",
     "hints": {
+      "deadzone": "Drag anywhere to push the stick · Esc hands it back",
       "aim-assist": "Click the scene to take the controls · Esc hands them back",
       "field-of-view": "Drag to look around · Double-click to face forward"
     }
@@ -461,6 +462,52 @@
       "statsHint": "Size is compared with 90°. Stretch is how many times wider than tall a ball looks at the left and right edge. The vertical angle depends on the shape of this window.",
       "map": "View from above"
     },
+    "deadzone": {
+      "preset": "Presets",
+      "size": "Dead zone size",
+      "sizeHints": {
+        "drift": "Too small for this stick: it rests outside the zone, so the camera turns even when nobody touches it.",
+        "still": "The stick rests inside the zone, so the camera stays still. The larger the zone, the further you have to push before anything happens."
+      },
+      "wear": "Stick condition",
+      "wears": {
+        "new": "New",
+        "used": "Used",
+        "worn": "Worn out"
+      },
+      "wearHint": "The more worn the stick, the further from the middle it stops when you let go.",
+      "realStick": "Your controller's right stick is being read, with its own wear.",
+      "shape": "Zone shape",
+      "shapes": {
+        "radial": "Round",
+        "axial": "Per axis"
+      },
+      "shapeHints": {
+        "radial": "Measures the distance from the middle, so every direction behaves the same.",
+        "axial": "Each axis has its own zone. Slightly slanted movements snap to a straight line."
+      },
+      "edge": "Past the edge",
+      "smooth": "From zero",
+      "jump": "With a jump",
+      "edgeHints": {
+        "smooth": "The rest of the stick's travel is rescaled, so movement starts slowly from zero.",
+        "jump": "The game uses the tilt as it is. The camera jumps straight to a higher speed, and slow aiming is lost."
+      },
+      "graph": "Across: how far the stick is tilted. Up: how much the game gets. Dashed: no dead zone.",
+      "control": "Who moves the stick",
+      "bot": "Simulation",
+      "you": "You",
+      "controlHints": {
+        "bot": "A simulated thumb repeats the same movements. Drag in the scene or move a real controller's right stick to take over.",
+        "you": "Drag in the scene, use the arrow keys or WASD, or a controller's right stick."
+      },
+      "tilt": "Stick tilt",
+      "output": "The game gets",
+      "drift": "Camera drift at rest",
+      "keyStick": "Stick",
+      "keyGame": "What the game gets",
+      "keyZone": "Dead zone"
+    },
     "aimAssist": {
       "preset": "Strength",
       "presetHints": {
@@ -734,7 +781,12 @@
     "deadzone": {
       "name": "Stick Dead Zone",
       "summary": "Ignoring tiny stick movements so the camera does not drift on its own.",
-      "levels": ["Small", "Medium", "Large"]
+      "levels": ["Small", "Medium", "Large"],
+      "glance": {
+        "improves": "Camera that stays still when you let go of the stick",
+        "recommended": "The smallest value at which the camera doesn't move by itself: usually 5 to 10% on a new controller and 10 to 20% on an older one.",
+        "aliases": "Dead Zone, Deadzone, Inner Dead Zone, Stick Dead Zone, Left / Right Stick Dead Zone, Look Dead Zone, Move Dead Zone, Axial / Radial Dead Zone"
+      }
     },
     "aim-assist": {
       "name": "Aim Assist",

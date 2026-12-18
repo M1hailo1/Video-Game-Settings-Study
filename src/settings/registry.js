@@ -45,7 +45,7 @@ export const settings = [
   { id: 'mouse-sensitivity', badge: 'SEN', category: 'controls', status: 'planned' },
   { id: 'mouse-acceleration', badge: 'ACC', category: 'controls', status: 'planned' },
   { id: 'invert-y', badge: 'INV', category: 'controls', status: 'planned' },
-  { id: 'deadzone', badge: 'DZ', category: 'controls', status: 'planned' },
+  { id: 'deadzone', badge: 'DZ', category: 'controls', status: 'ready' },
   { id: 'aim-assist', badge: 'AIM', category: 'controls', status: 'ready' },
   { id: 'vibration', badge: 'VIB', category: 'controls', status: 'planned' },
   { id: 'field-of-view', badge: 'FOV', category: 'gameplay', status: 'ready' },
@@ -71,6 +71,7 @@ export const costs = {
   'volume-mix': { performance: 1, memory: 1 },
   'speaker-setup': { performance: 1, memory: 1 },
   'dynamic-range': { performance: 1, memory: 1 },
+  deadzone: { performance: 1, memory: 1 },
   'aim-assist': { performance: 1, memory: 1 },
   'field-of-view': { performance: 2, memory: 1 },
 }

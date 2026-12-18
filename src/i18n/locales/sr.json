@@ -71,6 +71,7 @@
     "fpsHiddenTitle": "Obe strane se iscrtavaju istovremeno, pa broj FPS-a ne bi bio tačan",
     "dividerLabel": "Linija za poređenje",
     "hints": {
+      "deadzone": "Prevuci bilo gde da pomeriš palicu · Esc je vraća",
       "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
       "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred"
     }
@@ -461,6 +462,52 @@
       "statsHint": "Veličina je u odnosu na 90°. Razvlačenje je koliko puta lopta izgleda šira nego viša na levoj i desnoj ivici. Vertikalni ugao zavisi od oblika ovog prozora.",
       "map": "Pogled odozgo"
     },
+    "deadzone": {
+      "preset": "Preseti",
+      "size": "Veličina mrtve zone",
+      "sizeHints": {
+        "drift": "Premala za ovu palicu: ona miruje van zone, pa se kamera okreće i kad je niko ne dira.",
+        "still": "Palica miruje unutar zone, pa kamera stoji. Što je zona veća, to dalje moraš da gurneš palicu pre nego što se išta desi."
+      },
+      "wear": "Stanje palice",
+      "wears": {
+        "new": "Nova",
+        "used": "Korišćena",
+        "worn": "Istrošena"
+      },
+      "wearHint": "Što je palica istrošenija, to se dalje od sredine zaustavi kad je pustiš.",
+      "realStick": "Čita se desna palica tvog kontrolera, sa svojom istrošenošću.",
+      "shape": "Oblik zone",
+      "shapes": {
+        "radial": "Kružna",
+        "axial": "Po osama"
+      },
+      "shapeHints": {
+        "radial": "Meri udaljenost od sredine, pa se svi smerovi ponašaju isto.",
+        "axial": "Svaka osa ima svoju zonu. Blago kosi pokreti se zalepe za pravu liniju."
+      },
+      "edge": "Posle ivice zone",
+      "smooth": "Od nule",
+      "jump": "Sa skokom",
+      "edgeHints": {
+        "smooth": "Ostatak hoda palice se ponovo skalira, pa pokret kreće polako, od nule.",
+        "jump": "Igra koristi nagib takav kakav je. Kamera odmah skoči na veću brzinu i sporo nišanjenje se gubi."
+      },
+      "graph": "Vodoravno: koliko je palica nagnuta. Uspravno: koliko igra dobije. Isprekidano: bez mrtve zone.",
+      "control": "Ko pomera palicu",
+      "bot": "Simulacija",
+      "you": "Ti",
+      "controlHints": {
+        "bot": "Simulirani palac ponavlja iste pokrete. Prevuci u sceni ili pomeri desnu palicu pravog kontrolera da preuzmeš.",
+        "you": "Prevlači u sceni, koristi strelice ili WASD, ili desnu palicu kontrolera."
+      },
+      "tilt": "Nagib palice",
+      "output": "Igra dobija",
+      "drift": "Klizanje kamere u mirovanju",
+      "keyStick": "Palica",
+      "keyGame": "Šta igra dobija",
+      "keyZone": "Mrtva zona"
+    },
     "aimAssist": {
       "preset": "Jačina",
       "presetHints": {
@@ -734,7 +781,12 @@
     "deadzone": {
       "name": "Mrtva zona palice",
       "summary": "Ignorisanje sitnih pomeraja palice da kamera ne bi sama klizila.",
-      "levels": ["Mala", "Srednja", "Velika"]
+      "levels": ["Mala", "Srednja", "Velika"],
+      "glance": {
+        "improves": "Kamera miruje kad pustiš palicu",
+        "recommended": "Najmanja vrednost na kojoj se kamera ne pomera sama: obično od 5 do 10% na novom kontroleru, a od 10 do 20% na starijem.",
+        "aliases": "Dead Zone, Deadzone, Inner Dead Zone, Stick Dead Zone, Left / Right Stick Dead Zone, Look Dead Zone, Move Dead Zone, Axial / Radial Dead Zone"
+      }
     },
     "aim-assist": {
       "name": "Pomoć pri nišanjenju",

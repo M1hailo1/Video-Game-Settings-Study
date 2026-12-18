@@ -1,6 +1,7 @@
 import { drawAimAssist } from './aimAssist.js'
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
+import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
 import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
@@ -25,6 +26,7 @@ export const previews = {
   'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,
   'dynamic-range': drawDynamicRange,
+  deadzone: drawDeadzone,
   'aim-assist': drawAimAssist,
   'field-of-view': drawFieldOfView,
 }
