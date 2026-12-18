@@ -6,6 +6,7 @@ import { drawMotionBlur } from './motionBlur.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
 import { drawSpatialAudio } from './spatialAudio.js'
+import { drawSpeakerSetup } from './speakerSetup.js'
 import { drawTextureFiltering } from './textureFiltering.js'
 import { drawVolumeMix } from './volumeMix.js'
 
@@ -19,6 +20,7 @@ export const previews = {
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,
   'volume-mix': drawVolumeMix,
+  'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,
   'dynamic-range': drawDynamicRange,
 }

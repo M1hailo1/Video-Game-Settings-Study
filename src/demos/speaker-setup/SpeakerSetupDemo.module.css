@@ -1,0 +1,87 @@
+.advice {
+  margin: 0 0 20px;
+  padding: 10px 12px;
+  border-left: 3px solid #f56565;
+  border-radius: 4px;
+  background: var(--color-surface-2);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.advice.match {
+  border-left-color: #4fd1c5;
+}
+
+.channels {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.heading {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.channel {
+  --color: #4fd1c5;
+  display: grid;
+  grid-template-columns: 2.6rem 1fr auto;
+  align-items: center;
+  gap: 2px 8px;
+  font-size: 0.8rem;
+}
+
+.lost {
+  --color: #f56565;
+}
+
+.unused {
+  --color: var(--color-text-muted);
+  opacity: 0.6;
+}
+
+.short {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--color);
+}
+
+.lost .short {
+  text-decoration: line-through;
+}
+
+.name {
+  color: var(--color-text-muted);
+}
+
+.status {
+  font-size: 0.75rem;
+  color: var(--color);
+}
+
+.meter {
+  --level: 0;
+  grid-column: 1 / -1;
+  height: 4px;
+  border-radius: 2px;
+  background:
+    linear-gradient(var(--color), var(--color)) no-repeat left / calc(var(--level) * 100%) 100%,
+    var(--color-surface-2);
+}
+
+/* the radio lines under the TV */
+.subtitle {
+  max-width: 280px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(10, 12, 18, 0.8);
+  color: #f0e6b8;
+  font-size: 0.85rem;
+  text-align: center;
+  width: max-content;
+  opacity: 0;
+  transition: opacity 0.2s;
+  pointer-events: none;
+}

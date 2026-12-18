@@ -376,6 +376,57 @@
         "Can you even hear me over the music?",
         "Try the sliders, then. Maybe the game lets you turn me up."
       ]
+    },
+    "speakerSetup": {
+      "gameLabel": "In the game",
+      "gearLabel": "What you actually have",
+      "game": {
+        "headphones": "Headphones",
+        "stereo": "Stereo",
+        "surround5": "5.1",
+        "surround7": "7.1"
+      },
+      "gear": {
+        "headphones": "Headphones",
+        "stereo": "Stereo",
+        "surround5": "5.1",
+        "surround7": "7.1"
+      },
+      "advice": {
+        "match": "They match: every channel the game sends has somewhere to go. The helicopter circles you and the voice comes from the center, just as the game intended.",
+        "lost": "The game sends channels your gear has no speakers for (crossed out below), so here their sound is lost. Watch the radio voice and the helicopter: whatever was in those channels is gone. Often Windows or an AV receiver mixes them into the speakers you have instead, which saves the sound but not its direction.",
+        "unused": "Some of your speakers stay silent (dimmed below), because the game sends nothing for them. You have those directions but don't get them. Set the game to match your speakers.",
+        "binauralOnSpeakers": "Headphones mode on speakers: the game filters the sound as if it went straight into each ear. From speakers, each ear also hears the other side and the room, so the trick falls apart: the helicopter behind you sounds odd instead of sounding behind you. Use it only with headphones.",
+        "stereoOnHeadphones": "Stereo on headphones works, but stereo only knows left and right: the helicopter sounds the same in front of you and behind you. Pick Headphones in the game (or turn on Spatial Audio) to tell front from back.",
+        "surroundOnHeadphones": "Headphones only have a left and a right side, so here the center (the radio voice), the subwoofer and the rear channels are lost. Windows usually mixes them down, but then everything behind you sounds like it's in front. Pick Headphones in the game instead."
+      },
+      "channelsLabel": "Channels and speakers",
+      "channels": {
+        "L": "Front left",
+        "R": "Front right",
+        "C": "Center",
+        "LFE": "Subwoofer (LFE)",
+        "SL": "Surround left",
+        "SR": "Surround right",
+        "BL": "Back left",
+        "BR": "Back right"
+      },
+      "status": {
+        "playing": "plays",
+        "lost": "lost",
+        "unused": "silent"
+      },
+      "volume": "Volume",
+      "playback": "Playback",
+      "play": "Play",
+      "pause": "Pause",
+      "start": "Start the sound",
+      "startNote": "Best on headphones: the demo recreates every speaker of your gear around you",
+      "lines": [
+        "The chopper's circling us. Keep your heads down.",
+        "It's behind us now. Don't turn around.",
+        "Here it comes again, on your left!"
+      ]
     }
   },
   "categories": {
@@ -566,7 +617,12 @@
     "speaker-setup": {
       "name": "Speaker Setup",
       "summary": "Headphones, stereo or surround: matching the sound to what you actually use.",
-      "levels": ["Headphones", "Stereo", "5.1", "7.1"]
+      "levels": ["Headphones", "Stereo", "5.1", "7.1"],
+      "glance": {
+        "improves": "Sounds coming from the right direction, and hearing everything the game sends",
+        "recommended": "Pick exactly what you have: Headphones for any headphones, Stereo for two speakers or a TV, 5.1 or 7.1 only if you have that many speakers. If a voice goes missing, check that Windows is set to the same layout.",
+        "aliases": "Speaker Setup, Speaker Configuration, Audio Output, Output Mode, Headphones / Stereo / 5.1 / 7.1, Surround Sound, Channel Configuration"
+      }
     },
     "spatial-audio": {
       "name": "Spatial Audio",

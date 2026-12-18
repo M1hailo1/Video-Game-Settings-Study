@@ -376,6 +376,57 @@
         "Da li me uopšte čuješ od ove muzike?",
         "Probaj onda klizače. Možda igra može da me pojača."
       ]
+    },
+    "speakerSetup": {
+      "gameLabel": "U igri",
+      "gearLabel": "Šta zaista imaš",
+      "game": {
+        "headphones": "Slušalice",
+        "stereo": "Stereo",
+        "surround5": "5.1",
+        "surround7": "7.1"
+      },
+      "gear": {
+        "headphones": "Slušalice",
+        "stereo": "Stereo",
+        "surround5": "5.1",
+        "surround7": "7.1"
+      },
+      "advice": {
+        "match": "Poklapaju se: svaki kanal koji igra šalje ima gde da ode. Helikopter kruži oko tebe, a glas dolazi iz centra, baš kako je igra zamislila.",
+        "lost": "Igra šalje kanale za koje tvoja oprema nema zvučnike (precrtani su ispod), pa se ovde njihov zvuk gubi. Prati glas sa radija i helikopter: šta god je bilo u tim kanalima, nestalo je. Windows ili AV prijemnik ih često umesto toga umešaju u zvučnike koje imaš, što spasava zvuk, ali ne i njegov pravac.",
+        "unused": "Neki tvoji zvučnici ćute (zatamnjeni su ispod), jer im igra ništa ne šalje. Imaš te pravce, a ne dobijaš ih. Podesi igru tako da odgovara tvojim zvučnicima.",
+        "binauralOnSpeakers": "Režim za slušalice na zvučnicima: igra filtrira zvuk kao da ide pravo u svako uvo. Sa zvučnika svako uvo čuje i drugu stranu i sobu, pa trik ne radi: helikopter iza tebe zvuči čudno umesto da zvuči kao da je iza. Koristi ga samo sa slušalicama.",
+        "stereoOnHeadphones": "Stereo na slušalicama radi, ali stereo zna samo za levo i desno: helikopter zvuči isto ispred i iza tebe. U igri izaberi Slušalice (ili uključi prostorni zvuk) da bi razlikovao napred od nazad.",
+        "surroundOnHeadphones": "Slušalice imaju samo levu i desnu stranu, pa se ovde gube centar (glas sa radija), sabvufer i zadnji kanali. Windows ih obično umeša, ali onda sve iza tebe zvuči kao da je ispred. Umesto toga u igri izaberi Slušalice."
+      },
+      "channelsLabel": "Kanali i zvučnici",
+      "channels": {
+        "L": "Prednji levi",
+        "R": "Prednji desni",
+        "C": "Centralni",
+        "LFE": "Sabvufer (LFE)",
+        "SL": "Surround levi",
+        "SR": "Surround desni",
+        "BL": "Zadnji levi",
+        "BR": "Zadnji desni"
+      },
+      "status": {
+        "playing": "svira",
+        "lost": "gubi se",
+        "unused": "ćuti"
+      },
+      "volume": "Jačina zvuka",
+      "playback": "Reprodukcija",
+      "play": "Pusti",
+      "pause": "Pauza",
+      "start": "Pokreni zvuk",
+      "startNote": "Najbolje na slušalicama: demo oko tebe pravi svaki zvučnik tvoje opreme",
+      "lines": [
+        "Helikopter kruži oko nas. Glave dole.",
+        "Sad je iza nas. Ne okreći se.",
+        "Evo ga opet, sa tvoje leve strane!"
+      ]
     }
   },
   "categories": {
@@ -566,7 +617,12 @@
     "speaker-setup": {
       "name": "Podešavanje zvučnika",
       "summary": "Slušalice, stereo ili surround: kako da zvuk odgovara opremi koju koristiš.",
-      "levels": ["Slušalice", "Stereo", "5.1", "7.1"]
+      "levels": ["Slušalice", "Stereo", "5.1", "7.1"],
+      "glance": {
+        "improves": "Da zvuci dolaze iz pravog pravca i da čuješ sve što igra šalje",
+        "recommended": "Izaberi tačno ono što imaš: Slušalice za bilo koje slušalice, Stereo za dva zvučnika ili TV, a 5.1 ili 7.1 samo ako imaš toliko zvučnika. Ako nestane glas, proveri da li je i Windows podešen na isti raspored.",
+        "aliases": "Speaker Setup, Speaker Configuration, Audio Output, Output Mode, Headphones / Stereo / 5.1 / 7.1, Surround Sound, Channel Configuration"
+      }
     },
     "spatial-audio": {
       "name": "Prostorni zvuk",
