@@ -12,7 +12,8 @@ const DEFAULT_TARGET = [0, 0, 0]
 
 // compare = { scene, canvasProps?, labels? } describes the "off" side.
 // it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas.
-// overlay is shown centred over the scene, e.g. a button the demo needs pressed first
+// overlay is shown centred over the scene, e.g. a button the demo needs pressed first.
+// controls={false} leaves the camera to the demo, e.g. a first-person view
 function DemoViewer({
   children,
   panel,
@@ -21,6 +22,7 @@ function DemoViewer({
   canvasProps,
   compare,
   overlay,
+  controls = true,
 }) {
   const { t } = useTranslation()
   const controlsRef = useRef(null)
@@ -53,15 +55,17 @@ function DemoViewer({
           <div className={`${styles.layer} ${showCompare ? styles.clipped : ''}`}>
             <Canvas camera={camera} eventSource={surfaceRef} {...canvasProps}>
               {children}
-              <OrbitControls
-                ref={attachControls}
-                makeDefault
-                target={target}
-                enableDamping
-                minDistance={2}
-                maxDistance={20}
-                maxPolarAngle={Math.PI / 2 - 0.05}
-              />
+              {controls && (
+                <OrbitControls
+                  ref={attachControls}
+                  makeDefault
+                  target={target}
+                  enableDamping
+                  minDistance={2}
+                  maxDistance={20}
+                  maxPolarAngle={Math.PI / 2 - 0.05}
+                />
+              )}
               <FpsMeter outputRef={fpsRef} />
             </Canvas>
           </div>
@@ -88,13 +92,15 @@ function DemoViewer({
               {t('viewer.compare')}
             </button>
           )}
-          <button
-            type="button"
-            className={styles.button}
-            onClick={() => controlsRef.current?.reset()}
-          >
-            {t('viewer.resetView')}
-          </button>
+          {controls && (
+            <button
+              type="button"
+              className={styles.button}
+              onClick={() => controlsRef.current?.reset()}
+            >
+              {t('viewer.resetView')}
+            </button>
+          )}
         </div>
 
         {overlay && <div className={styles.overlay}>{overlay}</div>}

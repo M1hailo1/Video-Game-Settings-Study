@@ -69,7 +69,10 @@
     "on": "On",
     "fpsHidden": "FPS hidden while comparing",
     "fpsHiddenTitle": "Both sides are rendered at the same time, so the FPS number would not be accurate",
-    "dividerLabel": "Comparison divider"
+    "dividerLabel": "Comparison divider",
+    "hints": {
+      "aim-assist": "Click the scene to take the controls · Esc hands them back"
+    }
   },
   "playground": {
     "title": "Playground",
@@ -427,6 +430,45 @@
         "It's behind us now. Don't turn around.",
         "Here it comes again, on your left!"
       ]
+    },
+    "aimAssist": {
+      "preset": "Strength",
+      "presetHints": {
+        "off": "No help at all: the crosshair goes exactly where the stick sends it.",
+        "low": "A light touch: a little braking and pulling near targets.",
+        "standard": "About what most games use by default.",
+        "high": "Strong help, like some games give on their easiest settings.",
+        "custom": "Your own mix of the three parts below."
+      },
+      "parts": {
+        "slowdown": "Slowdown",
+        "magnetism": "Magnetism",
+        "snap": "Snap on aim"
+      },
+      "partHints": {
+        "slowdown": "Brakes the crosshair when it is about to slide off a target.",
+        "magnetism": "Follows a moving target and pulls gently towards its centre, but only while you move the stick.",
+        "snap": "Pressing aim near a target turns you onto it."
+      },
+      "aiming": "Who aims",
+      "bot": "Simulated player",
+      "you": "You",
+      "aimingHints": {
+        "bot": "A pretend controller player with a slightly shaky thumb and human reaction time. It moves the stick the same way at every setting, so the numbers compare fairly.",
+        "you": "WASD or the arrows (or a controller's right stick) to aim, Shift or right click to aim down sights, Space or left click to shoot, Esc to hand back. The keys push the stick gradually, like a thumb."
+      },
+      "zones": "Assist zones",
+      "show": "Show",
+      "hide": "Hide",
+      "zonesHint": "The ring around each target is where the assist works, and it lights up as the crosshair nears the centre. It shrinks with distance more slowly than the target, so far targets get relatively more help.",
+      "hits": "Hit rate",
+      "onTarget": "Time on target",
+      "acquire": "Time to target after aiming",
+      "shots": "Shots",
+      "elapsed": "Measured over",
+      "statsHint": "The numbers start again whenever you change a setting or who aims.",
+      "takeOver": "Take over the aiming",
+      "giveBack": "You are aiming · Esc hands it back"
     }
   },
   "categories": {
@@ -667,7 +709,12 @@
     "aim-assist": {
       "name": "Aim Assist",
       "summary": "How games quietly help controller players hit their targets.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Low", "Standard", "High"],
+      "glance": {
+        "improves": "Hitting moving targets with a controller",
+        "recommended": "Standard when you play with a controller: games balance their fights around it. Lower it or turn it off to train your own aim. In most games it does nothing with a mouse.",
+        "aliases": "Aim Assist, Target Assist, Aim Slowdown, Aim Friction, Aim Magnetism, Rotational Aim Assist, Snap to Target, Auto Aim, Target Lock"
+      }
     },
     "vibration": {
       "name": "Vibration",

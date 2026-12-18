@@ -1,3 +1,4 @@
+import { drawAimAssist } from './aimAssist.js'
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
 import { drawDepthOfField } from './depthOfField.js'
@@ -23,4 +24,5 @@ export const previews = {
   'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,
   'dynamic-range': drawDynamicRange,
+  'aim-assist': drawAimAssist,
 }

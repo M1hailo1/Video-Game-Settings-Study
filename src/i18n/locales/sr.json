@@ -69,7 +69,10 @@
     "on": "Uključeno",
     "fpsHidden": "FPS je skriven tokom poređenja",
     "fpsHiddenTitle": "Obe strane se iscrtavaju istovremeno, pa broj FPS-a ne bi bio tačan",
-    "dividerLabel": "Linija za poređenje"
+    "dividerLabel": "Linija za poređenje",
+    "hints": {
+      "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća"
+    }
   },
   "playground": {
     "title": "Poligon",
@@ -427,6 +430,45 @@
         "Sad je iza nas. Ne okreći se.",
         "Evo ga opet, sa tvoje leve strane!"
       ]
+    },
+    "aimAssist": {
+      "preset": "Jačina",
+      "presetHints": {
+        "off": "Nikakva pomoć: nišan ide tačno tamo gde ga palica pošalje.",
+        "low": "Blaga pomoć: malo kočenja i privlačenja blizu meta.",
+        "standard": "Otprilike ono što većina igara koristi podrazumevano.",
+        "high": "Jaka pomoć, kakvu neke igre daju na najlakšim podešavanjima.",
+        "custom": "Tvoja kombinacija tri dela ispod."
+      },
+      "parts": {
+        "slowdown": "Usporavanje",
+        "magnetism": "Magnetizam",
+        "snap": "Skok na metu"
+      },
+      "partHints": {
+        "slowdown": "Koči nišan kad samo što ne sklizne sa mete.",
+        "magnetism": "Prati metu u pokretu i blago vuče nišan ka njenom centru, ali samo dok pomeraš palicu.",
+        "snap": "Kad pritisneš nišanjenje blizu mete, okreće te ka njoj."
+      },
+      "aiming": "Ko nišani",
+      "bot": "Simulirani igrač",
+      "you": "Ti",
+      "aimingHints": {
+        "bot": "Izmišljeni igrač sa kontrolerom, malo nesigurnim palcem i ljudskim vremenom reakcije. Na svakom podešavanju pomera palicu na isti način, pa su brojke pošteno uporedive.",
+        "you": "WASD ili strelice (ili desna palica kontrolera) za nišanjenje, Shift ili desni klik za ciljanje kroz nišan, Space ili levi klik za pucanje, Esc da vratiš kontrole. Tasteri pomeraju palicu postepeno, kao palac."
+      },
+      "zones": "Zone pomoći",
+      "show": "Prikaži",
+      "hide": "Sakrij",
+      "zonesHint": "Prsten oko svake mete je oblast u kojoj pomoć radi, i svetli jače što je nišan bliže centru. Sa daljinom se smanjuje sporije od same mete, pa daleke mete dobijaju relativno više pomoći.",
+      "hits": "Procenat pogodaka",
+      "onTarget": "Vreme na meti",
+      "acquire": "Vreme do mete posle nišanjenja",
+      "shots": "Hici",
+      "elapsed": "Mereno tokom",
+      "statsHint": "Brojke kreću ispočetka kad god promeniš podešavanje ili ko nišani.",
+      "takeOver": "Preuzmi nišanjenje",
+      "giveBack": "Ti nišaniš · Esc vraća kontrole"
     }
   },
   "categories": {
@@ -667,7 +709,12 @@
     "aim-assist": {
       "name": "Pomoć pri nišanjenju",
       "summary": "Kako igre tiho pomažu igračima sa kontrolerom da pogode metu.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Nisko", "Standardno", "Visoko"],
+      "glance": {
+        "improves": "Pogađanje meta u pokretu kontrolerom",
+        "recommended": "Standardno kad igraš kontrolerom: igre balansiraju borbu baš oko te vrednosti. Smanji je ili isključi ako hoćeš da vežbaš sopstveno nišanjenje. U većini igara sa mišem ne radi ništa.",
+        "aliases": "Aim Assist, Target Assist, Aim Slowdown, Aim Friction, Aim Magnetism, Rotational Aim Assist, Snap to Target, Auto Aim, Target Lock"
+      }
     },
     "vibration": {
       "name": "Vibracija",

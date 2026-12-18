@@ -48,7 +48,7 @@ function SettingPage() {
             </span>
             {t('settingPage.readMore')}
           </button>
-          <p className={styles.hint}>{t('viewer.hint')}</p>
+          <p className={styles.hint}>{t([`viewer.hints.${setting.id}`, 'viewer.hint'])}</p>
         </div>
       </div>
 
