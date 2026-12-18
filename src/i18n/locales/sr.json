@@ -311,6 +311,39 @@
       "right": "{{degrees}}° desno",
       "start": "Pokreni zvuk",
       "headphones": "Za prostorni zvuk koristi slušalice"
+    },
+    "dynamicRange": {
+      "preset": "Dinamički opseg",
+      "presets": {
+        "wide": "Širok",
+        "medium": "Srednji",
+        "night": "Noćni"
+      },
+      "presetHints": {
+        "wide": "Ništa se ne sabija: eksplozije su oko 30 dB glasnije od šapata, kao u bioskopu. Najbolje u tihoj sobi sa dobrim zvučnicima ili slušalicama, ali se šapat teško čuje.",
+        "medium": "Glasni zvuci se malo utišaju, a onda se sve ponovo pojača. Šapat se lakše čuje, a eksplozije i dalje snažno udaraju. Često se zove „TV” ili „Standard”.",
+        "night": "Jaka kompresija: šapat i eksplozije postanu slični po jačini, pa možeš da igraš tiho, a da ne propustiš dijalog i ne probudiš nikoga. Eksplozije gube snagu."
+      },
+      "graph": "Nivo zvuka",
+      "before": "Pre",
+      "after": "Ono što čuješ",
+      "graphWaiting": "Pokreni zvuk da vidiš grafikon.",
+      "gap": "Eksplozija naspram šapata",
+      "reduction": "Kompresor utišava za",
+      "gapHint": "Koliko je najglasnija eksplozija glasnija od šapata, mereno na onome što čuješ. Menja se posle sledeće eksplozije i šapata.",
+      "volume": "Jačina zvuka",
+      "volumeHint": "Samo koliko glasno čuješ demo. Grafikon prikazuje zvuk pre ovoga, pa se ne menja.",
+      "playback": "Reprodukcija",
+      "play": "Pusti",
+      "pause": "Pauza",
+      "start": "Pokreni zvuk",
+      "startNote": "Prvo malo utišaj zvuk: eksplozije su glasne",
+      "lines": [
+        "Da li si čuo ovo?",
+        "Ostani dole. Čekaj moj znak.",
+        "Sve su bliže.",
+        "Na tri krećemo."
+      ]
     }
   },
   "categories": {
@@ -511,7 +544,12 @@
     "dynamic-range": {
       "name": "Dinamički opseg",
       "summary": "Zašto su eksplozije zaglušujuće a šapat pretih, i šta radi „noćni režim”.",
-      "levels": ["Širok", "Srednji", "Noćni"]
+      "levels": ["Širok", "Srednji", "Noćni"],
+      "glance": {
+        "improves": "Da se tih dijalog čuje, a da glasni zvuci ne budu preglasni",
+        "recommended": "Širok (često se zove Home Theater) na dobrim zvučnicima u tihoj sobi. Srednji ili TV na zvučnicima televizora. Noćni kad igraš kasno ili moraš da držiš zvuk tiho.",
+        "aliases": "Dynamic Range, Audio Range, Night Mode, Home Theater / TV / Headphones, Dynamic Range Compression, DRC, Loudness Equalization"
+      }
     },
     "mouse-sensitivity": {
       "name": "Osetljivost miša",

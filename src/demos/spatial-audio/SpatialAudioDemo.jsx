@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Vector3 } from 'three'
+import AudioStart from '../../viewer/AudioStart.jsx'
 import DemoViewer from '../../viewer/DemoViewer.jsx'
 import OptionGroup from '../../viewer/OptionGroup.jsx'
 import { createAudioGraph } from './audioGraph.js'
@@ -32,7 +33,6 @@ function SpatialAudioDemo() {
   const meterRefs = useRef([])
   const shown = useRef('')
 
-  // browsers only allow sound to start from a click
   const start = () => {
     const audio = createAudioGraph()
     audio.setMode(mode)
@@ -161,10 +161,11 @@ function SpatialAudioDemo() {
   )
 
   const overlay = !started && (
-    <button type="button" className={styles.start} onClick={start}>
-      <strong>{t('demos.spatial.start')}</strong>
-      <span>{t('demos.spatial.headphones')}</span>
-    </button>
+    <AudioStart
+      label={t('demos.spatial.start')}
+      note={t('demos.spatial.headphones')}
+      onStart={start}
+    />
   )
 
   return (

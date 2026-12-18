@@ -1,31 +1,3 @@
-.start {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  padding: 16px 28px;
-  border: 1px solid var(--color-accent);
-  border-radius: var(--radius-md);
-  background: rgba(10, 12, 18, 0.8);
-  color: #e8eaf0;
-  backdrop-filter: blur(6px);
-  cursor: pointer;
-}
-
-.start strong {
-  font-size: 1.1rem;
-  color: var(--color-accent);
-}
-
-.start span {
-  font-size: 0.85rem;
-  color: #9aa1b2;
-}
-
-.start:hover {
-  background: rgba(10, 12, 18, 0.92);
-}
-
 .ears {
   display: flex;
   flex-direction: column;

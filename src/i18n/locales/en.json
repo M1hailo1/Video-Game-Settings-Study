@@ -311,6 +311,39 @@
       "right": "{{degrees}}° right",
       "start": "Start the sound",
       "headphones": "Use headphones for spatial audio"
+    },
+    "dynamicRange": {
+      "preset": "Dynamic range",
+      "presets": {
+        "wide": "Wide",
+        "medium": "Medium",
+        "night": "Night"
+      },
+      "presetHints": {
+        "wide": "Nothing is squeezed: the explosions are about 30 dB louder than the whispers, like in a cinema. Best in a quiet room with good speakers or headphones, but the whispers are hard to hear.",
+        "medium": "Loud sounds are turned down a little and then everything is turned back up. The whispers are easier to hear and the explosions still hit hard. Often called \"TV\" or \"Standard\".",
+        "night": "Strong compression: the whispers and the explosions end up close in loudness, so you can play quietly without missing the dialogue or waking anyone up. The explosions lose their punch."
+      },
+      "graph": "Sound level",
+      "before": "Before",
+      "after": "What you hear",
+      "graphWaiting": "Start the sound to see the graph.",
+      "gap": "Explosion vs. whisper",
+      "reduction": "Compressor turning down by",
+      "gapHint": "How much louder the loudest explosion is than the whispers, measured on what you hear. It updates after the next explosion and whisper.",
+      "volume": "Volume",
+      "volumeHint": "Only how loud you hear the demo. The graph shows the sound before this, so it stays the same.",
+      "playback": "Playback",
+      "play": "Play",
+      "pause": "Pause",
+      "start": "Start the sound",
+      "startNote": "Turn your volume down a little first: the explosions are loud",
+      "lines": [
+        "Did you hear that?",
+        "Stay down. Wait for my signal.",
+        "They're getting closer.",
+        "On three, we move."
+      ]
     }
   },
   "categories": {
@@ -511,7 +544,12 @@
     "dynamic-range": {
       "name": "Dynamic Range",
       "summary": "Why explosions are deafening and whispers too quiet, and what \"night mode\" does.",
-      "levels": ["Wide", "Medium", "Night"]
+      "levels": ["Wide", "Medium", "Night"],
+      "glance": {
+        "improves": "Hearing quiet dialogue without loud sounds becoming too loud",
+        "recommended": "Wide (often called Home Theater) on good speakers in a quiet room. Medium or TV on TV speakers. Night when you play late or have to keep the volume low.",
+        "aliases": "Dynamic Range, Audio Range, Night Mode, Home Theater / TV / Headphones, Dynamic Range Compression, DRC, Loudness Equalization"
+      }
     },
     "mouse-sensitivity": {
       "name": "Mouse Sensitivity",

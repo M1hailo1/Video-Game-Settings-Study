@@ -1,36 +1,6 @@
-// every sound is a short mono loop drawn sample by sample, so nothing has to be downloaded.
-// loop lengths hold a whole number of cycles of every tone, so the loops have no click at the seam
-
-function random(seed) {
-  let state = seed
-  return () => {
-    state = (state * 16807) % 2147483647
-    return (state / 2147483647) * 2 - 1
-  }
-}
-
-function normalize(data, peak = 0.8) {
-  let max = 0
-  for (const value of data) max = Math.max(max, Math.abs(value))
-  if (max > 0) for (let i = 0; i < data.length; i++) data[i] *= peak / max
-}
-
-function render(ctx, seconds, draw) {
-  const buffer = ctx.createBuffer(1, Math.round(ctx.sampleRate * seconds), ctx.sampleRate)
-  const data = buffer.getChannelData(0)
-  draw(data, ctx.sampleRate)
-  normalize(data)
-  return buffer
-}
-
-// a one-pole low-pass; 'amount' near 0 removes more of the highs
-function lowPass(amount) {
-  let last = 0
-  return (value) => {
-    last += amount * (value - last)
-    return last
-  }
-}
+// short mono loops; each length holds a whole number of cycles of every tone,
+// so the loops have no click at the seam
+import { lowPass, random, render } from '../audio/synth.js'
 
 // two rotors at slightly different speeds beat against each other, plus air noise.
 // the noise matters: a wide range of frequencies is what lets the ears tell directions apart
