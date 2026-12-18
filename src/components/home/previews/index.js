@@ -3,6 +3,7 @@ import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
 import { drawDepthOfField } from './depthOfField.js'
 import { drawDynamicRange } from './dynamicRange.js'
+import { drawFieldOfView } from './fieldOfView.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
@@ -25,4 +26,5 @@ export const previews = {
   'spatial-audio': drawSpatialAudio,
   'dynamic-range': drawDynamicRange,
   'aim-assist': drawAimAssist,
+  'field-of-view': drawFieldOfView,
 }

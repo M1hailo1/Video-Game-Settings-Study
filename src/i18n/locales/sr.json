@@ -71,7 +71,8 @@
     "fpsHiddenTitle": "Obe strane se iscrtavaju istovremeno, pa broj FPS-a ne bi bio tačan",
     "dividerLabel": "Linija za poređenje",
     "hints": {
-      "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća"
+      "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
+      "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred"
     }
   },
   "playground": {
@@ -431,6 +432,35 @@
         "Evo ga opet, sa tvoje leve strane!"
       ]
     },
+    "fieldOfView": {
+      "preset": "Preseti",
+      "horizontal": "Horizontalno vidno polje",
+      "rangeHints": {
+        "narrow": "Kao da gledaš kroz prozor. Daleke mete su krupne, ali malo vidiš sa strane, a trčanje deluje sporo.",
+        "medium": "Ono čemu teži većina PC pucačina: dobar pogled na strane bez mnogo razvlačenja.",
+        "wide": "Vidiš mnogo više toga pored sebe i trčanje deluje brzo, ali su daleke mete sitne, a ivice razvučene."
+      },
+      "weapon": "Vidno polje oružja",
+      "weaponFixed": "Stalno ({{fov}}°)",
+      "weaponCamera": "Prati kameru",
+      "weaponHints": {
+        "fixed": "Oružje ima svoje vidno polje, pa izgleda isto koliko god kamera bila široka. Tako rade mnoge pucačine.",
+        "camera": "Oružje se crta sa vidnim poljem kamere. Na 60° je krupno, a na 120° postaje sitno i razvučeno."
+      },
+      "movement": "Kretanje",
+      "run": "Trči",
+      "stand": "Stoji",
+      "movementHints": {
+        "run": "Brzina trčanja je uvek ista. Menjaj vidno polje i gledaj koliko brže ili sporije deluje.",
+        "stand": "Dok stojiš, lakše se vidi razvlačenje: okreni se tako da okrugla lampa dođe na ivicu ekrana."
+      },
+      "vertical": "Vertikalno vidno polje",
+      "visible": "Obližnje mete u kadru",
+      "size": "Veličina stvari ispred tebe",
+      "stretch": "Razvlačenje na ivici",
+      "statsHint": "Veličina je u odnosu na 90°. Razvlačenje je koliko puta lopta izgleda šira nego viša na levoj i desnoj ivici. Vertikalni ugao zavisi od oblika ovog prozora.",
+      "map": "Pogled odozgo"
+    },
     "aimAssist": {
       "preset": "Jačina",
       "presetHints": {
@@ -724,7 +754,12 @@
     "field-of-view": {
       "name": "Vidno polje",
       "summary": "Koliko sveta stane na ekran i zašto usko vidno polje može da izazove mučninu.",
-      "levels": ["70°", "90°", "110°"]
+      "levels": ["70°", "90°", "110°"],
+      "glance": {
+        "improves": "Koliko vidiš oko sebe, osećaj brzine, manje mučnine",
+        "recommended": "Od 90 do 100° na monitoru za stolom, od 70 do 80° na televizoru preko puta sobe. Povećaj ga ako ti je muka ili igraš brze pucačine, a smanji ako su ti daleki neprijatelji presitni.",
+        "aliases": "FOV, Horizontal FOV, Vertical FOV, Camera FOV, View Angle, Viewmodel FOV, Weapon FOV, ADS Field of View"
+      }
     },
     "camera-shake": {
       "name": "Drmanje kamere i ljuljanje",

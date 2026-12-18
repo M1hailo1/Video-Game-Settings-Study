@@ -71,7 +71,8 @@
     "fpsHiddenTitle": "Both sides are rendered at the same time, so the FPS number would not be accurate",
     "dividerLabel": "Comparison divider",
     "hints": {
-      "aim-assist": "Click the scene to take the controls · Esc hands them back"
+      "aim-assist": "Click the scene to take the controls · Esc hands them back",
+      "field-of-view": "Drag to look around · Double-click to face forward"
     }
   },
   "playground": {
@@ -431,6 +432,35 @@
         "Here it comes again, on your left!"
       ]
     },
+    "fieldOfView": {
+      "preset": "Presets",
+      "horizontal": "Horizontal field of view",
+      "rangeHints": {
+        "narrow": "Like looking through a window. Distant targets are big, but you see little of what's beside you, and running feels slow.",
+        "medium": "What most PC shooters aim for: a good view to the sides without much stretching.",
+        "wide": "You see much more of what's beside you and running feels fast, but distant targets are small and the edges are stretched."
+      },
+      "weapon": "Weapon field of view",
+      "weaponFixed": "Fixed ({{fov}}°)",
+      "weaponCamera": "Follows camera",
+      "weaponHints": {
+        "fixed": "The weapon has its own field of view, so it looks the same however wide the camera is. Many shooters do this.",
+        "camera": "The weapon is drawn with the camera's field of view. It's big at 60° and turns small and stretched at 120°."
+      },
+      "movement": "Movement",
+      "run": "Run",
+      "stand": "Stand still",
+      "movementHints": {
+        "run": "The running speed is always the same. Change the field of view and watch how much faster or slower it feels.",
+        "stand": "Standing still makes the stretching easier to see: turn until a round lamp is at the edge of the screen."
+      },
+      "vertical": "Vertical field of view",
+      "visible": "Nearby targets in view",
+      "size": "Size of things ahead",
+      "stretch": "Stretch at the edge",
+      "statsHint": "Size is compared with 90°. Stretch is how many times wider than tall a ball looks at the left and right edge. The vertical angle depends on the shape of this window.",
+      "map": "View from above"
+    },
     "aimAssist": {
       "preset": "Strength",
       "presetHints": {
@@ -724,7 +754,12 @@
     "field-of-view": {
       "name": "Field of View",
       "summary": "How much of the world fits on screen, and why a narrow view can cause motion sickness.",
-      "levels": ["70°", "90°", "110°"]
+      "levels": ["70°", "90°", "110°"],
+      "glance": {
+        "improves": "How much you see around you, the feeling of speed, motion comfort",
+        "recommended": "90 to 100° on a monitor at a desk, 70 to 80° on a TV across the room. Go wider if you feel sick or play fast shooters, narrower if distant enemies look too small.",
+        "aliases": "FOV, Horizontal FOV, Vertical FOV, Camera FOV, View Angle, Viewmodel FOV, Weapon FOV, ADS Field of View"
+      }
     },
     "camera-shake": {
       "name": "Camera Shake & Head Bob",

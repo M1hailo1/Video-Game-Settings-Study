@@ -48,7 +48,7 @@ export const settings = [
   { id: 'deadzone', badge: 'DZ', category: 'controls', status: 'planned' },
   { id: 'aim-assist', badge: 'AIM', category: 'controls', status: 'ready' },
   { id: 'vibration', badge: 'VIB', category: 'controls', status: 'planned' },
-  { id: 'field-of-view', badge: 'FOV', category: 'gameplay', status: 'planned' },
+  { id: 'field-of-view', badge: 'FOV', category: 'gameplay', status: 'ready' },
   { id: 'camera-shake', badge: 'CAM', category: 'gameplay', status: 'planned' },
   { id: 'hud', badge: 'HUD', category: 'gameplay', status: 'planned' },
   { id: 'difficulty', badge: 'DIF', category: 'gameplay', status: 'planned' },
@@ -72,6 +72,7 @@ export const costs = {
   'speaker-setup': { performance: 1, memory: 1 },
   'dynamic-range': { performance: 1, memory: 1 },
   'aim-assist': { performance: 1, memory: 1 },
+  'field-of-view': { performance: 2, memory: 1 },
 }
 
 export function getSettingById(id) {
