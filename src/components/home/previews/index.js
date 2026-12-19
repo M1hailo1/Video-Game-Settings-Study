@@ -12,10 +12,12 @@ import { drawSpatialAudio } from './spatialAudio.js'
 import { drawSpeakerSetup } from './speakerSetup.js'
 import { drawTextureFiltering } from './textureFiltering.js'
 import { drawVolumeMix } from './volumeMix.js'
+import { drawVsync } from './vsync.js'
 
 // draw(ctx, width, height, levelIndex, dpr); the level index matches settings.<id>.levels
 export const previews = {
   resolution: drawResolution,
+  vsync: drawVsync,
   'anti-aliasing': drawAntiAliasing,
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,

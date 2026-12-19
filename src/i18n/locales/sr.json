@@ -546,6 +546,39 @@
       "statsHint": "Brojke kreću ispočetka kad god promeniš podešavanje ili ko nišani.",
       "takeOver": "Preuzmi nišanjenje",
       "giveBack": "Ti nišaniš · Esc vraća kontrole"
+    },
+    "vsync": {
+      "hints": {
+        "off": "Svaki frejm se prikazuje čim je gotov, čak i ako je monitor na pola iscrtavanja prethodnog.",
+        "onFast": "Frejmovi čekaju monitor, pa je slika uvek cela. Igra je zadržana na {{hz}} FPS.",
+        "onSlow": "Igra ne može da postigne {{hz}} FPS, pa svaki frejm promaši svoje osvežavanje i čeka neko sledeće. Sa {{fps}} FPS pada na {{shown}}.",
+        "adaptiveFast": "Igra prati monitor, pa radi isto kao Uključeno.",
+        "adaptiveSlow": "Igra je sporija od monitora, pa se zakasneli frejmovi prikazuju odmah. FPS ne pada, ali se kidanje vraća."
+      },
+      "fps": "Igra bi mogla da radi na",
+      "fpsHint": "Koliko frejmova u sekundi grafička može da napravi kad nikog ne čeka.",
+      "refresh": "Monitor",
+      "refreshHint": "Monitor iscrta celu sliku na svakih {{time}} ms.",
+      "speed": "Vreme",
+      "speeds": {
+        "normal": "Normalno",
+        "slow": "Usporeno",
+        "paused": "Pauza"
+      },
+      "speedHints": {
+        "normal": "Gledaj stubove: na njima se rez na slici najlakše vidi.",
+        "slow": "50 puta sporije. Bela linija je mesto koje monitor upravo iscrtava, a crvene strelice obeležavaju rezove.",
+        "paused": "Vreme stoji. I dalje možeš da okrećeš kameru i zumiraš."
+      },
+      "shown": "Novi frejmovi na ekranu",
+      "tears": "Rezova u sekundi",
+      "lag": "Prosečno kašnjenje unosa",
+      "statsHint": "Kašnjenje računa samo crtanje frejma i čekanje monitora. Prave igre na to dodaju i svoje.",
+      "gpu": "Grafička",
+      "monitor": "Monitor",
+      "timeline": "Poslednjih 100 ms. Svaka boja je jedan frejm, a isprekidane linije su osvežavanja monitora.",
+      "tearKey": "Crveno: rez, frejm se promenio usred osvežavanja.",
+      "waitKey": "Bleđe: gotov frejm čeka sledeće osvežavanje."
     }
   },
   "categories": {
@@ -576,7 +609,12 @@
     "vsync": {
       "name": "V-Sync",
       "summary": "Uklanjanje kidanja slike čekanjem na monitor, po cenu kašnjenja unosa.",
-      "levels": ["Isključeno", "Uključeno", "Adaptivno"]
+      "levels": ["Isključeno", "Uključeno", "Adaptivno"],
+      "glance": {
+        "improves": "Cela slika, bez kidanja kad se kamera pomera",
+        "recommended": "Uključeno za sporije igre ako je FPS stalno iznad osvežavanja, Isključeno za takmičarske. Ako monitor ima G-Sync ili FreeSync, prvo koristi to.",
+        "aliases": "V-Sync, VSync, Vertical Sync, Vertical Synchronization, Sync Every Frame, Adaptive VSync, Enhanced Sync, Fast Sync"
+      }
     },
     "frame-rate-limit": {
       "name": "Ograničenje FPS-a",

@@ -14,7 +14,7 @@ export const categories = [
 export const settings = [
   { id: 'resolution', badge: 'RES', category: 'display', status: 'ready' },
   { id: 'display-mode', badge: 'WIN', category: 'display', status: 'planned' },
-  { id: 'vsync', badge: 'VS', category: 'display', status: 'planned' },
+  { id: 'vsync', badge: 'VS', category: 'display', status: 'ready' },
   { id: 'frame-rate-limit', badge: 'FPS', category: 'display', status: 'planned' },
   { id: 'brightness', badge: 'GAM', category: 'display', status: 'planned' },
   { id: 'hdr', badge: 'HDR', category: 'display', status: 'planned' },
@@ -61,6 +61,7 @@ export const settings = [
 // for the "At a glance" card next to the theory: cost from 1 (almost free) to 5 (very expensive)
 export const costs = {
   resolution: { performance: 5, memory: 3 },
+  vsync: { performance: 2, memory: 1 },
   'anti-aliasing': { performance: 3, memory: 2 },
   'texture-filtering': { performance: 1, memory: 1 },
   shadows: { performance: 4, memory: 3 },

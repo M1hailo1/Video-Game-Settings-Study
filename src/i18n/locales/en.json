@@ -546,6 +546,39 @@
       "statsHint": "The numbers start again whenever you change a setting or who aims.",
       "takeOver": "Take over the aiming",
       "giveBack": "You are aiming · Esc hands it back"
+    },
+    "vsync": {
+      "hints": {
+        "off": "Each frame is shown the moment it is done, even if the monitor is halfway through drawing the previous one.",
+        "onFast": "Frames wait for the monitor, so the picture is always whole. The game is held at {{hz}} FPS.",
+        "onSlow": "The game can't make {{hz}} FPS, so every frame misses its refresh and waits for a later one. {{fps}} FPS drops to {{shown}}.",
+        "adaptiveFast": "The game keeps up with the monitor, so it works just like On.",
+        "adaptiveSlow": "The game is slower than the monitor, so late frames are shown right away. The FPS doesn't drop, but tearing is back."
+      },
+      "fps": "The game could run at",
+      "fpsHint": "How many frames per second the graphics card can make without waiting for anyone.",
+      "refresh": "Monitor",
+      "refreshHint": "The monitor draws a whole picture every {{time}} ms.",
+      "speed": "Time",
+      "speeds": {
+        "normal": "Normal",
+        "slow": "Slow motion",
+        "paused": "Pause"
+      },
+      "speedHints": {
+        "normal": "Look at the poles: that's where a cut in the picture is easiest to see.",
+        "slow": "50 times slower. The white line is where the monitor is drawing right now, red arrows mark the tears.",
+        "paused": "Time has stopped. You can still rotate the camera and zoom in."
+      },
+      "shown": "New frames on screen",
+      "tears": "Tears per second",
+      "lag": "Average input lag",
+      "statsHint": "The lag counts only drawing the frame and waiting for the monitor. Real games add their own on top.",
+      "gpu": "Graphics",
+      "monitor": "Monitor",
+      "timeline": "The last 100 ms. Each colour is one frame, dashed lines are the monitor's refreshes.",
+      "tearKey": "Red: a tear, the frame changed in the middle of a refresh.",
+      "waitKey": "Faded: the finished frame waits for the next refresh."
     }
   },
   "categories": {
@@ -576,7 +609,12 @@
     "vsync": {
       "name": "V-Sync",
       "summary": "Stopping screen tearing by waiting for the monitor, at the cost of input lag.",
-      "levels": ["Off", "On", "Adaptive"]
+      "levels": ["Off", "On", "Adaptive"],
+      "glance": {
+        "improves": "Whole picture without tearing when the camera moves",
+        "recommended": "On for slower games if your FPS stays above the refresh rate, Off for competitive ones. If your monitor has G-Sync or FreeSync, use that first.",
+        "aliases": "V-Sync, VSync, Vertical Sync, Vertical Synchronization, Sync Every Frame, Adaptive VSync, Enhanced Sync, Fast Sync"
+      }
     },
     "frame-rate-limit": {
       "name": "Frame Rate Limit",
