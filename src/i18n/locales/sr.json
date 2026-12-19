@@ -613,6 +613,53 @@
       "statsHint": "Prosek jednog kruga od 8 sekundi na simuliranoj kartici. Prave kartice se razlikuju, ali prate isti obrazac.",
       "graphTitle": "Trajanje frejma",
       "graph": "Poslednje 4 sekunde. Niža linija znači brže frejmove, a ravna glatko kretanje. Narandžasto isprekidano: limit."
+    },
+    "colorblind": {
+      "mode": "Režim za daltoniste",
+      "modeHints": {
+        "normalOff": "Vidiš sve boje, pa ti pomoć nije potrebna. Izaberi ispod druge oči da vidiš u čemu je problem.",
+        "normalOn": "Uz običan vid ovaj režim samo menja izgled igre. Izaberi ispod druge oči.",
+        "off": "Igra ne radi ništa. Potraži boje koje su se stopile, pa uključi režim za ove oči.",
+        "match": "Ovaj režim je napravljen baš za izabrane oči.",
+        "related": "Ovaj režim je za drugu vrstu crveno-zelenog daltonizma. Sličan je, ali ne odgovara potpuno.",
+        "wrong": "Ovaj režim je za drugačiju vrstu daltonizma, pa neke boje mogu još teže da se razlikuju."
+      },
+      "method": "Kako igra pomaže",
+      "methods": {
+        "filter": "Filter",
+        "colors": "Nove boje"
+      },
+      "methodHints": {
+        "filter": "Pomera sve boje na slici, pa i travu i nebo. Lako se dodaje u svaku igru.",
+        "colors": "Menja samo boje koje nešto znače: timove, zone i predmete. Svet ostaje isti."
+      },
+      "shapes": "Oblici i ikonice",
+      "shapesHint": "Krug: saigrač, krst: protivnik. Plus: lečenje, trougao: opasnost. Više zvezdica: ređi predmet. Pomaže svima, bez obzira na vid.",
+      "vision": "Čijim očima gledaš",
+      "normal": "Običan vid",
+      "visionHints": {
+        "normal": "Rade sve tri vrste čepića u oku.",
+        "protanopia": "Nedostaju čepići za crvenu svetlost. Crvena izgleda tamno i stapa se sa zelenom i braon.",
+        "deuteranopia": "Nedostaju čepići za zelenu svetlost. Crvena, zelena i narandžasta postaju slične žute i braon nijanse.",
+        "tritanopia": "Nedostaju čepići za plavu svetlost. Plava liči na zelenu. Veoma retko."
+      },
+      "strength": "Jačina",
+      "strengthHint": "Većina daltonista ima blaži oblik, kod kog čepići rade, ali ne potpuno.",
+      "pairs": {
+        "teams": "Saigrač i protivnik",
+        "zones": "Lečenje i opasnost",
+        "uncommonLegendary": "Neobičan i legendaran",
+        "rareEpic": "Redak i epski",
+        "uncommonRare": "Neobičan i redak"
+      },
+      "verdicts": {
+        "same": "skoro isto",
+        "close": "slično",
+        "clear": "lako se razlikuje"
+      },
+      "pairsHint": "Bitne boje onako kako ih vide izabrane oči. Broj pokazuje koliko se razlikuju: ispod 10 su skoro iste.",
+      "without": "Bez pomoći",
+      "with": "Uz pomoć"
     }
   },
   "categories": {
@@ -913,7 +960,12 @@
     "colorblind-mode": {
       "name": "Režim za daltoniste",
       "summary": "Filteri i zamene boja da se bitne boje lako razlikuju.",
-      "levels": ["Isključeno", "Protanopija", "Deuteranopija", "Tritanopija"]
+      "levels": ["Isključeno", "Protanopija", "Deuteranopija", "Tritanopija"],
+      "glance": {
+        "improves": "Razlikovanje timova, upozorenja i predmeta kad ti neke boje izgledaju isto",
+        "recommended": "Režim za tvoju vrstu daltonizma, uz oblike i ikonice ako ih igra ima. Izbor sopstvenih boja je bolji od filtera.",
+        "aliases": "Color Blind Mode, Colorblind Filter, Color Vision Deficiency, CVD Mode, Color Correction, Enemy Highlight Color, Team Colors"
+      }
     },
     "ui-scale": {
       "name": "Veličina interfejsa i teksta",

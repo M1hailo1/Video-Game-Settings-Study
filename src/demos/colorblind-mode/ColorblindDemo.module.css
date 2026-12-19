@@ -1,0 +1,74 @@
+/* the player's eyes aren't a game setting, so they get their own block */
+.eyes {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 8px;
+  font-size: 0.85rem;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.slider input {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.note {
+  grid-column: 1 / -1;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* lets drags through, so the scene can be rotated from here too */
+.pairs {
+  align-self: end;
+  justify-self: center;
+  width: min(860px, calc(100% - 32px));
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(10, 12, 18, 0.78);
+  color: #e8eaf0;
+  font-size: 0.75rem;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+
+.pairs ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px 12px;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.pairs li {
+  display: grid;
+  gap: 2px;
+  align-content: start;
+}
+
+.swatch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 22px;
+  margin-bottom: 3px;
+  border-radius: 4px;
+  overflow: hidden;
+}

@@ -1,6 +1,7 @@
 import { drawAimAssist } from './aimAssist.js'
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
+import { drawColorblindMode } from './colorblindMode.js'
 import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
 import { drawDynamicRange } from './dynamicRange.js'
@@ -33,4 +34,5 @@ export const previews = {
   deadzone: drawDeadzone,
   'aim-assist': drawAimAssist,
   'field-of-view': drawFieldOfView,
+  'colorblind-mode': drawColorblindMode,
 }

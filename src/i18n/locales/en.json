@@ -613,6 +613,53 @@
       "statsHint": "Averages over one 8-second lap of a simulated card. Real cards differ, but follow the same pattern.",
       "graphTitle": "Time per frame",
       "graph": "The last 4 seconds. A lower line means faster frames, a flat one means smooth motion. Orange dashes: the limit."
+    },
+    "colorblind": {
+      "mode": "Colorblind mode",
+      "modeHints": {
+        "normalOff": "You see every color, so you don't need help. Choose other eyes below to see the problem.",
+        "normalOn": "With normal vision this mode only changes the look of the game. Choose other eyes below.",
+        "off": "The game does nothing. Look for colors that have merged, then turn on the mode for these eyes.",
+        "match": "This mode is made for the eyes you chose.",
+        "related": "This mode is for the other type of red-green color blindness. It's similar, but not an exact fit.",
+        "wrong": "This mode is for a different type of color blindness, so it can make some colors even harder to tell apart."
+      },
+      "method": "How the game helps",
+      "methods": {
+        "filter": "Filter",
+        "colors": "New colors"
+      },
+      "methodHints": {
+        "filter": "Shifts every color in the picture, including the grass and the sky. Easy to add to any game.",
+        "colors": "Replaces only the colors that mean something: teams, zones and loot. The world stays the same."
+      },
+      "shapes": "Shapes and icons",
+      "shapesHint": "Circle: teammate, cross: enemy. Plus: healing, triangle: danger. More stars: rarer loot. Helps everyone, whatever their eyes.",
+      "vision": "Whose eyes you see through",
+      "normal": "Normal vision",
+      "visionHints": {
+        "normal": "All three kinds of cones in the eye work.",
+        "protanopia": "The cones for red light are missing. Red looks dark and blends with green and brown.",
+        "deuteranopia": "The cones for green light are missing. Red, green and orange all turn into similar yellows and browns.",
+        "tritanopia": "The cones for blue light are missing. Blue looks like green. Very rare."
+      },
+      "strength": "Strength",
+      "strengthHint": "Most color blind people have a weaker form, where the cones work but not fully.",
+      "pairs": {
+        "teams": "Teammate and enemy",
+        "zones": "Healing and danger",
+        "uncommonLegendary": "Uncommon and legendary",
+        "rareEpic": "Rare and epic",
+        "uncommonRare": "Uncommon and rare"
+      },
+      "verdicts": {
+        "same": "almost the same",
+        "close": "similar",
+        "clear": "easy to tell"
+      },
+      "pairsHint": "Important colors as the chosen eyes see them. The number is how different they look: below 10 they are almost the same.",
+      "without": "No help",
+      "with": "With help"
     }
   },
   "categories": {
@@ -913,7 +960,12 @@
     "colorblind-mode": {
       "name": "Colorblind Mode",
       "summary": "Filters and color swaps that keep important colors easy to tell apart.",
-      "levels": ["Off", "Protanopia", "Deuteranopia", "Tritanopia"]
+      "levels": ["Off", "Protanopia", "Deuteranopia", "Tritanopia"],
+      "glance": {
+        "improves": "Telling teams, warnings and items apart when some colors look the same to you",
+        "recommended": "The mode for your type of color blindness, with shapes and icons turned on if the game has them. Custom colors are better than a filter.",
+        "aliases": "Color Blind Mode, Colorblind Filter, Color Vision Deficiency, CVD Mode, Color Correction, Enemy Highlight Color, Team Colors"
+      }
     },
     "ui-scale": {
       "name": "UI & Text Size",
