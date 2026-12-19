@@ -49,9 +49,10 @@ function VsyncDemo() {
   useEffect(() => {
     if (speed !== 'normal') return undefined
     const example = createSimulation({ mode, fps, hz })
-    const draw = () => drawTimeline(timelineRef.current, example, { gpu, monitor })
+    const canvas = timelineRef.current
+    const draw = () => drawTimeline(canvas, example, { gpu, monitor })
     const observer = new ResizeObserver(draw)
-    observer.observe(timelineRef.current)
+    observer.observe(canvas)
     return () => observer.disconnect()
   }, [speed, mode, fps, hz, gpu, monitor])
 
