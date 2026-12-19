@@ -5,6 +5,7 @@ import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
 import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
+import { drawFrameRateLimit } from './frameRateLimit.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
@@ -18,6 +19,7 @@ import { drawVsync } from './vsync.js'
 export const previews = {
   resolution: drawResolution,
   vsync: drawVsync,
+  'frame-rate-limit': drawFrameRateLimit,
   'anti-aliasing': drawAntiAliasing,
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,

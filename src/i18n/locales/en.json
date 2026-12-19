@@ -579,6 +579,40 @@
       "timeline": "The last 100 ms. Each colour is one frame, dashed lines are the monitor's refreshes.",
       "tearKey": "Red: a tear, the frame changed in the middle of a refresh.",
       "waitKey": "Faded: the finished frame waits for the next refresh."
+    },
+    "frameRateLimit": {
+      "limit": "Frame rate limit",
+      "custom": "Exact limit",
+      "hints": {
+        "none": "The card makes as many frames as it can and works at full power all the time. Try 60.",
+        "useless": "The card never reaches {{limit}} FPS, so this limit changes nothing. Try a lower one.",
+        "steady": "The card can always make {{limit}} FPS, so every frame takes the same time, and it rests in between.",
+        "partly": "The card reaches {{limit}} FPS only in the easier parts. In the harder ones the FPS drops below the limit."
+      },
+      "card": "Graphics card",
+      "cards": {
+        "weak": "Weaker",
+        "medium": "Medium",
+        "strong": "Strong"
+      },
+      "cardHint": "In the open field it can make about {{fps}} FPS and uses up to {{watts}} W.",
+      "scene": "Road",
+      "scenes": {
+        "calm": "Field only",
+        "changing": "Field and forest"
+      },
+      "sceneHints": {
+        "calm": "Every view takes about the same work.",
+        "changing": "The forest takes almost twice as much work as the field, so the FPS drops there."
+      },
+      "average": "Average FPS",
+      "low": "Slowest 1% of frames",
+      "usage": "Graphics card load",
+      "power": "Power use",
+      "temperature": "Temperature",
+      "statsHint": "Averages over one 8-second lap of a simulated card. Real cards differ, but follow the same pattern.",
+      "graphTitle": "Time per frame",
+      "graph": "The last 4 seconds. A lower line means faster frames, a flat one means smooth motion. Orange dashes: the limit."
     }
   },
   "categories": {
@@ -619,7 +653,12 @@
     "frame-rate-limit": {
       "name": "Frame Rate Limit",
       "summary": "Capping the FPS for steadier frames, less heat and less fan noise.",
-      "levels": ["30", "60", "144", "Unlimited"]
+      "levels": ["30", "60", "144", "Unlimited"],
+      "glance": {
+        "improves": "Even motion, less heat, less noise and longer battery life",
+        "recommended": "A few FPS below the refresh rate on a G-Sync or FreeSync monitor. Otherwise, a number your card can hold even in demanding parts.",
+        "aliases": "FPS Limit, FPS Cap, Max FPS, Maximum Frame Rate, Frame Rate Cap, Framerate Limiter, Background FPS Limit"
+      }
     },
     "brightness": {
       "name": "Brightness & Gamma",

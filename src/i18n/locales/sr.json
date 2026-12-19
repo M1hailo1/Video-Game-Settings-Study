@@ -579,6 +579,40 @@
       "timeline": "Poslednjih 100 ms. Svaka boja je jedan frejm, a isprekidane linije su osvežavanja monitora.",
       "tearKey": "Crveno: rez, frejm se promenio usred osvežavanja.",
       "waitKey": "Bleđe: gotov frejm čeka sledeće osvežavanje."
+    },
+    "frameRateLimit": {
+      "limit": "Ograničenje FPS-a",
+      "custom": "Tačan limit",
+      "hints": {
+        "none": "Kartica pravi frejmove najbrže što može i stalno radi punom snagom. Probaj 60.",
+        "useless": "Kartica nikad ne stigne do {{limit}} FPS, pa ovaj limit ne menja ništa. Probaj niži.",
+        "steady": "Kartica uvek može da napravi {{limit}} FPS, pa svaki frejm traje isto, a između njih se odmara.",
+        "partly": "Kartica stiže do {{limit}} FPS samo u lakšim delovima. U težim FPS padne ispod limita."
+      },
+      "card": "Grafička kartica",
+      "cards": {
+        "weak": "Slabija",
+        "medium": "Srednja",
+        "strong": "Jaka"
+      },
+      "cardHint": "Na otvorenom polju može da napravi oko {{fps}} FPS i troši najviše {{watts}} W.",
+      "scene": "Put",
+      "scenes": {
+        "calm": "Samo polje",
+        "changing": "Polje i šuma"
+      },
+      "sceneHints": {
+        "calm": "Svaki prizor traži otprilike isto posla.",
+        "changing": "Šuma traži skoro dvostruko više posla od polja, pa tamo FPS pada."
+      },
+      "average": "Prosečan FPS",
+      "low": "Najsporijih 1% frejmova",
+      "usage": "Opterećenje grafičke",
+      "power": "Potrošnja",
+      "temperature": "Temperatura",
+      "statsHint": "Prosek jednog kruga od 8 sekundi na simuliranoj kartici. Prave kartice se razlikuju, ali prate isti obrazac.",
+      "graphTitle": "Trajanje frejma",
+      "graph": "Poslednje 4 sekunde. Niža linija znači brže frejmove, a ravna glatko kretanje. Narandžasto isprekidano: limit."
     }
   },
   "categories": {
@@ -619,7 +653,12 @@
     "frame-rate-limit": {
       "name": "Ograničenje FPS-a",
       "summary": "Ograničavanje FPS-a radi ravnomernijih frejmova, manje toplote i buke ventilatora.",
-      "levels": ["30", "60", "144", "Bez limita"]
+      "levels": ["30", "60", "144", "Bez limita"],
+      "glance": {
+        "improves": "Ravnomernije kretanje, manje toplote i buke, duže trajanje baterije",
+        "recommended": "Nekoliko FPS ispod osvežavanja na monitoru sa G-Sync ili FreeSync podrškom. Inače broj koji kartica može da drži i u zahtevnim delovima.",
+        "aliases": "FPS Limit, FPS Cap, Max FPS, Maximum Frame Rate, Frame Rate Cap, Framerate Limiter, Background FPS Limit"
+      }
     },
     "brightness": {
       "name": "Osvetljenost i gama",
