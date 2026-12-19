@@ -660,6 +660,38 @@
       "pairsHint": "Important colors as the chosen eyes see them. The number is how different they look: below 10 they are almost the same.",
       "without": "No help",
       "with": "With help"
+    },
+    "rayTracing": {
+      "level": "Ray tracing",
+      "levelHints": {
+        "0": "No rays. A shadow map, a picture of the room taken in advance as the reflection, and the same faint light everywhere.",
+        "1": "Rays for shadows only. They are sharp near an object and softer further away. Reflections are still a picture taken in advance.",
+        "2": "Rays for shadows and reflections. The mirror, the balls and the floor now show what is really in the room.",
+        "3": "Rays for all of the light. It bounces off the walls, so red and green spread to everything near them."
+      },
+      "samples": "Samples per pixel",
+      "samplesHint": "More samples mean less grain, but several times more rays. Easiest to see with the denoiser off.",
+      "denoiser": "Denoiser",
+      "denoiserHints": {
+        "on": "Blends previous frames and neighbouring pixels into a clean picture.",
+        "off": "This is what the rays really deliver: every pixel has its own random error."
+      },
+      "light": "Lamp size",
+      "lights": {
+        "small": "Small",
+        "large": "Large"
+      },
+      "lightHint": "A larger lamp gives softer shadows, but only with ray tracing. A shadow map treats it as a single point.",
+      "ball": "Yellow ball",
+      "moving": "Moving",
+      "still": "Still",
+      "ballHints": {
+        "moving": "Look for it in the mirror, and watch how its shadow trails slightly behind it.",
+        "still": "When nothing moves, the denoiser has time to gather more and more frames, so the picture gets cleaner."
+      },
+      "perPixel": "Rays per pixel (average)",
+      "perFrame": "Rays per frame",
+      "size": "Picture size"
     }
   },
   "categories": {
@@ -780,7 +812,12 @@
     "ray-tracing": {
       "name": "Ray Tracing",
       "summary": "Simulating real rays of light for lifelike lighting, at a huge cost.",
-      "levels": ["Off", "Low", "High", "Path tracing"]
+      "levels": ["Off", "Low", "High", "Path tracing"],
+      "glance": {
+        "improves": "Realistic shadows, reflections and light that bounces between surfaces",
+        "recommended": "Off in competitive games. In slower single-player games, turn it on together with upscaling if your card keeps a good FPS.",
+        "aliases": "RTX, DXR, Ray Traced Reflections, Ray Traced Shadows, Ray Traced Global Illumination, RT Overdrive, Path Tracing, Hardware Ray Tracing"
+      }
     },
     "draw-distance": {
       "name": "Draw Distance & Level of Detail",

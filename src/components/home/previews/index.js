@@ -8,6 +8,7 @@ import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
 import { drawFrameRateLimit } from './frameRateLimit.js'
 import { drawMotionBlur } from './motionBlur.js'
+import { drawRayTracing } from './rayTracing.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
 import { drawSpatialAudio } from './spatialAudio.js'
@@ -24,6 +25,7 @@ export const previews = {
   'anti-aliasing': drawAntiAliasing,
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,
+  'ray-tracing': drawRayTracing,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,

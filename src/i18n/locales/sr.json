@@ -660,6 +660,38 @@
       "pairsHint": "Bitne boje onako kako ih vide izabrane oči. Broj pokazuje koliko se razlikuju: ispod 10 su skoro iste.",
       "without": "Bez pomoći",
       "with": "Uz pomoć"
+    },
+    "rayTracing": {
+      "level": "Ray tracing",
+      "levelHints": {
+        "0": "Nema zraka. Mapa senki, unapred napravljena slika sobe umesto refleksije i ista slaba svetlost svuda.",
+        "1": "Zraci samo za senke. Oštre su blizu predmeta, a mekše dalje od njega. Refleksije su i dalje unapred napravljena slika.",
+        "2": "Zraci za senke i refleksije. Ogledalo, lopte i pod sada prikazuju ono što je stvarno u sobi.",
+        "3": "Zraci za svu svetlost. Ona se odbija od zidova, pa se crvena i zelena šire na sve oko njih."
+      },
+      "samples": "Uzoraka po pikselu",
+      "samplesHint": "Više uzoraka znači manje zrna, ali i nekoliko puta više zraka. Najbolje se vidi kad je uklanjanje šuma isključeno.",
+      "denoiser": "Uklanjanje šuma",
+      "denoiserHints": {
+        "on": "Spaja prethodne frejmove i susedne piksele u čistu sliku.",
+        "off": "Ovo je ono što zraci stvarno daju: svaki piksel ima svoju nasumičnu grešku."
+      },
+      "light": "Veličina lampe",
+      "lights": {
+        "small": "Mala",
+        "large": "Velika"
+      },
+      "lightHint": "Veća lampa daje mekše senke, ali samo uz ray tracing. Za mapu senki ona je samo jedna tačka.",
+      "ball": "Žuta lopta",
+      "moving": "Kreće se",
+      "still": "Stoji",
+      "ballHints": {
+        "moving": "Potraži je u ogledalu i gledaj kako njena senka malo kasni za njom.",
+        "still": "Kad se ništa ne kreće, uklanjanje šuma stiže da skupi sve više frejmova, pa je slika sve čistija."
+      },
+      "perPixel": "Zraka po pikselu (prosek)",
+      "perFrame": "Zraka po frejmu",
+      "size": "Veličina slike"
     }
   },
   "categories": {
@@ -780,7 +812,12 @@
     "ray-tracing": {
       "name": "Ray tracing",
       "summary": "Simulacija pravih zraka svetlosti za verno osvetljenje, po ogromnoj ceni.",
-      "levels": ["Isključeno", "Nisko", "Visoko", "Path tracing"]
+      "levels": ["Isključeno", "Nisko", "Visoko", "Path tracing"],
+      "glance": {
+        "improves": "Realistične senke, refleksije i svetlost koja se odbija između površina",
+        "recommended": "Isključeno u takmičarskim igrama. U sporijim igrama za jednog igrača uključi ga zajedno sa apskejlingom, ako kartica zadrži dobar FPS.",
+        "aliases": "RTX, DXR, Ray Traced Reflections, Ray Traced Shadows, Ray Traced Global Illumination, RT Overdrive, Path Tracing, Hardware Ray Tracing"
+      }
     },
     "draw-distance": {
       "name": "Daljina prikaza i nivo detalja",
