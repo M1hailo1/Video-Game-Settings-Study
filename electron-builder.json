@@ -1,0 +1,9 @@
+{
+  "appId": "io.github.m1hailo1.settingslab",
+  "productName": "Settings Lab",
+  "directories": { "output": "release", "buildResources": "electron" },
+  "files": ["dist/**", "electron/main.js", "package.json", "!node_modules"],
+  "electronLanguages": ["en-US"],
+  "win": { "target": "portable", "icon": "electron/icon.png" },
+  "portable": { "artifactName": "Settings Lab.exe", "unpackDirName": "settings-lab" }
+}

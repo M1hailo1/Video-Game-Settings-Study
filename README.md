@@ -41,18 +41,19 @@ The site covers the settings found in the options menu of most PC and console ga
 
 ## Tech stack
 
-| Tool                                                                      | Why                                                |
-| ------------------------------------------------------------------------- | -------------------------------------------------- |
-| [React](https://react.dev)                                                | UI components                                      |
-| [React Router](https://reactrouter.com)                                   | Page navigation                                    |
-| [i18next](https://www.i18next.com) + react-i18next                        | Translations (English / Serbian)                   |
-| [Vite](https://vite.dev)                                                  | Fast dev server and build tool                     |
-| [Three.js](https://threejs.org)                                           | 3D rendering in the browser (WebGL)                |
-| [React Three Fiber](https://r3f.docs.pmnd.rs)                             | Lets you write Three.js scenes as React components |
-| [drei](https://drei.docs.pmnd.rs)                                         | Ready-made R3F helpers (camera controls…)          |
-| [react-markdown](https://github.com/remarkjs/react-markdown) + remark-gfm | Renders the theory text written in Markdown        |
-| [oxlint](https://oxc.rs) + [Prettier](https://prettier.io)                | Linting and consistent code formatting             |
-| [GitHub Pages](https://pages.github.com)                                  | Free static hosting                                |
+| Tool                                                                                    | Why                                                |
+| --------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| [React](https://react.dev)                                                              | UI components                                      |
+| [React Router](https://reactrouter.com)                                                 | Page navigation                                    |
+| [i18next](https://www.i18next.com) + react-i18next                                      | Translations (English / Serbian)                   |
+| [Vite](https://vite.dev)                                                                | Fast dev server and build tool                     |
+| [Three.js](https://threejs.org)                                                         | 3D rendering in the browser (WebGL)                |
+| [React Three Fiber](https://r3f.docs.pmnd.rs)                                           | Lets you write Three.js scenes as React components |
+| [drei](https://drei.docs.pmnd.rs)                                                       | Ready-made R3F helpers (camera controls…)          |
+| [react-markdown](https://github.com/remarkjs/react-markdown) + remark-gfm               | Renders the theory text written in Markdown        |
+| [oxlint](https://oxc.rs) + [Prettier](https://prettier.io)                              | Linting and consistent code formatting             |
+| [Electron](https://www.electronjs.org) + [electron-builder](https://www.electron.build) | Packs the site into an offline Windows app         |
+| [GitHub Pages](https://pages.github.com)                                                | Free static hosting                                |
 
 The site is fully static: there is no backend or database. Preferences such as language and theme are stored in the browser.
 
@@ -71,14 +72,22 @@ Then open the URL that Vite prints (usually http://localhost:5173).
 
 ### Scripts
 
-| Command                | What it does                            |
-| ---------------------- | --------------------------------------- |
-| `npm run dev`          | Start the local development server      |
-| `npm run build`        | Build the production site into `dist/`  |
-| `npm run preview`      | Serve the production build locally      |
-| `npm run lint`         | Check the code for problems             |
-| `npm run format`       | Format all files with Prettier          |
-| `npm run format:check` | Check formatting without changing files |
+| Command                | What it does                                  |
+| ---------------------- | --------------------------------------------- |
+| `npm run dev`          | Start the local development server            |
+| `npm run build`        | Build the production site into `dist/`        |
+| `npm run preview`      | Serve the production build locally            |
+| `npm run lint`         | Check the code for problems                   |
+| `npm run format`       | Format all files with Prettier                |
+| `npm run format:check` | Check formatting without changing files       |
+| `npm run desktop`      | Build the site and open it as a desktop app   |
+| `npm run exe`          | Pack everything into one `.exe` in `release/` |
+
+### Offline Windows app
+
+`npm run exe` creates `release/Settings Lab.exe`, a single file (about 100 MB) that needs no installation, no internet and no browser. It contains the same site as the web version, plus its own copy of Chromium. `electron/main.js` opens the window and gives the site its own `app://` address, so saved preferences work the same way as online. F11 switches full screen.
+
+The file isn't digitally signed, so Windows may show a SmartScreen warning on the first start: choose _More info_ → _Run anyway_.
 
 ## Project structure
 

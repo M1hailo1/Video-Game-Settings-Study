@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "lint": "oxlint",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "desktop": "vite build && electron .",
+    "exe": "vite build && electron-builder --win --publish never"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
@@ -27,8 +29,11 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
     "oxlint": "^1.94.0",
     "prettier": "^3.10.2",
     "vite": "^8.4.0"
-  }
+  },
+  "main": "electron/main.js"
 }
