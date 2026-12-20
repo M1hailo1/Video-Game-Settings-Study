@@ -352,6 +352,27 @@
       "side": "Svetlosti ostaje sa strane",
       "here": "Svetlosti ostaje pod lupom"
     },
+    "sharpening": {
+      "level": "Izoštravanje",
+      "levelHint": "Koliko jako se povećavaju razlike između susednih piksela.",
+      "method": "Način",
+      "methods": {
+        "simple": "Obično",
+        "adaptive": "Prilagodljivo"
+      },
+      "methodHints": {
+        "simple": "Sve izoštrava podjednako, pa jake ivice dobiju svetle i tamne konture (oreole). Najlakše se vidi na nivou Visoko, oko slova.",
+        "adaptive": "Kao CAS u igrama: blede detalje izoštrava jako, a ivice koje već imaju jak kontrast skoro ne dira, pa nema oreola."
+      },
+      "source": "Početna slika",
+      "sourceHint": "Rezolucija u kojoj se scena crta pre nego što se razvuče preko ekrana, kao kod upscalinga. Na 100% skoro da nema šta da se popravlja.",
+      "view": "Prikaz",
+      "final": "Konačna slika",
+      "change": "Samo promena",
+      "viewHint": "Prikazuje samo ono što izoštravanje doda ili oduzme, pojačano dvostruko. Sivo znači da se ništa nije promenilo.",
+      "size": "Scena se crta u",
+      "reads": "Čitanja teksture po pikselu"
+    },
     "spatial": {
       "mode": "Režim zvuka",
       "modes": {
@@ -982,8 +1003,13 @@
     },
     "sharpening": {
       "name": "Izoštravanje",
-      "summary": "Vraćanje detalja koje su anti-aliasing ili upscaling zamutili.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "summary": "Jasnije ivice kada anti-aliasing ili upscaling omekšaju sliku.",
+      "levels": ["Isključeno", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Utisak oštrine, ne stvarne detalje",
+        "recommended": "Nisko ili srednje uz upscaling ili TAA. Isključeno u punoj rezoluciji ili ako vidiš konture oko objekata.",
+        "aliases": "Sharpening, Sharpness, FidelityFX CAS, Image Sharpening"
+      }
     },
     "volume-mix": {
       "name": "Jačina zvuka",

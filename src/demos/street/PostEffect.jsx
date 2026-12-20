@@ -97,6 +97,7 @@ function loupeCorner(spot, max) {
 // draws the scene, runs one full-screen shader on it and shows the result with a magnifier.
 // The shader gets `image`, `resolution`, `time`, `frame` and everything in `values`.
 // space: 'linear' runs it on the HDR image, 'display' on the final colors after tone mapping.
+// renderScale below 1 draws the scene smaller and stretches it, like upscaling.
 // showBefore shows the untouched image, for the left side of the comparison.
 // spotRef holds the magnified point, 0 to 1. It follows the mouse, or the point `home` in the
 // scene while the mouse is elsewhere; only the main canvas moves it
@@ -104,6 +105,7 @@ function PostEffect({
   fragmentShader,
   values,
   space = 'linear',
+  renderScale = 1,
   enabled,
   loupe,
   spotRef,
@@ -120,8 +122,10 @@ function PostEffect({
   useEffect(() => {
     const width = Math.round(size.width * dpr)
     const height = Math.round(size.height * dpr)
-    Object.values(pipeline.targets).forEach((target) => target.setSize(width, height))
-  }, [pipeline, size, dpr])
+    const { scene, ...full } = pipeline.targets
+    scene.setSize(Math.round(width * renderScale), Math.round(height * renderScale))
+    Object.values(full).forEach((target) => target.setSize(width, height))
+  }, [pipeline, size, dpr, renderScale])
 
   useEffect(() => {
     if (showBefore || !surface) return
@@ -158,7 +162,7 @@ function PostEffect({
 
   useFrame(({ scene, camera, clock }) => {
     const { targets, effect, screen, toDisplay } = pipeline
-    const { width, height } = targets.scene
+    const { width, height } = targets.before
     gl.setRenderTarget(targets.scene)
     gl.render(scene, camera)
     toDisplay.render(gl, targets.before, targets.scene)

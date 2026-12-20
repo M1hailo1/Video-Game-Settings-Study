@@ -13,6 +13,7 @@ import { drawMotionBlur } from './motionBlur.js'
 import { drawRayTracing } from './rayTracing.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
+import { drawSharpening } from './sharpening.js'
 import { drawSpatialAudio } from './spatialAudio.js'
 import { drawSpeakerSetup } from './speakerSetup.js'
 import { drawTextureFiltering } from './textureFiltering.js'
@@ -35,6 +36,7 @@ export const previews = {
   'chromatic-aberration': drawChromaticAberration,
   'film-grain': drawFilmGrain,
   vignette: drawVignette,
+  sharpening: drawSharpening,
   'volume-mix': drawVolumeMix,
   'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,

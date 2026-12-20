@@ -352,6 +352,27 @@
       "side": "Light left at the sides",
       "here": "Light left under the magnifier"
     },
+    "sharpening": {
+      "level": "Sharpening",
+      "levelHint": "How strongly the differences between neighboring pixels are increased.",
+      "method": "Method",
+      "methods": {
+        "simple": "Simple",
+        "adaptive": "Adaptive"
+      },
+      "methodHints": {
+        "simple": "Sharpens everything equally, so strong edges get light and dark outlines (halos). Easiest to see on High, around the letters.",
+        "adaptive": "Like CAS in games: sharpens faint details strongly and leaves edges that already have strong contrast alone, so there are no halos."
+      },
+      "source": "Source image",
+      "sourceHint": "The resolution the scene is drawn in before it's stretched over the screen, like with upscaling. At 100% there's hardly anything to repair.",
+      "view": "View",
+      "final": "Final image",
+      "change": "Only the change",
+      "viewHint": "Shows only what sharpening adds or takes away, doubled. Gray means nothing changed.",
+      "size": "Scene drawn at",
+      "reads": "Texture reads per pixel"
+    },
     "spatial": {
       "mode": "Sound mode",
       "modes": {
@@ -982,8 +1003,13 @@
     },
     "sharpening": {
       "name": "Sharpening",
-      "summary": "Bringing back detail that anti-aliasing or upscaling blurred away.",
-      "levels": ["Off", "Low", "High"]
+      "summary": "Crisper edges after anti-aliasing or upscaling has softened the image.",
+      "levels": ["Off", "Low", "High"],
+      "glance": {
+        "improves": "The impression of sharpness, not real detail",
+        "recommended": "Low or medium with upscaling or TAA. Off at native resolution, or if you see outlines around objects.",
+        "aliases": "Sharpening, Sharpness, FidelityFX CAS, Image Sharpening"
+      }
     },
     "volume-mix": {
       "name": "Volume Mix",
