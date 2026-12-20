@@ -16,6 +16,7 @@ export const demos = {
   'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),
   'chromatic-aberration': lazy(() => import('./chromatic-aberration/ChromaticAberrationDemo.jsx')),
   'film-grain': lazy(() => import('./film-grain/FilmGrainDemo.jsx')),
+  vignette: lazy(() => import('./vignette/VignetteDemo.jsx')),
   'volume-mix': lazy(() => import('./volume-mix/VolumeMixDemo.jsx')),
   'speaker-setup': lazy(() => import('./speaker-setup/SpeakerSetupDemo.jsx')),
   'spatial-audio': lazy(() => import('./spatial-audio/SpatialAudioDemo.jsx')),

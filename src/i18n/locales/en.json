@@ -322,6 +322,36 @@
       "patterns": "New patterns per second",
       "asFps": "same as FPS"
     },
+    "vignette": {
+      "effect": "Vignette",
+      "effectHint": "Darkens the image toward the corners. Turn it off and on and watch where your eyes go.",
+      "strength": "Strength",
+      "strengths": {
+        "subtle": "Subtle",
+        "medium": "Medium",
+        "strong": "Strong"
+      },
+      "strengthHint": "How much light the corners lose: 40, 75 or 97%. Nothing changes in the center.",
+      "edge": "Edge",
+      "edges": {
+        "soft": "Soft",
+        "hard": "Hard"
+      },
+      "edgeHint": "Soft starts near the center and is hard to notice. Hard starts close to the corners, like looking through a pipe.",
+      "shape": "Shape",
+      "oval": "Oval",
+      "round": "Circle",
+      "shapeHint": "The oval follows the shape of the screen. The circle is what a real lens gives, so a wide screen gets darker at the sides than at the top and bottom.",
+      "tint": "Color",
+      "tints": {
+        "black": "Black",
+        "red": "Red"
+      },
+      "tintHint": "Red is the same effect, used by many games to warn you that you're low on health.",
+      "corner": "Light left in the corners",
+      "side": "Light left at the sides",
+      "here": "Light left under the magnifier"
+    },
     "spatial": {
       "mode": "Sound mode",
       "modes": {
@@ -943,7 +973,12 @@
     "vignette": {
       "name": "Vignette",
       "summary": "Darkened screen corners that pull your eye to the center.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "Focus on the middle of the screen",
+        "recommended": "Off in competitive and very dark games, otherwise as you like. It costs nothing.",
+        "aliases": "Vignette, Vignetting, Lens Effects, Post-processing"
+      }
     },
     "sharpening": {
       "name": "Sharpening",

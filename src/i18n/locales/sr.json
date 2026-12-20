@@ -322,6 +322,36 @@
       "patterns": "Novih šara u sekundi",
       "asFps": "koliko i FPS"
     },
+    "vignette": {
+      "effect": "Vinjeta",
+      "effectHint": "Zatamnjuje sliku ka uglovima. Isključi je i uključi i prati gde ti ide pogled.",
+      "strength": "Jačina",
+      "strengths": {
+        "subtle": "Blago",
+        "medium": "Srednje",
+        "strong": "Jako"
+      },
+      "strengthHint": "Koliko svetlosti uglovi izgube: 40, 75 ili 97%. U centru se ništa ne menja.",
+      "edge": "Ivica",
+      "edges": {
+        "soft": "Meka",
+        "hard": "Oštra"
+      },
+      "edgeHint": "Meka počinje blizu centra i teško se primećuje. Oštra počinje blizu uglova, kao da gledaš kroz cev.",
+      "shape": "Oblik",
+      "oval": "Oval",
+      "round": "Krug",
+      "shapeHint": "Oval prati oblik ekrana. Krug je ono što daje pravo sočivo, pa na širokom ekranu leva i desna strana potamne više nego gornja i donja.",
+      "tint": "Boja",
+      "tints": {
+        "black": "Crna",
+        "red": "Crvena"
+      },
+      "tintHint": "Crvena je isti efekat, kojim te mnoge igre upozoravaju da ti je ostalo malo zdravlja.",
+      "corner": "Svetlosti ostaje u uglovima",
+      "side": "Svetlosti ostaje sa strane",
+      "here": "Svetlosti ostaje pod lupom"
+    },
     "spatial": {
       "mode": "Režim zvuka",
       "modes": {
@@ -943,7 +973,12 @@
     "vignette": {
       "name": "Vinjeta",
       "summary": "Zatamnjeni uglovi ekrana koji vuku pogled ka centru.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Fokus na sredinu ekrana",
+        "recommended": "Isključeno u takmičarskim i veoma mračnim igrama, inače po ukusu. Ne košta ništa.",
+        "aliases": "Vignette, Vignetting, Lens Effects, Post-processing"
+      }
     },
     "sharpening": {
       "name": "Izoštravanje",

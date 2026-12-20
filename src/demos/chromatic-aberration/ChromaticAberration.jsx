@@ -1,11 +1,8 @@
 import { useFrame } from '@react-three/fiber'
 import { useMemo } from 'react'
 import PostEffect from '../street/PostEffect.jsx'
+import { write } from '../street/write.js'
 import { fragmentShader, shiftAt } from './shader.js'
-
-function write(ref, text) {
-  if (ref?.current && ref.current.textContent !== text) ref.current.textContent = text
-}
 
 function ChromaticAberration({
   strength,

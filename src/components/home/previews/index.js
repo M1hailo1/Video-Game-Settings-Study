@@ -16,6 +16,7 @@ import { drawShadowQuality } from './shadows.js'
 import { drawSpatialAudio } from './spatialAudio.js'
 import { drawSpeakerSetup } from './speakerSetup.js'
 import { drawTextureFiltering } from './textureFiltering.js'
+import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
 import { drawVsync } from './vsync.js'
 
@@ -33,6 +34,7 @@ export const previews = {
   'depth-of-field': drawDepthOfField,
   'chromatic-aberration': drawChromaticAberration,
   'film-grain': drawFilmGrain,
+  vignette: drawVignette,
   'volume-mix': drawVolumeMix,
   'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,
