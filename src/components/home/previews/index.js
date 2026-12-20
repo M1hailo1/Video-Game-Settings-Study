@@ -5,6 +5,7 @@ import { drawChromaticAberration } from './chromaticAberration.js'
 import { drawColorblindMode } from './colorblindMode.js'
 import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
+import { drawDisplayMode } from './displayMode.js'
 import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
 import { drawFilmGrain } from './filmGrain.js'
@@ -25,6 +26,7 @@ import { drawVsync } from './vsync.js'
 // draw(ctx, width, height, levelIndex, dpr); the level index matches settings.<id>.levels
 export const previews = {
   resolution: drawResolution,
+  'display-mode': drawDisplayMode,
   vsync: drawVsync,
   'frame-rate-limit': drawFrameRateLimit,
   'anti-aliasing': drawAntiAliasing,

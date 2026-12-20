@@ -13,7 +13,7 @@ export const categories = [
 // status: 'planned' until the demo exists, then 'ready'
 export const settings = [
   { id: 'resolution', badge: 'RES', category: 'display', status: 'ready' },
-  { id: 'display-mode', badge: 'WIN', category: 'display', status: 'planned' },
+  { id: 'display-mode', badge: 'WIN', category: 'display', status: 'ready' },
   { id: 'vsync', badge: 'VS', category: 'display', status: 'ready' },
   { id: 'frame-rate-limit', badge: 'FPS', category: 'display', status: 'ready' },
   { id: 'brightness', badge: 'GAM', category: 'display', status: 'planned' },
@@ -61,6 +61,7 @@ export const settings = [
 // for the "At a glance" card next to the theory: cost from 1 (almost free) to 5 (very expensive)
 export const costs = {
   resolution: { performance: 5, memory: 3 },
+  'display-mode': { performance: 1, memory: 1 },
   vsync: { performance: 2, memory: 1 },
   'frame-rate-limit': { performance: 1, memory: 1 },
   'anti-aliasing': { performance: 3, memory: 2 },

@@ -100,6 +100,69 @@
       "pixels": "Pixels to draw",
       "pixelsValue": "{{percent}}% of native"
     },
+    "displayMode": {
+      "mode": "Display mode",
+      "modeHints": {
+        "windowed": "An ordinary window with a title bar. Windows puts its picture together with everything else on the desktop, which adds a little delay.",
+        "borderless": "A window without a frame, as large as the screen. It looks like full screen, but other windows can still come on top.",
+        "fullscreen": "The game takes over the whole monitor (exclusive fullscreen). The shortest path to the screen, but leaving the game takes time."
+      },
+      "resolution": "Game resolution",
+      "resolutionHints": {
+        "windowed": "In a window the resolution is also the size of the window. 1920×1080 doesn't fit next to the title bar and the taskbar, so the window gets smaller.",
+        "borderless": "The window stays as large as the screen and the game stretches its image. Many games lock this to the desktop's resolution.",
+        "fullscreen": "The monitor switches to the new resolution and stretches it over the whole screen."
+      },
+      "try": "Try it",
+      "send": "Send a message",
+      "status": {
+        "switching": "The monitor is being handed over, so the screen is black for a moment…",
+        "held": "The message arrived, but exclusive fullscreen doesn't show it. You'll see it when you leave the game with Alt + Tab.",
+        "noticed": "The message popped up in the corner, on top of everything else.",
+        "windowed": {
+          "game": "The game is in front. The browser is behind it, and the taskbar is always visible.",
+          "desktop": "The browser came to the front at once. The game is still running behind it."
+        },
+        "borderless": {
+          "game": "The game covers the whole screen, even the taskbar.",
+          "desktop": "The browser came to the front at once. The game is still running behind it."
+        },
+        "fullscreen": {
+          "game": "The game has the monitor all to itself.",
+          "desktop": "The game is minimized and paused. Going back takes just as long."
+        }
+      },
+      "drawnAt": "Game drawn at",
+      "owner": "Image sent by",
+      "owners": {
+        "windowed": "Windows",
+        "borderless": "game or Windows",
+        "fullscreen": "game"
+      },
+      "delay": "Added delay",
+      "delays": {
+        "windowed": "up to 1 refresh",
+        "borderless": "mostly none",
+        "fullscreen": "none"
+      },
+      "instant": "instant",
+      "slow": "1 to 3 s",
+      "real": "Show the demo on your whole screen",
+      "realExit": "Leave full screen",
+      "realHint": "This is real, and it works like borderless: a browser can't take over the monitor. Esc brings you back.",
+      "screen": {
+        "game": "Desert Drive",
+        "tab": "Desert Drive wiki",
+        "heading": "How to beat the last boss",
+        "message": "Are you coming online?",
+        "chat": [
+          "Are you playing tonight?",
+          "Already in the game",
+          "Wait for me, 5 minutes",
+          "Okay!"
+        ]
+      }
+    },
     "anti-aliasing": {
       "method": "Method",
       "methods": {
@@ -863,7 +926,12 @@
     "display-mode": {
       "name": "Display Mode",
       "summary": "Fullscreen, borderless or windowed, and why it can change input lag.",
-      "levels": ["Windowed", "Borderless", "Fullscreen"]
+      "levels": ["Windowed", "Borderless", "Fullscreen"],
+      "glance": {
+        "improves": "How fast you can leave the game, and a little input lag",
+        "recommended": "Borderless for most people. Fullscreen for competitive and older games. A window when you need to see something else too.",
+        "aliases": "Display Mode, Window Mode, Screen Mode, Fullscreen, Exclusive Fullscreen, Borderless Windowed, Windowed Fullscreen"
+      }
     },
     "vsync": {
       "name": "V-Sync",

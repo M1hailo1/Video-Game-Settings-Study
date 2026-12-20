@@ -5,6 +5,7 @@ export const PreviewDemo = lazy(() => import('./PreviewDemo.jsx'))
 
 export const demos = {
   resolution: lazy(() => import('./resolution/ResolutionDemo.jsx')),
+  'display-mode': lazy(() => import('./display-mode/DisplayModeDemo.jsx')),
   vsync: lazy(() => import('./vsync/VsyncDemo.jsx')),
   'frame-rate-limit': lazy(() => import('./frame-rate-limit/FrameRateLimitDemo.jsx')),
   'anti-aliasing': lazy(() => import('./anti-aliasing/AntiAliasingDemo.jsx')),

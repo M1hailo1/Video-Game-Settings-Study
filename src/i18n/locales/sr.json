@@ -100,6 +100,64 @@
       "pixels": "Piksela za iscrtavanje",
       "pixelsValue": "{{percent}}% od izvorne"
     },
+    "displayMode": {
+      "mode": "Režim prikaza",
+      "modeHints": {
+        "windowed": "Običan prozor sa naslovnom trakom. Windows slaže njegovu sliku sa svim ostalim na radnoj površini, što dodaje malo kašnjenja.",
+        "borderless": "Prozor bez okvira, veličine ekrana. Izgleda kao ceo ekran, ali drugi prozori i dalje mogu da dođu preko njega.",
+        "fullscreen": "Igra preuzima ceo monitor (ekskluzivni režim). Najkraći put do ekrana, ali izlazak iz igre traje."
+      },
+      "resolution": "Rezolucija igre",
+      "resolutionHints": {
+        "windowed": "U prozoru je rezolucija isto što i veličina prozora. 1920×1080 ne može da stane pored naslovne trake i trake zadataka, pa se prozor smanji.",
+        "borderless": "Prozor ostaje veličine ekrana, a igra razvuče svoju sliku. Mnoge igre ovo zaključaju na rezoluciju radne površine.",
+        "fullscreen": "Monitor se prebaci na novu rezoluciju i razvuče je preko celog ekrana."
+      },
+      "try": "Isprobaj",
+      "send": "Pošalji poruku",
+      "status": {
+        "switching": "Monitor se predaje, pa je ekran na trenutak crn…",
+        "held": "Poruka je stigla, ali se preko celog ekrana ne prikazuje. Videćeš je kada izađeš iz igre sa Alt + Tab.",
+        "noticed": "Poruka je iskočila u uglu, preko svega ostalog.",
+        "windowed": {
+          "game": "Igra je napred. Pregledač je iza nje, a traka zadataka se uvek vidi.",
+          "desktop": "Pregledač je odmah došao napred. Igra i dalje radi iza njega."
+        },
+        "borderless": {
+          "game": "Igra prekriva ceo ekran, čak i traku zadataka.",
+          "desktop": "Pregledač je odmah došao napred. Igra i dalje radi iza njega."
+        },
+        "fullscreen": {
+          "game": "Igra ima ceo monitor samo za sebe.",
+          "desktop": "Igra je spuštena i pauzirana. Povratak traje isto toliko."
+        }
+      },
+      "drawnAt": "Igra se crta u",
+      "owner": "Sliku šalje",
+      "owners": {
+        "windowed": "Windows",
+        "borderless": "igra ili Windows",
+        "fullscreen": "igra"
+      },
+      "delay": "Dodatno kašnjenje",
+      "delays": {
+        "windowed": "do 1 osvežavanja",
+        "borderless": "uglavnom nula",
+        "fullscreen": "nula"
+      },
+      "instant": "odmah",
+      "slow": "1 do 3 s",
+      "real": "Prikaži demo preko celog tvog ekrana",
+      "realExit": "Izađi iz celog ekrana",
+      "realHint": "Ovo je pravo, i radi kao režim bez okvira: pregledač ne može da preuzme monitor. Esc te vraća nazad.",
+      "screen": {
+        "game": "Desert Drive",
+        "tab": "Desert Drive wiki",
+        "heading": "Kako pobediti bosa",
+        "message": "Dolaziš onlajn?",
+        "chat": ["Igraš večeras?", "Već sam u igri", "Sačekaj me 5 minuta", "Važi!"]
+      }
+    },
     "anti-aliasing": {
       "method": "Metoda",
       "methods": {
@@ -863,7 +921,12 @@
     "display-mode": {
       "name": "Režim prikaza",
       "summary": "Ceo ekran, bez okvira ili u prozoru, i zašto to može da utiče na kašnjenje unosa.",
-      "levels": ["Prozor", "Bez okvira", "Ceo ekran"]
+      "levels": ["Prozor", "Bez okvira", "Ceo ekran"],
+      "glance": {
+        "improves": "Koliko brzo izlaziš iz igre i malo kašnjenje unosa",
+        "recommended": "Bez okvira za većinu ljudi. Ceo ekran za takmičarske i starije igre. Prozor kada moraš da gledaš i nešto drugo.",
+        "aliases": "Display Mode, Window Mode, Screen Mode, Fullscreen, Exclusive Fullscreen, Borderless Windowed, Windowed Fullscreen"
+      }
     },
     "vsync": {
       "name": "V-Sync",

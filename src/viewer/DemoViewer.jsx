@@ -43,7 +43,7 @@ function DemoViewer({
   const [offLabel, onLabel] = compare?.labels ?? [t('viewer.off'), t('viewer.on')]
 
   return (
-    <div className={styles.viewer}>
+    <div className={styles.viewer} data-viewer>
       <div className={styles.stage} style={{ '--split': `${split}%` }}>
         <div ref={surfaceRef} className={styles.surface}>
           {showCompare && (
