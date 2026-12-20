@@ -68,20 +68,19 @@ function setUniforms(fsQuad, values) {
 }
 
 function createPipeline(gl, fragmentShader) {
-  const hdr = { type: HalfFloatType, depthBuffer: false }
   const display = { depthBuffer: false }
   const targets = {
     scene: new WebGLRenderTarget(1, 1, {
       type: HalfFloatType,
       samples: Math.min(4, gl.capabilities.maxSamples),
     }),
-    effect: new WebGLRenderTarget(1, 1, hdr),
+    effect: new WebGLRenderTarget(1, 1, { type: HalfFloatType, depthBuffer: false }),
     before: new WebGLRenderTarget(1, 1, display),
     after: new WebGLRenderTarget(1, 1, display),
   }
   return {
     targets,
-    effect: quad(fragmentShader, { image: { value: targets.scene.texture } }),
+    effect: quad(fragmentShader, {}),
     screen: quad(screenShader, {
       before: { value: targets.before.texture },
       pixels: { value: LOUPE_PIXELS },
@@ -96,11 +95,21 @@ function loupeCorner(spot, max) {
 }
 
 // draws the scene, runs one full-screen shader on it and shows the result with a magnifier.
-// The shader gets `image` (linear HDR), `resolution` and everything in `values`.
+// The shader gets `image`, `resolution`, `time`, `frame` and everything in `values`.
+// space: 'linear' runs it on the HDR image, 'display' on the final colors after tone mapping.
 // showBefore shows the untouched image, for the left side of the comparison.
 // spotRef holds the magnified point, 0 to 1. It follows the mouse, or the point `home` in the
 // scene while the mouse is elsewhere; only the main canvas moves it
-function PostEffect({ fragmentShader, values, enabled, loupe, spotRef, home, showBefore = false }) {
+function PostEffect({
+  fragmentShader,
+  values,
+  space = 'linear',
+  enabled,
+  loupe,
+  spotRef,
+  home,
+  showBefore = false,
+}) {
   const gl = useThree((state) => state.gl)
   const size = useThree((state) => state.size)
   const dpr = useThree((state) => state.viewport.dpr)
@@ -147,17 +156,24 @@ function PostEffect({ fragmentShader, values, enabled, loupe, spotRef, home, sho
     [pipeline],
   )
 
-  useFrame(({ scene, camera }) => {
+  useFrame(({ scene, camera, clock }) => {
     const { targets, effect, screen, toDisplay } = pipeline
     const { width, height } = targets.scene
     gl.setRenderTarget(targets.scene)
     gl.render(scene, camera)
     toDisplay.render(gl, targets.before, targets.scene)
     if (enabled) {
-      setUniforms(effect, { ...values, resolution: new Vector2(width, height) })
-      gl.setRenderTarget(targets.effect)
+      const linear = space === 'linear'
+      setUniforms(effect, {
+        ...values,
+        image: (linear ? targets.scene : targets.before).texture,
+        resolution: new Vector2(width, height),
+        time: clock.elapsedTime,
+        frame: gl.info.render.frame,
+      })
+      gl.setRenderTarget(linear ? targets.effect : targets.after)
       effect.render(gl)
-      toDisplay.render(gl, targets.after, targets.effect)
+      if (linear) toDisplay.render(gl, targets.after, targets.effect)
     }
 
     if (!showBefore && !hovering.current) {

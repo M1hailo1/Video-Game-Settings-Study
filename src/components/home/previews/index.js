@@ -7,6 +7,7 @@ import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
 import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
+import { drawFilmGrain } from './filmGrain.js'
 import { drawFrameRateLimit } from './frameRateLimit.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawRayTracing } from './rayTracing.js'
@@ -31,6 +32,7 @@ export const previews = {
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,
   'chromatic-aberration': drawChromaticAberration,
+  'film-grain': drawFilmGrain,
   'volume-mix': drawVolumeMix,
   'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,

@@ -298,6 +298,30 @@
       "here": "Shift under the magnifier",
       "reads": "Texture reads per pixel"
     },
+    "filmGrain": {
+      "level": "Film grain",
+      "levelHint": "How much each pixel may get randomly brighter or darker. Easiest to see on the dark walls.",
+      "size": "Grain size",
+      "sizeHint": "In image pixels. Larger grain is easier to see, but looks rougher and covers small details, like the menu on the wall.",
+      "motion": "Motion",
+      "motions": {
+        "frozen": "Frozen",
+        "film": "24 / s",
+        "frame": "Every frame"
+      },
+      "motionHints": {
+        "frozen": "The same pattern all the time. Rotate the camera: the scene moves, but the specks stay glued to the screen like dirt.",
+        "film": "A new pattern 24 times per second, as often as a film changes its frames.",
+        "frame": "A new pattern on every frame. At a high FPS your eye blends several into one, so the same grain looks weaker."
+      },
+      "color": "Color",
+      "mono": "Gray",
+      "colored": "Colored",
+      "colorHint": "Gray grain only changes brightness, like black and white film. Colored grain is random for red, green and blue separately, like a phone photo taken in the dark.",
+      "change": "Typical change per pixel",
+      "patterns": "New patterns per second",
+      "asFps": "same as FPS"
+    },
     "spatial": {
       "mode": "Sound mode",
       "modes": {
@@ -909,7 +933,12 @@
     "film-grain": {
       "name": "Film Grain",
       "summary": "Moving noise over the image for a cinematic look.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Low", "High"],
+      "glance": {
+        "improves": "The look of real film, not its clarity",
+        "recommended": "Whichever you like better. Off for a clean image, in competitive games and when you stream.",
+        "aliases": "Film Grain, Grain, Noise, Film Effects"
+      }
     },
     "vignette": {
       "name": "Vignette",

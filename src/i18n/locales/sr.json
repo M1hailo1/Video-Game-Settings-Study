@@ -298,6 +298,30 @@
       "here": "Razmak pod lupom",
       "reads": "Čitanja teksture po pikselu"
     },
+    "filmGrain": {
+      "level": "Filmsko zrno",
+      "levelHint": "Koliko svaki piksel sme nasumično da postane svetliji ili tamniji. Najlakše se vidi na tamnim zidovima.",
+      "size": "Veličina zrna",
+      "sizeHint": "U pikselima slike. Krupnije zrno se lakše vidi, ali izgleda grublje i prekriva sitne detalje, kao meni na zidu.",
+      "motion": "Kretanje",
+      "motions": {
+        "frozen": "Zamrznuto",
+        "film": "24 / s",
+        "frame": "Svaki frejm"
+      },
+      "motionHints": {
+        "frozen": "Stalno ista šara. Okreni kameru: scena se pomera, a tačkice ostaju zalepljene za ekran kao prljavština.",
+        "film": "Nova šara 24 puta u sekundi, koliko se često menjaju sličice na filmu.",
+        "frame": "Nova šara u svakom frejmu. Na visokom FPS-u oko spoji nekoliko njih u jednu, pa isto zrno deluje slabije."
+      },
+      "color": "Boja",
+      "mono": "Sivo",
+      "colored": "Šareno",
+      "colorHint": "Sivo zrno menja samo osvetljenost, kao crno-beli film. Šareno je nasumično posebno za crvenu, zelenu i plavu, kao fotografija telefonom u mraku.",
+      "change": "Tipična promena piksela",
+      "patterns": "Novih šara u sekundi",
+      "asFps": "koliko i FPS"
+    },
     "spatial": {
       "mode": "Režim zvuka",
       "modes": {
@@ -909,7 +933,12 @@
     "film-grain": {
       "name": "Filmsko zrno",
       "summary": "Pokretni šum preko slike za filmski izgled.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Utisak pravog filma, ne jasnoću slike",
+        "recommended": "Kako ti se više sviđa. Isključeno za čistu sliku, u takmičarskim igrama i kada strimuješ.",
+        "aliases": "Film Grain, Grain, Noise, Film Effects"
+      }
     },
     "vignette": {
       "name": "Vinjeta",
