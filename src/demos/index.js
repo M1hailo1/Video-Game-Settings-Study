@@ -14,6 +14,7 @@ export const demos = {
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
   'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
   'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),
+  'lens-flare': lazy(() => import('./lens-flare/LensFlareDemo.jsx')),
   'chromatic-aberration': lazy(() => import('./chromatic-aberration/ChromaticAberrationDemo.jsx')),
   'film-grain': lazy(() => import('./film-grain/FilmGrainDemo.jsx')),
   vignette: lazy(() => import('./vignette/VignetteDemo.jsx')),

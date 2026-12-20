@@ -266,6 +266,45 @@
       "backgroundBlur": "Radijus zamućenja pozadine",
       "reads": "Čitanja teksture po pikselu"
     },
+    "lensFlare": {
+      "effect": "Odsjaj sočiva",
+      "effectHint": "Svetlost koja se odbija unutar objektiva pre nego što stigne do slike. Okreći kameru i gledaj kako krugovi klize preko ekrana.",
+      "style": "Stil",
+      "styles": {
+        "classic": "Klasičan",
+        "cinematic": "Filmski"
+      },
+      "styleHints": {
+        "classic": "Kao običan foto-objektiv: zraci, prsten i obojeni krugovi na liniji kroz centar ekrana.",
+        "cinematic": "Kao anamorfni filmski objektiv: duga plava horizontalna pruga, prepoznatljiva iz naučnofantastičnih filmova."
+      },
+      "method": "Način",
+      "methods": {
+        "sprites": "Sličice",
+        "image": "Iz slike"
+      },
+      "methodHints": {
+        "sprites": "Gotove sličice koje se crtaju za tri ručno izabrana svetla: sunce i dva fara. Izblede kada nešto zakloni svetlo.",
+        "image": "Svaki piksel svetliji od bele pravi svoj odsjaj. Niko ne mora da označava svetla, ali je izgled teže kontrolisati."
+      },
+      "strength": "Jačina",
+      "strengths": {
+        "subtle": "Blago",
+        "medium": "Srednje",
+        "strong": "Jako"
+      },
+      "view": "Prikaz",
+      "final": "Konačna slika",
+      "onlyFlare": "Samo odsjaj",
+      "sun": "Sunce",
+      "still": "Miruje",
+      "moving": "Kreće se",
+      "sunHint": "Sunce koje se kreće prolazi iza bora, a odsjaj bledi dok ga drvo zaklanja.",
+      "sources": "Izvori odsjaja",
+      "everyPixel": "svetli pikseli",
+      "sprites": "Nacrtanih sličica",
+      "passes": "Dodatnih prolaza po frejmu"
+    },
     "loupe": {
       "label": "Lupa",
       "hint": "Prikazuje piksele ispod miša 6 puta uvećane, bez efekta i sa njim.",
@@ -969,7 +1008,12 @@
     "lens-flare": {
       "name": "Odsjaj sočiva",
       "summary": "Pruge i krugovi koji se pojave kad pogledaš ka jakom svetlu.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Koliko jaka svetla zaslepljuju",
+        "recommended": "Po ukusu u sporijim igrama. Isključeno u takmičarskim, jer može da sakrije protivnike blizu svetla.",
+        "aliases": "Lens Flare, Lens Flares, Anamorphic Flares, Lens Effects"
+      }
     },
     "chromatic-aberration": {
       "name": "Hromatska aberacija",

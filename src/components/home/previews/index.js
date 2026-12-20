@@ -9,6 +9,7 @@ import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
 import { drawFilmGrain } from './filmGrain.js'
 import { drawFrameRateLimit } from './frameRateLimit.js'
+import { drawLensFlare } from './lensFlare.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawRayTracing } from './rayTracing.js'
 import { drawResolution } from './resolution.js'
@@ -33,6 +34,7 @@ export const previews = {
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,
+  'lens-flare': drawLensFlare,
   'chromatic-aberration': drawChromaticAberration,
   'film-grain': drawFilmGrain,
   vignette: drawVignette,

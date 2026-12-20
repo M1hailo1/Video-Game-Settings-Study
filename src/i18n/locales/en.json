@@ -266,6 +266,45 @@
       "backgroundBlur": "Background blur radius",
       "reads": "Texture reads per pixel"
     },
+    "lensFlare": {
+      "effect": "Lens flare",
+      "effectHint": "Light that bounces around inside the lens before it reaches the picture. Rotate the camera and watch the circles slide across the screen.",
+      "style": "Style",
+      "styles": {
+        "classic": "Classic",
+        "cinematic": "Cinematic"
+      },
+      "styleHints": {
+        "classic": "Like an ordinary photo lens: rays, a ring and colored circles on a line through the center of the screen.",
+        "cinematic": "Like an anamorphic film lens: a long blue horizontal streak, the well-known look of science fiction films."
+      },
+      "method": "Method",
+      "methods": {
+        "sprites": "Sprites",
+        "image": "From the image"
+      },
+      "methodHints": {
+        "sprites": "Ready-made pictures drawn for three lights chosen by hand: the sun and the headlights. They fade when something covers the light.",
+        "image": "Every pixel brighter than white makes its own flare. Nobody has to mark the lights, but the look is harder to control."
+      },
+      "strength": "Strength",
+      "strengths": {
+        "subtle": "Subtle",
+        "medium": "Medium",
+        "strong": "Strong"
+      },
+      "view": "View",
+      "final": "Final image",
+      "onlyFlare": "Only the flare",
+      "sun": "Sun",
+      "still": "Still",
+      "moving": "Moving",
+      "sunHint": "The moving sun passes behind a pine, and the flare fades as the tree covers it.",
+      "sources": "Flare sources",
+      "everyPixel": "bright pixels",
+      "sprites": "Sprites drawn",
+      "passes": "Extra passes per frame"
+    },
     "loupe": {
       "label": "Magnifier",
       "hint": "Shows the pixels under the mouse 6 times larger, without and with the effect.",
@@ -969,7 +1008,12 @@
     "lens-flare": {
       "name": "Lens Flare",
       "summary": "The streaks and rings that appear when you look toward a bright light.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "How blinding bright lights look",
+        "recommended": "As you like in slower games. Off in competitive ones, because it can hide enemies near a light.",
+        "aliases": "Lens Flare, Lens Flares, Anamorphic Flares, Lens Effects"
+      }
     },
     "chromatic-aberration": {
       "name": "Chromatic Aberration",
