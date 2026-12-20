@@ -237,6 +237,53 @@
       "pause": "Pauzirano",
       "motionHint": "Tanke linije u pokretu trepere bez anti-aliasinga i pokazuju kako TAA razmazuje sliku."
     },
+    "upscaling": {
+      "quality": "Kvalitet",
+      "ultra": "Ultra performanse",
+      "qualityHint": "Igra crta {{value}} širine i visine, a ostatak se rekonstruiše.",
+      "offHint": "Crta se svaki piksel na ekranu.",
+      "method": "Metoda",
+      "methods": {
+        "stretch": "Razvučeno",
+        "spatial": "FSR 1",
+        "temporal": "Vremenski"
+      },
+      "methodHints": {
+        "stretch": "Mala slika se samo razvuče, kao kod niskog render scale-a.",
+        "spatial": "Nađe ivice u jednom frejmu i iscrta ih glatko. Ne može da vrati detalje koji nisu nacrtani.",
+        "temporal": "Kao FSR 2 i DLSS: skuplja piksele iz mnogo frejmova i prati kako se stvari kreću. Ovo je naša pojednostavljena verzija, bez veštačke inteligencije."
+      },
+      "sharpness": "Izoštravanje",
+      "sharpnessHint": "Nadoknađuje mekoću koju upscaling ostavlja. Ne važi za razvučenu sliku.",
+      "view": "Prikaz",
+      "views": {
+        "image": "Gotova slika",
+        "drawn": "Nacrtani pikseli",
+        "motion": "Vektori kretanja"
+      },
+      "viewHints": {
+        "image": "Ono što igrač vidi.",
+        "spatial": "Ono što igrač vidi. Vektori kretanja postoje samo kod vremenske metode.",
+        "drawn": "Samo pikseli koje je grafička kartica zaista izračunala u ovom frejmu, uvećani preko celog ekrana.",
+        "motion": "Boja pokazuje u kom smeru se piksel kreće, a crno stoji. Okreni kameru."
+      },
+      "wheel": "Panoramski točak",
+      "wheelSpins": "Okreće se",
+      "wheelStands": "Stoji",
+      "wheelHint": "Zaustavi ga i gledaj koliko brzo slika postane čista.",
+      "demanding": "Zahtevna igra",
+      "demandingHint": "Ova scena je prelaka za većinu kartica. Uključi da svaki piksel dobije posla kao u velikoj igri (oko 40 FPS-a bez upscalinga), pa menjaj kvalitet i gledaj FPS.",
+      "loupeHint": "Prikazuje piksele ispod miša 6 puta uvećane: nacrtane i gotove.",
+      "loupeDrawn": "Nacrtano",
+      "loupeShown": "Gotovo",
+      "native": "Bez upscalinga",
+      "drawnSize": "Nacrtano",
+      "shownSize": "Prikazano",
+      "share": "Udeo nacrtanih piksela",
+      "sceneTime": "GPU: crtanje scene",
+      "upscaleTime": "GPU: upscaling",
+      "timeHint": "Vremena se mere dok je zahtevna igra uključena. Crtica znači da nema šta da se meri ili da pregledač ne daje GPU vremena."
+    },
     "texture-filtering": {
       "filter": "Filter",
       "filters": {
@@ -1149,7 +1196,12 @@
     "upscaling": {
       "name": "Upscaling (DLSS / FSR / XeSS)",
       "summary": "Crtanje manje piksela i rekonstrukcija ostatka, za veliki skok FPS-a.",
-      "levels": ["Isključeno", "Kvalitet", "Balans", "Performanse"]
+      "levels": ["Isključeno", "Kvalitet", "Balans", "Performanse"],
+      "glance": {
+        "improves": "FPS, jer se crta mnogo manje piksela. Slika je malo mekša, ponekad sa tragovima",
+        "recommended": "Kvalitet, ako ti treba više FPS-a: DLSS na RTX karticama, inače najnoviji FSR ili XeSS koji igra ima. Performanse samo u 4K.",
+        "aliases": "DLSS, FSR, XeSS, PSSR, TSR, Super Resolution, DLAA, Resolution Scaling"
+      }
     },
     "frame-generation": {
       "name": "Generisanje frejmova",

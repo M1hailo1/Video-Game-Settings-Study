@@ -24,6 +24,7 @@ import { drawSubtitles } from './subtitles.js'
 import { drawUiScale } from './uiScale.js'
 import { drawHoldToggle } from './holdToggle.js'
 import { drawTextureFiltering } from './textureFiltering.js'
+import { drawUpscaling } from './upscaling.js'
 import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
 import { drawVsync } from './vsync.js'
@@ -37,6 +38,7 @@ export const previews = {
   brightness: drawBrightness,
   hdr: drawHdr,
   'anti-aliasing': drawAntiAliasing,
+  upscaling: drawUpscaling,
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,
   'ray-tracing': drawRayTracing,

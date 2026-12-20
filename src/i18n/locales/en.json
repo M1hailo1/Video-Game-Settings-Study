@@ -242,6 +242,53 @@
       "pause": "Paused",
       "motionHint": "Moving thin lines flicker (\"crawl\") without anti-aliasing, and show TAA's smearing."
     },
+    "upscaling": {
+      "quality": "Quality",
+      "ultra": "Ultra Performance",
+      "qualityHint": "The game draws {{value}} of the width and height, and the rest is rebuilt.",
+      "offHint": "Every pixel on the screen is drawn.",
+      "method": "Method",
+      "methods": {
+        "stretch": "Stretched",
+        "spatial": "FSR 1",
+        "temporal": "Temporal"
+      },
+      "methodHints": {
+        "stretch": "The small picture is only stretched, like with a low render scale.",
+        "spatial": "Finds the edges in a single frame and redraws them smoothly. It can't bring back details that weren't drawn.",
+        "temporal": "Like FSR 2 and DLSS: collects pixels from many frames and follows how things move. This is our simplified version, without AI."
+      },
+      "sharpness": "Sharpening",
+      "sharpnessHint": "Makes up for the softness that upscaling leaves. It doesn't apply to the stretched picture.",
+      "view": "View",
+      "views": {
+        "image": "Finished image",
+        "drawn": "Drawn pixels",
+        "motion": "Motion vectors"
+      },
+      "viewHints": {
+        "image": "What the player sees.",
+        "spatial": "What the player sees. Motion vectors exist only with the temporal method.",
+        "drawn": "Only the pixels the graphics card really calculated in this frame, enlarged to fill the screen.",
+        "motion": "The color shows the direction each pixel moves in, and black stands still. Rotate the camera."
+      },
+      "wheel": "Ferris wheel",
+      "wheelSpins": "Spinning",
+      "wheelStands": "Standing still",
+      "wheelHint": "Stop it and watch how quickly the picture becomes clean.",
+      "demanding": "Demanding game",
+      "demandingHint": "This scene is too easy for most cards. Turn it on to give every pixel as much work as in a big game (about 40 FPS without upscaling), then change the quality and watch the FPS.",
+      "loupeHint": "Shows the pixels under the mouse 6 times larger: the drawn ones and the finished ones.",
+      "loupeDrawn": "Drawn",
+      "loupeShown": "Finished",
+      "native": "Without upscaling",
+      "drawnSize": "Drawn",
+      "shownSize": "Shown",
+      "share": "Share of pixels drawn",
+      "sceneTime": "GPU: drawing the scene",
+      "upscaleTime": "GPU: upscaling",
+      "timeHint": "The times are measured while the demanding game is on. A dash means there's nothing to measure, or that your browser doesn't give out GPU times."
+    },
     "texture-filtering": {
       "filter": "Filter",
       "filters": {
@@ -1154,7 +1201,12 @@
     "upscaling": {
       "name": "Upscaling (DLSS / FSR / XeSS)",
       "summary": "Drawing fewer pixels and rebuilding the rest, for a big FPS boost.",
-      "levels": ["Off", "Quality", "Balanced", "Performance"]
+      "levels": ["Off", "Quality", "Balanced", "Performance"],
+      "glance": {
+        "improves": "FPS, by drawing far fewer pixels. The image is a bit softer, sometimes with trails",
+        "recommended": "Quality, if you need more FPS: DLSS on RTX cards, otherwise the newest FSR or XeSS the game has. Performance mode only in 4K.",
+        "aliases": "DLSS, FSR, XeSS, PSSR, TSR, Super Resolution, DLAA, Resolution Scaling"
+      }
     },
     "frame-generation": {
       "name": "Frame Generation",
