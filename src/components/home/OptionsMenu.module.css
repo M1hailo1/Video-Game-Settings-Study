@@ -241,6 +241,55 @@
   text-overflow: ellipsis;
 }
 
+/* above the link's ::after so it gets its own hover */
+.heavy {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--color-warning) 14%, transparent);
+  color: var(--color-warning);
+  cursor: help;
+}
+
+.tip {
+  position: absolute;
+  z-index: 3;
+  left: 78px;
+  top: calc(100% - 6px);
+  width: max-content;
+  max-width: min(300px, calc(100% - 102px));
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+  box-shadow: var(--shadow-card-hover);
+  color: var(--color-text);
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: normal;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition:
+    opacity 0.15s,
+    transform 0.15s,
+    visibility 0.15s;
+}
+
+.row:has(.heavy:hover) .tip,
+.row:has(.rowLink:focus-visible) .tip {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
 /* not built yet: dimmed until its demo is ready */
 .planned .rowLink,
 .planned .picker {

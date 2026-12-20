@@ -39,7 +39,8 @@
       "keyTabs": "Promeni karticu",
       "keySelect": "Izaberi",
       "keyChange": "Promeni nivo",
-      "keyOpen": "Otvori"
+      "keyOpen": "Otvori",
+      "heavy": "Ovaj demo može dosta da optereti grafičku karticu, pogotovo na slabijem računaru."
     }
   },
   "settingPage": {

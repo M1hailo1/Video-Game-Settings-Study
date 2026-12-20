@@ -39,7 +39,8 @@
       "keyTabs": "Switch tab",
       "keySelect": "Select",
       "keyChange": "Change level",
-      "keyOpen": "Open"
+      "keyOpen": "Open",
+      "heavy": "This demo can put a fair load on the graphics card, especially on a weaker computer."
     }
   },
   "settingPage": {

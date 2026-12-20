@@ -11,6 +11,7 @@ export const categories = [
 
 // name, summary and levels live in the locale files under settings.<id>
 // status: 'planned' until the demo exists, then 'ready'
+// heavy: the demo itself loads the GPU hard (not the same as the setting's cost in games)
 export const settings = [
   { id: 'resolution', badge: 'RES', category: 'display', status: 'ready' },
   { id: 'display-mode', badge: 'WIN', category: 'display', status: 'ready' },
@@ -19,7 +20,7 @@ export const settings = [
   { id: 'brightness', badge: 'GAM', category: 'display', status: 'ready' },
   { id: 'hdr', badge: 'HDR', category: 'display', status: 'ready' },
   { id: 'anti-aliasing', badge: 'AA', category: 'graphics', status: 'ready' },
-  { id: 'upscaling', badge: 'UPS', category: 'graphics', status: 'ready' },
+  { id: 'upscaling', badge: 'UPS', category: 'graphics', status: 'ready', heavy: true },
   { id: 'frame-generation', badge: 'FG', category: 'graphics', status: 'planned' },
   { id: 'texture-quality', badge: 'TEX', category: 'graphics', status: 'planned' },
   { id: 'texture-filtering', badge: 'AF', category: 'graphics', status: 'ready' },
@@ -27,7 +28,7 @@ export const settings = [
   { id: 'ambient-occlusion', badge: 'AO', category: 'graphics', status: 'planned' },
   { id: 'reflections', badge: 'REF', category: 'graphics', status: 'planned' },
   { id: 'global-illumination', badge: 'GI', category: 'graphics', status: 'planned' },
-  { id: 'ray-tracing', badge: 'RT', category: 'graphics', status: 'ready' },
+  { id: 'ray-tracing', badge: 'RT', category: 'graphics', status: 'ready', heavy: true },
   { id: 'draw-distance', badge: 'LOD', category: 'graphics', status: 'planned' },
   { id: 'volumetrics', badge: 'VOL', category: 'graphics', status: 'planned' },
   { id: 'bloom', badge: 'BLM', category: 'effects', status: 'ready' },
