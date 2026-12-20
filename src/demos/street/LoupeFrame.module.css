@@ -1,0 +1,21 @@
+.frame {
+  position: absolute;
+  display: flex;
+  pointer-events: none;
+}
+
+.box {
+  position: relative;
+  outline: 2px solid rgba(255, 255, 255, 0.85);
+}
+
+.box span {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background: rgba(10, 12, 18, 0.75);
+  color: #e8eaf0;
+  font-size: 0.75rem;
+}

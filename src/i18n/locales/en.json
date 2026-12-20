@@ -266,6 +266,38 @@
       "backgroundBlur": "Background blur radius",
       "reads": "Texture reads per pixel"
     },
+    "loupe": {
+      "label": "Magnifier",
+      "hint": "Shows the pixels under the mouse 6 times larger, without and with the effect.",
+      "without": "Without",
+      "with": "With"
+    },
+    "chromaticAberration": {
+      "effect": "Chromatic aberration",
+      "effectHint": "Pulls the red and blue parts of the image slightly apart. Look at the edges of bright things near the sides of the screen.",
+      "strength": "Strength",
+      "strengths": {
+        "subtle": "Subtle",
+        "medium": "Medium",
+        "strong": "Strong"
+      },
+      "strengthHint": "How far apart red and blue end up in the corners: 0.3, 0.7 or 1.5% of the image width. Most games offer only On and Off and pick this for you.",
+      "shape": "Where",
+      "lens": "Like a lens",
+      "everywhere": "Whole screen",
+      "lensHint": "Nothing in the center, strongest in the corners, like in a real lens. The middle, where you look most, stays sharp.",
+      "everywhereHint": "The same sideways shift everywhere, so even text in the middle of the screen gets colored edges. Games use this for hits, drugs or broken screens, not all the time.",
+      "quality": "Quality",
+      "qualities": {
+        "3": "3 colors",
+        "16": "Rainbow"
+      },
+      "qualityHint": "3 colors moves red and blue once each, so a strong effect looks like separate copies. Rainbow averages 16 reads and blends the colors into a smooth smear, like real glass.",
+      "corner": "Shift in the corners",
+      "center": "Shift in the center",
+      "here": "Shift under the magnifier",
+      "reads": "Texture reads per pixel"
+    },
     "spatial": {
       "mode": "Sound mode",
       "modes": {
@@ -867,7 +899,12 @@
     "chromatic-aberration": {
       "name": "Chromatic Aberration",
       "summary": "Color fringes near the screen edges, copying a cheap lens on purpose.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "The look of a filmed image, not its clarity",
+        "recommended": "Off if you want a sharp image, above all in competitive games. On if you like the film look: it costs almost nothing.",
+        "aliases": "Chromatic Aberration, Color Fringing, Lens Effects, Post-processing"
+      }
     },
     "film-grain": {
       "name": "Film Grain",

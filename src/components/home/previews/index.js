@@ -1,6 +1,7 @@
 import { drawAimAssist } from './aimAssist.js'
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
+import { drawChromaticAberration } from './chromaticAberration.js'
 import { drawColorblindMode } from './colorblindMode.js'
 import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
@@ -29,6 +30,7 @@ export const previews = {
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,
+  'chromatic-aberration': drawChromaticAberration,
   'volume-mix': drawVolumeMix,
   'speaker-setup': drawSpeakerSetup,
   'spatial-audio': drawSpatialAudio,

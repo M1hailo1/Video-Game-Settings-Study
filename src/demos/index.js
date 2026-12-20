@@ -14,6 +14,7 @@ export const demos = {
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
   'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
   'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),
+  'chromatic-aberration': lazy(() => import('./chromatic-aberration/ChromaticAberrationDemo.jsx')),
   'volume-mix': lazy(() => import('./volume-mix/VolumeMixDemo.jsx')),
   'speaker-setup': lazy(() => import('./speaker-setup/SpeakerSetupDemo.jsx')),
   'spatial-audio': lazy(() => import('./spatial-audio/SpatialAudioDemo.jsx')),

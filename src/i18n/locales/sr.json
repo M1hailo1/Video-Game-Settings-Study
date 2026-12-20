@@ -266,6 +266,38 @@
       "backgroundBlur": "Radijus zamućenja pozadine",
       "reads": "Čitanja teksture po pikselu"
     },
+    "loupe": {
+      "label": "Lupa",
+      "hint": "Prikazuje piksele ispod miša 6 puta uvećane, bez efekta i sa njim.",
+      "without": "Bez",
+      "with": "Sa"
+    },
+    "chromaticAberration": {
+      "effect": "Hromatska aberacija",
+      "effectHint": "Malo razdvaja crveni i plavi deo slike. Gledaj ivice svetlih stvari blizu krajeva ekrana.",
+      "strength": "Jačina",
+      "strengths": {
+        "subtle": "Blago",
+        "medium": "Srednje",
+        "strong": "Jako"
+      },
+      "strengthHint": "Koliko se crvena i plava razdvoje u uglovima: 0,3, 0,7 ili 1,5% širine slike. Većina igara nudi samo uključeno i isključeno, a ovo bira umesto tebe.",
+      "shape": "Gde",
+      "lens": "Kao sočivo",
+      "everywhere": "Ceo ekran",
+      "lensHint": "U centru ništa, a najjače u uglovima, kao kod pravog sočiva. Sredina, gde najviše gledaš, ostaje oštra.",
+      "everywhereHint": "Isti pomeraj u stranu svuda, pa i tekst na sredini ekrana dobija obojene ivice. Igre ovo koriste za udarce, omamljenost ili pokvarene ekrane, a ne stalno.",
+      "quality": "Kvalitet",
+      "qualities": {
+        "3": "3 boje",
+        "16": "Duga"
+      },
+      "qualityHint": "3 boje pomera crvenu i plavu samo po jednom, pa jak efekat izgleda kao odvojene kopije. Duga računa prosek od 16 čitanja i stapa boje u gladak prelaz, kao pravo staklo.",
+      "corner": "Razmak u uglovima",
+      "center": "Razmak u centru",
+      "here": "Razmak pod lupom",
+      "reads": "Čitanja teksture po pikselu"
+    },
     "spatial": {
       "mode": "Režim zvuka",
       "modes": {
@@ -867,7 +899,12 @@
     "chromatic-aberration": {
       "name": "Hromatska aberacija",
       "summary": "Obojene ivice na krajevima ekrana, namerna imitacija jeftinog sočiva.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Utisak snimljene slike, ne njenu jasnoću",
+        "recommended": "Isključeno ako hoćeš oštru sliku, pre svega u takmičarskim igrama. Uključeno ako voliš filmski izgled: ne košta skoro ništa.",
+        "aliases": "Chromatic Aberration, Color Fringing, Lens Effects, Post-processing"
+      }
     },
     "film-grain": {
       "name": "Filmsko zrno",

@@ -13,6 +13,7 @@ const DEFAULT_TARGET = [0, 0, 0]
 // compare = { scene, canvasProps?, labels? } describes the "off" side.
 // it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas.
 // overlay is shown centred over the scene, e.g. a button the demo needs pressed first.
+// inset is placed by the demo itself, under the divider, and never catches clicks.
 // controls={false} leaves the camera to the demo, e.g. a first-person view
 function DemoViewer({
   children,
@@ -22,6 +23,7 @@ function DemoViewer({
   canvasProps,
   compare,
   overlay,
+  inset,
   controls = true,
 }) {
   const { t } = useTranslation()
@@ -103,6 +105,7 @@ function DemoViewer({
           )}
         </div>
 
+        {inset}
         {overlay && <div className={styles.overlay}>{overlay}</div>}
 
         {showCompare && (
