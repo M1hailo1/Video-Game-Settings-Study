@@ -2,6 +2,7 @@ import { drawAimAssist } from './aimAssist.js'
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
 import { drawBrightness } from './brightness.js'
+import { drawHdr } from './hdr.js'
 import { drawChromaticAberration } from './chromaticAberration.js'
 import { drawColorblindMode } from './colorblindMode.js'
 import { drawDeadzone } from './deadzone.js'
@@ -31,6 +32,7 @@ export const previews = {
   vsync: drawVsync,
   'frame-rate-limit': drawFrameRateLimit,
   brightness: drawBrightness,
+  hdr: drawHdr,
   'anti-aliasing': drawAntiAliasing,
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,

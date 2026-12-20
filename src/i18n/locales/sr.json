@@ -188,6 +188,27 @@
       "black": "Pikseli izgubljeni u crnoj",
       "white": "Pikseli izgubljeni u beloj"
     },
+    "hdr": {
+      "hdrHint": "Gledaj oblake oko sunca i boje neonskih reklama.",
+      "peak": "Maksimalna svetlina ekrana (niti)",
+      "peakHint": "Najsvetlije što tvoj ekran može. Što može manje, igra mora više da sabije svetle delove.",
+      "paperWhite": "Bela interfejsa (paper white)",
+      "paperWhiteHint": "Koliko svetle zdravlje, municija i nišan. Ako su presvetli, sunce se više ne izdvaja.",
+      "view": "Prikaz",
+      "image": "Slika",
+      "map": "Mapa svetline",
+      "viewHint": "Mapa pokazuje koliko nita treba da ima svaki deo. Sivo staje u SDR. Pređi mišem preko scene za tačne brojeve.",
+      "nits": "{{value}} nita",
+      "brightest": "Najsvetlija tačka u sceni",
+      "limit": "Najviše što ekran može",
+      "lost": "Presvetlo za ekran",
+      "yourScreen": "Tvoj pravi ekran",
+      "screenHdr": "HDR uključen",
+      "screenSdr": "SDR",
+      "simulation": "Ovo je simulacija koja radi na svakom ekranu: bela ovde predstavlja 2000 nita, pa SDR bela izgleda svetlosivo.",
+      "wanted": "Igra želi",
+      "tooBright": "Presvetlo za ovaj ekran"
+    },
     "anti-aliasing": {
       "method": "Metoda",
       "methods": {
@@ -991,7 +1012,12 @@
     "hdr": {
       "name": "HDR",
       "summary": "Svetlija svetla i bogatije boje, ako tvoj ekran zaista može da ih prikaže.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Jaka svetla, detalje u svetlim delovima i zasićenost boja",
+        "recommended": "Uključeno, ako imaš OLED, Mini LED ili televizor sa dobrim HDR-om. Kod DisplayHDR 400 monitora prvo uporedi sa SDR-om, koji tu često izgleda bolje.",
+        "aliases": "High Dynamic Range, HDR10, HDR10+, Dolby Vision, Peak Brightness, Paper White"
+      }
     },
     "anti-aliasing": {
       "name": "Anti-aliasing",

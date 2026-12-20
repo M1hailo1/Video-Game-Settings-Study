@@ -193,6 +193,27 @@
       "black": "Pixels lost in black",
       "white": "Pixels lost in white"
     },
+    "hdr": {
+      "hdrHint": "Watch the clouds around the sun and the colors of the neon signs.",
+      "peak": "Screen's peak brightness (nits)",
+      "peakHint": "The brightest your screen can get. The less it can do, the more the game has to squeeze bright parts.",
+      "paperWhite": "Interface white (paper white)",
+      "paperWhiteHint": "How bright the health, ammo and crosshair are. If they're too bright, the sun no longer stands out.",
+      "view": "View",
+      "image": "Image",
+      "map": "Luminance map",
+      "viewHint": "The map shows how many nits each part should have. Gray fits into SDR. Move the mouse over the scene for exact numbers.",
+      "nits": "{{value}} nits",
+      "brightest": "Brightest spot in the scene",
+      "limit": "The most the screen can do",
+      "lost": "Too bright for the screen",
+      "yourScreen": "Your real screen",
+      "screenHdr": "HDR on",
+      "screenSdr": "SDR",
+      "simulation": "This is a simulation that works on any screen: white here stands for 2000 nits, so SDR white looks light gray.",
+      "wanted": "Game wants",
+      "tooBright": "Too bright for this screen"
+    },
     "anti-aliasing": {
       "method": "Method",
       "methods": {
@@ -996,7 +1017,12 @@
     "hdr": {
       "name": "HDR",
       "summary": "Brighter highlights and richer colors, if your screen can really show them.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "Bright lights, details in bright parts and color saturation",
+        "recommended": "On, if you have an OLED, Mini LED or a TV with good HDR. With DisplayHDR 400 monitors compare it to SDR first, which often looks better.",
+        "aliases": "High Dynamic Range, HDR10, HDR10+, Dolby Vision, Peak Brightness, Paper White"
+      }
     },
     "anti-aliasing": {
       "name": "Anti-Aliasing",
