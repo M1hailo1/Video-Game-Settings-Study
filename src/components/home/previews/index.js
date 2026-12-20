@@ -22,6 +22,7 @@ import { drawSpatialAudio } from './spatialAudio.js'
 import { drawSpeakerSetup } from './speakerSetup.js'
 import { drawSubtitles } from './subtitles.js'
 import { drawUiScale } from './uiScale.js'
+import { drawHoldToggle } from './holdToggle.js'
 import { drawTextureFiltering } from './textureFiltering.js'
 import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
@@ -56,5 +57,6 @@ export const previews = {
   'field-of-view': drawFieldOfView,
   subtitles: drawSubtitles,
   'ui-scale': drawUiScale,
+  'hold-toggle': drawHoldToggle,
   'colorblind-mode': drawColorblindMode,
 }

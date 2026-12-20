@@ -74,7 +74,8 @@
       "deadzone": "Prevuci bilo gde da pomeriš palicu · Esc je vraća",
       "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
       "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred",
-      "ui-scale": "Klizačem za razdaljinu priđi bliže ili se udalji"
+      "ui-scale": "Klizačem za razdaljinu priđi bliže ili se udalji",
+      "hold-toggle": "A: trčanje · S: čučanje · D: nišanjenje"
     }
   },
   "playground": {
@@ -949,6 +950,42 @@
         "hint": "Pritisni E za razgovor"
       }
     },
+    "holdToggle": {
+      "preset": "Sve radnje",
+      "mixed": "Svaka radnja posebno",
+      "actions": {
+        "sprint": "Trčanje",
+        "crouch": "Čučanje",
+        "aim": "Nišanjenje"
+      },
+      "modes": {
+        "hold": "Drži",
+        "toggle": "Pritisni"
+      },
+      "modeHints": {
+        "hold": "Radnja traje samo dok ti je prst na dugmetu.",
+        "toggle": "Jedan pritisak je uključi, a drugi je isključi.",
+        "mixed": "Mnoge igre dozvole da izabereš za svaku radnju."
+      },
+      "tasks": {
+        "walk": "Hodanje do sledeće prepreke…",
+        "sprint": "Jak vetar! Trči da prođeš.",
+        "crouch": "Nizak tunel! Čučni da prođeš.",
+        "aim": "Nišani u metu dok ne padne.",
+        "forgot": "Radnja je još uključena. Isključi je da ideš brže.",
+        "done": "Uspešno!"
+      },
+      "bot": "Igra se sama igra. Pritisni A, S ili D da preuzmeš.",
+      "player": "Ti igraš.",
+      "giveBack": "Neka se sama igra",
+      "thisRun": "Ovaj krug",
+      "lastRun": "Prošli krug",
+      "held": "Prsti na dugmadima",
+      "presses": "Broj pritisaka",
+      "time": "Trajanje kruga",
+      "seconds": "{{value}} s",
+      "statsHint": "Uporedi ceo krug sa „Drži”, pa sa „Pritisni”."
+    },
     "colorblind": {
       "mode": "Režim za daltoniste",
       "modeHints": {
@@ -1397,7 +1434,12 @@
     "hold-toggle": {
       "name": "Drži ili pritisni",
       "summary": "Da li nišanjenje, trčanje i čučanje traže držanje dugmeta ili jedan pritisak.",
-      "levels": ["Drži", "Pritisni"]
+      "levels": ["Drži", "Pritisni"],
+      "glance": {
+        "improves": "Udobnost u dugim igrama i igranje sa umornim, bolnim ili slabije pokretnim rukama",
+        "recommended": "Pritisni za trčanje i čučanje, jer traju dugo. Drži za nišanjenje ako moraš brzo da prekineš, ili pritisni ako ti držanje smeta.",
+        "aliases": "Toggle Aim, Toggle Sprint, Toggle Crouch, Hold to Aim, Hold to Crouch, Aim Down Sights: Hold / Toggle"
+      }
     }
   }
 }

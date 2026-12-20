@@ -1,0 +1,116 @@
+.stats {
+  width: 100%;
+  margin-bottom: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.82rem;
+}
+
+.stats th {
+  padding: 3px 0;
+  font-weight: 400;
+  text-align: left;
+  color: var(--color-text-muted);
+}
+
+.stats thead th,
+.stats td {
+  text-align: right;
+}
+
+.stats td {
+  font-family: var(--font-mono);
+}
+
+.note {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.button {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--color-accent);
+}
+
+.overlay {
+  align-self: stretch;
+  justify-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 56px 16px 20px;
+}
+
+.task {
+  margin: 0;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(10, 12, 18, 0.75);
+  color: #e8eaf0;
+  font-weight: 600;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.action {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  min-width: 112px;
+  padding: 10px 14px;
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  border-radius: 12px;
+  background: rgba(10, 12, 18, 0.75);
+  color: #e8eaf0;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  user-select: none;
+  touch-action: none;
+}
+
+.action kbd {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 7px;
+  border-bottom: 4px solid #8a90a0;
+  background: #e8eaf0;
+  color: #14161c;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+.action small {
+  color: #a5abba;
+}
+
+/* the border shows that the action is on, the key that a finger is on it */
+.action[data-active] {
+  border-color: var(--color-accent);
+}
+
+.action[data-pressed] kbd {
+  transform: translateY(3px);
+  border-bottom-width: 1px;
+  background: var(--color-accent);
+}

@@ -74,7 +74,8 @@
       "deadzone": "Drag anywhere to push the stick · Esc hands it back",
       "aim-assist": "Click the scene to take the controls · Esc hands them back",
       "field-of-view": "Drag to look around · Double-click to face forward",
-      "ui-scale": "Move the distance slider to step closer or farther"
+      "ui-scale": "Move the distance slider to step closer or farther",
+      "hold-toggle": "A: sprint · S: crouch · D: aim"
     }
   },
   "playground": {
@@ -954,6 +955,42 @@
         "hint": "Press E to talk"
       }
     },
+    "holdToggle": {
+      "preset": "All actions",
+      "mixed": "Each action on its own",
+      "actions": {
+        "sprint": "Sprint",
+        "crouch": "Crouch",
+        "aim": "Aim"
+      },
+      "modes": {
+        "hold": "Hold",
+        "toggle": "Toggle"
+      },
+      "modeHints": {
+        "hold": "The action lasts only while your finger is on the button.",
+        "toggle": "One press turns it on, another turns it off.",
+        "mixed": "Many games let you choose for each action."
+      },
+      "tasks": {
+        "walk": "Walking to the next obstacle…",
+        "sprint": "Strong wind! Sprint to get through.",
+        "crouch": "Low tunnel! Crouch to get through.",
+        "aim": "Aim at the target until it falls.",
+        "forgot": "The action is still on. Turn it off to go faster.",
+        "done": "You made it!"
+      },
+      "bot": "The game is playing itself. Press A, S or D to take over.",
+      "player": "You're playing.",
+      "giveBack": "Let it play itself",
+      "thisRun": "This run",
+      "lastRun": "Last run",
+      "held": "Fingers on buttons",
+      "presses": "Presses",
+      "time": "Run time",
+      "seconds": "{{value}} s",
+      "statsHint": "Compare a whole run with Hold and then with Toggle."
+    },
     "colorblind": {
       "mode": "Colorblind mode",
       "modeHints": {
@@ -1402,7 +1439,12 @@
     "hold-toggle": {
       "name": "Hold or Toggle",
       "summary": "Whether aiming, sprinting and crouching need a held button or a single press.",
-      "levels": ["Hold", "Toggle"]
+      "levels": ["Hold", "Toggle"],
+      "glance": {
+        "improves": "Comfort in long games and playing with tired, painful or less mobile hands",
+        "recommended": "Toggle for sprint and crouch, because they last long. Hold for aiming if you need to stop quickly, or toggle if holding bothers you.",
+        "aliases": "Toggle Aim, Toggle Sprint, Toggle Crouch, Hold to Aim, Hold to Crouch, Aim Down Sights: Hold / Toggle"
+      }
     }
   }
 }

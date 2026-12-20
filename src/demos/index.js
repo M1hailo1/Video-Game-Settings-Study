@@ -31,5 +31,6 @@ export const demos = {
   'field-of-view': lazy(() => import('./field-of-view/FieldOfViewDemo.jsx')),
   subtitles: lazy(() => import('./subtitles/SubtitlesDemo.jsx')),
   'ui-scale': lazy(() => import('./ui-scale/UiScaleDemo.jsx')),
+  'hold-toggle': lazy(() => import('./hold-toggle/HoldToggleDemo.jsx')),
   'colorblind-mode': lazy(() => import('./colorblind-mode/ColorblindDemo.jsx')),
 }

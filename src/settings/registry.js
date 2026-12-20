@@ -55,7 +55,7 @@ export const settings = [
   { id: 'subtitles', badge: 'SUB', category: 'accessibility', status: 'ready' },
   { id: 'colorblind-mode', badge: 'CB', category: 'accessibility', status: 'ready' },
   { id: 'ui-scale', badge: 'UI', category: 'accessibility', status: 'ready' },
-  { id: 'hold-toggle', badge: 'TGL', category: 'accessibility', status: 'planned' },
+  { id: 'hold-toggle', badge: 'TGL', category: 'accessibility', status: 'ready' },
 ]
 
 // for the "At a glance" card next to the theory: cost from 1 (almost free) to 5 (very expensive)
@@ -87,6 +87,7 @@ export const costs = {
   'field-of-view': { performance: 2, memory: 1 },
   subtitles: { performance: 1, memory: 1 },
   'ui-scale': { performance: 1, memory: 1 },
+  'hold-toggle': { performance: 1, memory: 1 },
   'colorblind-mode': { performance: 1, memory: 1 },
 }
 
