@@ -54,7 +54,7 @@ export const settings = [
   { id: 'difficulty', badge: 'DIF', category: 'gameplay', status: 'planned' },
   { id: 'subtitles', badge: 'SUB', category: 'accessibility', status: 'ready' },
   { id: 'colorblind-mode', badge: 'CB', category: 'accessibility', status: 'ready' },
-  { id: 'ui-scale', badge: 'UI', category: 'accessibility', status: 'planned' },
+  { id: 'ui-scale', badge: 'UI', category: 'accessibility', status: 'ready' },
   { id: 'hold-toggle', badge: 'TGL', category: 'accessibility', status: 'planned' },
 ]
 
@@ -86,6 +86,7 @@ export const costs = {
   'aim-assist': { performance: 1, memory: 1 },
   'field-of-view': { performance: 2, memory: 1 },
   subtitles: { performance: 1, memory: 1 },
+  'ui-scale': { performance: 1, memory: 1 },
   'colorblind-mode': { performance: 1, memory: 1 },
 }
 

@@ -73,7 +73,8 @@
     "hints": {
       "deadzone": "Drag anywhere to push the stick · Esc hands it back",
       "aim-assist": "Click the scene to take the controls · Esc hands them back",
-      "field-of-view": "Drag to look around · Double-click to face forward"
+      "field-of-view": "Drag to look around · Double-click to face forward",
+      "ui-scale": "Move the distance slider to step closer or farther"
     }
   },
   "playground": {
@@ -913,6 +914,46 @@
         "Quiet. Nobody move until they pass."
       ]
     },
+    "uiScale": {
+      "scale": "Size",
+      "scaleHint": "Bigger text is easier to read, but the interface covers more of the game.",
+      "device": "You're playing on",
+      "devices": {
+        "phone": "Phone",
+        "monitor": "Monitor",
+        "tv": "TV"
+      },
+      "deviceHints": {
+        "phone": "6.5 inches, in your hands.",
+        "monitor": "27 inches, on a desk.",
+        "tv": "55 inches, across the living room."
+      },
+      "distance": "Distance from the screen",
+      "distanceHint": "The same text looks twice as small from twice as far.",
+      "letters": "Letter size to the eye",
+      "minutes": "{{value}}′",
+      "covered": "Interface covers",
+      "verdict": "Smallest text",
+      "verdicts": {
+        "unreadable": "Almost unreadable",
+        "hard": "Tiring",
+        "fine": "Readable",
+        "easy": "Easy to read"
+      },
+      "suggest": "Set to {{value}}%",
+      "suggestHint": "Size at which the smallest letters reach 20′ (arcminutes, 1/60 of a degree). That's comfortable for most people.",
+      "game": {
+        "quest": "Quest",
+        "questName": "The lost caravan",
+        "steps": ["Find the tracks by the old bridge", "Ask the innkeeper about the merchant"],
+        "inventory": "Inventory",
+        "items": ["Steel sword", "Healing potion", "Old map", "Rope", "Torch", "Bread"],
+        "itemName": "Steel sword",
+        "stats": ["Damage: 42", "Durability: 87%", "Weight: 3.5 kg"],
+        "about": "Forged in the northern mines. Deals more damage to enemies without armor.",
+        "hint": "Press E to talk"
+      }
+    },
     "colorblind": {
       "mode": "Colorblind mode",
       "modeHints": {
@@ -1351,7 +1392,12 @@
     "ui-scale": {
       "name": "UI & Text Size",
       "summary": "Making menus and text bigger, especially on a TV across the room.",
-      "levels": ["Small", "Default", "Large"]
+      "levels": ["Small", "Default", "Large"],
+      "glance": {
+        "improves": "Reading menus, items and quests without leaning in",
+        "recommended": "As big as you need to read everything while leaning back. On a TV usually 150% or more, on a monitor 100% is often enough.",
+        "aliases": "UI Scale, HUD Scale, Text Size, Font Size, Interface Size, Menu Text Size"
+      }
     },
     "hold-toggle": {
       "name": "Hold or Toggle",

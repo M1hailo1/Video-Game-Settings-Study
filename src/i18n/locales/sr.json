@@ -73,7 +73,8 @@
     "hints": {
       "deadzone": "Prevuci bilo gde da pomeriš palicu · Esc je vraća",
       "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
-      "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred"
+      "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred",
+      "ui-scale": "Klizačem za razdaljinu priđi bliže ili se udalji"
     }
   },
   "playground": {
@@ -908,6 +909,46 @@
         "Tiho. Niko da se ne pomera dok ne prođu."
       ]
     },
+    "uiScale": {
+      "scale": "Veličina",
+      "scaleHint": "Veći tekst se lakše čita, ali interfejs zakloni više igre.",
+      "device": "Igraš na",
+      "devices": {
+        "phone": "Telefonu",
+        "monitor": "Monitoru",
+        "tv": "Televizoru"
+      },
+      "deviceHints": {
+        "phone": "6,5 inča, u rukama.",
+        "monitor": "27 inča, na stolu.",
+        "tv": "55 inča, preko puta sobe."
+      },
+      "distance": "Razdaljina od ekrana",
+      "distanceHint": "Sa duplo veće razdaljine isti tekst izgleda duplo manji.",
+      "letters": "Veličina slova za oko",
+      "minutes": "{{value}}′",
+      "covered": "Interfejs zaklanja",
+      "verdict": "Najsitniji tekst",
+      "verdicts": {
+        "unreadable": "Skoro nečitljiv",
+        "hard": "Zamara oči",
+        "fine": "Čitljiv",
+        "easy": "Lako se čita"
+      },
+      "suggest": "Postavi na {{value}}%",
+      "suggestHint": "Veličina na kojoj najsitnija slova dostignu 20′ (lučnih minuta, 1/60 stepena). To je većini ljudi udobno.",
+      "game": {
+        "quest": "Zadatak",
+        "questName": "Izgubljeni karavan",
+        "steps": ["Nađi tragove kod starog mosta", "Pitaj krčmara za trgovca"],
+        "inventory": "Inventar",
+        "items": ["Čelični mač", "Napitak za lečenje", "Stara mapa", "Konopac", "Baklja", "Hleb"],
+        "itemName": "Čelični mač",
+        "stats": ["Šteta: 42", "Izdržljivost: 87%", "Težina: 3,5 kg"],
+        "about": "Iskovan u severnim rudnicima. Nanosi veću štetu neprijateljima bez oklopa.",
+        "hint": "Pritisni E za razgovor"
+      }
+    },
     "colorblind": {
       "mode": "Režim za daltoniste",
       "modeHints": {
@@ -1346,7 +1387,12 @@
     "ui-scale": {
       "name": "Veličina interfejsa i teksta",
       "summary": "Uvećavanje menija i teksta, posebno na televizoru preko puta sobe.",
-      "levels": ["Malo", "Podrazumevano", "Veliko"]
+      "levels": ["Malo", "Podrazumevano", "Veliko"],
+      "glance": {
+        "improves": "Čitanje menija, predmeta i zadataka bez naginjanja ka ekranu",
+        "recommended": "Onoliko koliko ti treba da sve pročitaš zavaljen u stolici. Na televizoru obično 150% ili više, a na monitoru je često dovoljno 100%.",
+        "aliases": "UI Scale, HUD Scale, Text Size, Font Size, Interface Size, Menu Text Size"
+      }
     },
     "hold-toggle": {
       "name": "Drži ili pritisni",
