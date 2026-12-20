@@ -20,6 +20,7 @@ import { drawShadowQuality } from './shadows.js'
 import { drawSharpening } from './sharpening.js'
 import { drawSpatialAudio } from './spatialAudio.js'
 import { drawSpeakerSetup } from './speakerSetup.js'
+import { drawSubtitles } from './subtitles.js'
 import { drawTextureFiltering } from './textureFiltering.js'
 import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
@@ -52,5 +53,6 @@ export const previews = {
   deadzone: drawDeadzone,
   'aim-assist': drawAimAssist,
   'field-of-view': drawFieldOfView,
+  subtitles: drawSubtitles,
   'colorblind-mode': drawColorblindMode,
 }

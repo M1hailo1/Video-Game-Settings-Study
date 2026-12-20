@@ -869,6 +869,45 @@
       "graphTitle": "Trajanje frejma",
       "graph": "Poslednje 4 sekunde. Niža linija znači brže frejmove, a ravna glatko kretanje. Narandžasto isprekidano: limit."
     },
+    "subtitles": {
+      "presetHint": "Probaj da bez zvuka pratiš ko šta govori.",
+      "size": "Veličina teksta",
+      "sizeHint": "Na 1080p ekranu. Za televizor se preporučuje najmanje oko 26 px.",
+      "background": "Pozadina",
+      "backgrounds": {
+        "none": "Bez",
+        "outline": "Ivica",
+        "box": "Podloga"
+      },
+      "names": "Ime govornika",
+      "nameOptions": {
+        "none": "Bez",
+        "plain": "Ime",
+        "color": "U boji"
+      },
+      "sounds": "Opisi zvukova",
+      "soundsHint": "Opisuje i važne zvuke koje niko ne izgovara.",
+      "arrow": "Strelica za pravac",
+      "arrowHint": "Pokazuje ka onome ko se čuje, a nije na ekranu. Okreni kameru ka njemu.",
+      "contrast": "Kontrast sa pozadinom",
+      "speed": "Brzina čitanja",
+      "perSecond": "{{value}} zn./s",
+      "contrastHint": "Meri se na najsvetlijem delu slike iza slova. Ispod 4,5 : 1 se teško čita.",
+      "people": {
+        "mila": "Mila",
+        "stefan": "Stefan",
+        "andrej": "Andrej"
+      },
+      "lines": [
+        "Vatra se gasi. Imamo li još drva?",
+        "Samo ove dve cepanice. Neće trajati do jutra.",
+        "[vuk zavija u daljini]",
+        "Jesi li čuo ovo?",
+        "Gasite vatru! Neko dolazi preko reke!",
+        "[sneg škripi pod koracima]",
+        "Tiho. Niko da se ne pomera dok ne prođu."
+      ]
+    },
     "colorblind": {
       "mode": "Režim za daltoniste",
       "modeHints": {
@@ -1287,7 +1326,12 @@
     "subtitles": {
       "name": "Titlovi",
       "summary": "Veličina, pozadina i imena govornika: šta titlove čini zaista čitljivim.",
-      "levels": ["Isključeno", "Uključeno", "Veliki"]
+      "levels": ["Isključeno", "Uključeno", "Veliki"],
+      "glance": {
+        "improves": "Praćenje priče i važnih zvukova kada ih ne čuješ",
+        "recommended": "Uključeno, sa krupnim tekstom, tamnom podlogom i imenima govornika. Dodaj opise zvukova ako igraš bez zvuka ili slabije čuješ.",
+        "aliases": "Subtitles, Closed Captions, CC, Subtitle Size, Subtitle Background, Speaker Names"
+      }
     },
     "colorblind-mode": {
       "name": "Režim za daltoniste",

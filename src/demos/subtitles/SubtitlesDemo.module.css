@@ -1,0 +1,120 @@
+.details {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.details:disabled {
+  opacity: 0.5;
+}
+
+.slider {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 8px;
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.slider input {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.note {
+  grid-column: 1 / -1;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+}
+
+.stats dt {
+  color: var(--color-text-muted);
+}
+
+.stats dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  text-align: right;
+}
+
+.stats .bad {
+  color: #ef6a6a;
+}
+
+.statsNote {
+  margin: 10px 0 0;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* the size is for a 1080p screen, so it follows the height of the scene */
+.screen {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 5%;
+  pointer-events: none;
+}
+
+.subtitle {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  max-width: 80%;
+  margin: 0;
+  font-size: calc(var(--size) / 1080 * 100cqh);
+  font-weight: 500;
+  line-height: 1.35;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.subtitle svg {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+.outline {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.16em rgba(0, 0, 0, 0.75);
+}
+
+.outline svg {
+  stroke: rgba(0, 0, 0, 0.75);
+  stroke-width: 3;
+  paint-order: stroke fill;
+}
+
+.box {
+  padding: 0.3em 0.7em;
+  border-radius: 0.2em;
+  background: rgba(0, 0, 0, 0.8);
+}

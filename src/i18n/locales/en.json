@@ -874,6 +874,45 @@
       "graphTitle": "Time per frame",
       "graph": "The last 4 seconds. A lower line means faster frames, a flat one means smooth motion. Orange dashes: the limit."
     },
+    "subtitles": {
+      "presetHint": "Try to follow who's saying what without any sound.",
+      "size": "Text size",
+      "sizeHint": "On a 1080p screen. For a TV at least about 26 px is recommended.",
+      "background": "Background",
+      "backgrounds": {
+        "none": "None",
+        "outline": "Outline",
+        "box": "Dark box"
+      },
+      "names": "Speaker's name",
+      "nameOptions": {
+        "none": "None",
+        "plain": "Name",
+        "color": "In color"
+      },
+      "sounds": "Sound descriptions",
+      "soundsHint": "Also describes important sounds that nobody says out loud.",
+      "arrow": "Direction arrow",
+      "arrowHint": "Points to whoever is heard but isn't on the screen. Turn the camera toward them.",
+      "contrast": "Contrast with the background",
+      "speed": "Reading speed",
+      "perSecond": "{{value}} chars/s",
+      "contrastHint": "Measured over the brightest part of the image behind the letters. Below 4.5 : 1 it's hard to read.",
+      "people": {
+        "mila": "Mila",
+        "stefan": "Stefan",
+        "andrej": "Andrej"
+      },
+      "lines": [
+        "The fire's going out. Do we have any more wood?",
+        "Just these two logs. They won't last until morning.",
+        "[a wolf howls in the distance]",
+        "Did you hear that?",
+        "Put out the fire! Someone's coming across the river!",
+        "[snow creaks under footsteps]",
+        "Quiet. Nobody move until they pass."
+      ]
+    },
     "colorblind": {
       "mode": "Colorblind mode",
       "modeHints": {
@@ -1292,7 +1331,12 @@
     "subtitles": {
       "name": "Subtitles",
       "summary": "Size, background and speaker names: what makes subtitles actually readable.",
-      "levels": ["Off", "On", "Large"]
+      "levels": ["Off", "On", "Large"],
+      "glance": {
+        "improves": "Following the story and important sounds without hearing them",
+        "recommended": "On, with large text, a dark background and speaker names. Add sound descriptions if you play without sound or hear poorly.",
+        "aliases": "Subtitles, Closed Captions, CC, Subtitle Size, Subtitle Background, Speaker Names"
+      }
     },
     "colorblind-mode": {
       "name": "Colorblind Mode",

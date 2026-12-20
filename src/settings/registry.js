@@ -52,7 +52,7 @@ export const settings = [
   { id: 'camera-shake', badge: 'CAM', category: 'gameplay', status: 'planned' },
   { id: 'hud', badge: 'HUD', category: 'gameplay', status: 'planned' },
   { id: 'difficulty', badge: 'DIF', category: 'gameplay', status: 'planned' },
-  { id: 'subtitles', badge: 'SUB', category: 'accessibility', status: 'planned' },
+  { id: 'subtitles', badge: 'SUB', category: 'accessibility', status: 'ready' },
   { id: 'colorblind-mode', badge: 'CB', category: 'accessibility', status: 'ready' },
   { id: 'ui-scale', badge: 'UI', category: 'accessibility', status: 'planned' },
   { id: 'hold-toggle', badge: 'TGL', category: 'accessibility', status: 'planned' },
@@ -85,6 +85,7 @@ export const costs = {
   deadzone: { performance: 1, memory: 1 },
   'aim-assist': { performance: 1, memory: 1 },
   'field-of-view': { performance: 2, memory: 1 },
+  subtitles: { performance: 1, memory: 1 },
   'colorblind-mode': { performance: 1, memory: 1 },
 }
 
