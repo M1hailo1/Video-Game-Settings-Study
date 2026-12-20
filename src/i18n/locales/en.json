@@ -163,6 +163,36 @@
         ]
       }
     },
+    "brightness": {
+      "preset": "Brightness & gamma",
+      "presetHint": "Three guards are standing in the cellar. How many can you see?",
+      "yours": "Yours",
+      "gamma": "Gamma",
+      "gammaHint": "Changes the tones in between. Black stays black and white stays white.",
+      "brightness": "Brightness",
+      "brightnessHint": "Adds the same amount to every tone, so black turns gray or white burns out.",
+      "contrast": "Contrast",
+      "contrastHint": "Moves dark and bright tones away from each other.",
+      "curveLabel": "Graph of how each tone changes",
+      "curveHint": "Bottom: the tone the game drew. Height: what the monitor gets. The bars show how much of the scene has each tone.",
+      "room": "Your room",
+      "rooms": {
+        "dark": "Dark",
+        "lit": "Lit",
+        "sunny": "Sunny"
+      },
+      "roomHint": "Light reflected off the screen covers the darkest tones. That's why the same setting is too dark during the day.",
+      "calibrate": "Calibration screen",
+      "calibrationText": "Move the gamma slider on the right until the middle logo is barely visible.",
+      "logos": {
+        "hidden": "Should be invisible",
+        "barely": "Should be barely visible",
+        "clear": "Should be clearly visible"
+      },
+      "done": "Done",
+      "black": "Pixels lost in black",
+      "white": "Pixels lost in white"
+    },
     "anti-aliasing": {
       "method": "Method",
       "methods": {
@@ -956,7 +986,12 @@
     "brightness": {
       "name": "Brightness & Gamma",
       "summary": "Why games ask you to make a logo \"barely visible\" on first launch.",
-      "levels": ["Dark", "Default", "Bright"]
+      "levels": ["Dark", "Default", "Bright"],
+      "glance": {
+        "improves": "How well you see in the dark parts of the image",
+        "recommended": "Follow the game's calibration in the light you usually play in. If it's too dark, raise the gamma rather than the brightness.",
+        "aliases": "Brightness, Gamma, Contrast, Gamma Correction, Screen Calibration"
+      }
     },
     "hdr": {
       "name": "HDR",

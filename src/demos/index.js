@@ -8,6 +8,7 @@ export const demos = {
   'display-mode': lazy(() => import('./display-mode/DisplayModeDemo.jsx')),
   vsync: lazy(() => import('./vsync/VsyncDemo.jsx')),
   'frame-rate-limit': lazy(() => import('./frame-rate-limit/FrameRateLimitDemo.jsx')),
+  brightness: lazy(() => import('./brightness/BrightnessDemo.jsx')),
   'anti-aliasing': lazy(() => import('./anti-aliasing/AntiAliasingDemo.jsx')),
   'texture-filtering': lazy(() => import('./texture-filtering/TextureFilteringDemo.jsx')),
   shadows: lazy(() => import('./shadows/ShadowsDemo.jsx')),

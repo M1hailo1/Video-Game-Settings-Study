@@ -158,6 +158,36 @@
         "chat": ["Igraš večeras?", "Već sam u igri", "Sačekaj me 5 minuta", "Važi!"]
       }
     },
+    "brightness": {
+      "preset": "Osvetljenost i gama",
+      "presetHint": "U podrumu stoje tri stražara. Koliko ih vidiš?",
+      "yours": "Tvoje",
+      "gamma": "Gama",
+      "gammaHint": "Menja tonove između. Crna ostaje crna, a bela ostaje bela.",
+      "brightness": "Osvetljenost",
+      "brightnessHint": "Svakom tonu dodaje isto, pa crna postane siva ili bela izgori.",
+      "contrast": "Kontrast",
+      "contrastHint": "Udaljava tamne i svetle tonove jedne od drugih.",
+      "curveLabel": "Grafikon promene svakog tona",
+      "curveHint": "Dole: ton koji je igra nacrtala. Visina: šta dobije monitor. Stubići pokazuju koliko scene ima koji ton.",
+      "room": "Tvoja soba",
+      "rooms": {
+        "dark": "Mračna",
+        "lit": "Osvetljena",
+        "sunny": "Sunčana"
+      },
+      "roomHint": "Svetlost koja se odbija od ekrana prekrije najtamnije tonove. Zato je isto podešavanje danju previše mračno.",
+      "calibrate": "Ekran za kalibraciju",
+      "calibrationText": "Pomeraj klizač za gamu sa desne strane dok srednji logo ne bude jedva vidljiv.",
+      "logos": {
+        "hidden": "Ne treba da se vidi",
+        "barely": "Treba da se jedva vidi",
+        "clear": "Treba da se jasno vidi"
+      },
+      "done": "Gotovo",
+      "black": "Pikseli izgubljeni u crnoj",
+      "white": "Pikseli izgubljeni u beloj"
+    },
     "anti-aliasing": {
       "method": "Metoda",
       "methods": {
@@ -951,7 +981,12 @@
     "brightness": {
       "name": "Osvetljenost i gama",
       "summary": "Zašto te igre pri prvom pokretanju traže da logo bude „jedva vidljiv”.",
-      "levels": ["Tamno", "Podrazumevano", "Svetlo"]
+      "levels": ["Tamno", "Podrazumevano", "Svetlo"],
+      "glance": {
+        "improves": "Koliko dobro vidiš tamne delove slike",
+        "recommended": "Prati kalibraciju iz igre, pri svetlu u kom obično igraš. Ako je previše mračno, pojačaj gamu, a ne osvetljenost.",
+        "aliases": "Brightness, Gamma, Contrast, Gamma Correction, Screen Calibration"
+      }
     },
     "hdr": {
       "name": "HDR",
