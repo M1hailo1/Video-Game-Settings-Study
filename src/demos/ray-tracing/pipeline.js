@@ -252,6 +252,7 @@ export function createPipeline(gl) {
       .then(() => {
         if (!disposed) onCount(counted[0], traced[0].width, traced[0].height)
       })
+      .catch(() => {}) // the page was closed while waiting
       .finally(() => {
         counting = false
       })
