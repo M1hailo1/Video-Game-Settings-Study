@@ -338,6 +338,74 @@
       "lagReal": "Lag at {{fps}} real FPS",
       "statsHint": "Lag is calculated from the timeline: from the moment a frame reads your input until it's on the screen. A real game adds the mouse, the processor and the screen."
     },
+    "texture-quality": {
+      "levelHints": {
+        "low": "Every texture is 8 times narrower and shorter than on Ultra. Small print and wood grain are gone.",
+        "medium": "A quarter of the Ultra width and height. Fine from a distance, blurry up close.",
+        "high": "Half of the Ultra width and height. From here it looks almost the same as Ultra; zoom in to see the difference.",
+        "ultra": "The full size. You only see the extra detail when you come close to a surface."
+      },
+      "card": "Video memory on the card",
+      "cardHint": "A simulated card. The browser can't read how much memory yours has, so this doesn't change your real one.",
+      "full": "When it doesn't fit",
+      "stream": "Blurry textures",
+      "keep": "Stutter",
+      "streamHint": "The game loads small versions first and swaps in sharper ones when they arrive. Move the camera to see it happen.",
+      "keepHint": "The game wants every texture at full size, so it stops while they are copied from system memory. Move the camera and watch the freezes.",
+      "fitsHint": "Everything fits, so there's nothing to give up. Pick a smaller card or a higher level.",
+      "spot": "Camera",
+      "spots": {
+        "left": "Toolbox",
+        "middle": "Map",
+        "right": "Crate",
+        "moving": "Moving"
+      },
+      "spotHint": "Textures that leave the view are thrown out when memory is full, and loaded again when they come back.",
+      "compression": "Texture compression",
+      "on": "On",
+      "off": "Off",
+      "compressedHint": "BC1, a real format from games: 8 times less memory. Zoom in on the printed text to find small blocks of wrong color.",
+      "uncompressedHint": "Every texel keeps its exact color, but the same textures take 8 times more memory. Only Low on a card with 12 GB or more still fits; compare the colors there.",
+      "unsupportedHint": "Your graphics card or browser doesn't support this format, so the textures are uncompressed.",
+      "view": "View",
+      "imageView": "Image",
+      "densityView": "Texel density",
+      "imageHint": "The workshop as the game would show it.",
+      "densityHint": "Compares the texels with the pixels of your screen. Zoom in and out and watch the colors change.",
+      "fit": {
+        "few": "Too few texels: it looks blurry",
+        "enough": "About one texel per pixel or a bit more",
+        "extra": "More texels than the screen can show"
+      },
+      "largest": "Largest texture",
+      "sceneMemory_one": "{{count}} texture in this scene",
+      "sceneMemory_other": "{{count}} textures in this scene",
+      "statsHint": "This is the exact size of the demo's own textures. The bar under the scene shows an example of a whole big game.",
+      "memoryTitle": "Video memory, example of a whole game",
+      "other": "Everything else",
+      "textures": "Textures",
+      "over": "Doesn't fit",
+      "frozen": "Frozen for",
+      "loadingTextures": "Textures loading:",
+      "preparing": "Drawing the textures…",
+      "map": {
+        "title": "ARRAKIS",
+        "subtitle": "the desert planet called Dune",
+        "warning": "Beware of worms!",
+        "north": "N",
+        "east": "E",
+        "places": [
+          "Arrakeen",
+          "Carthag",
+          "Sietch Tabr",
+          "Tuek's Sietch",
+          "Wind Pass",
+          "Imperial Basin",
+          "The Great Flat",
+          "Shield Wall"
+        ]
+      }
+    },
     "texture-filtering": {
       "filter": "Filter",
       "filters": {
@@ -1270,7 +1338,12 @@
     "texture-quality": {
       "name": "Texture Quality",
       "summary": "The resolution of surface images, and why it depends on video memory, not GPU speed.",
-      "levels": ["Low", "Medium", "High", "Ultra"]
+      "levels": ["Low", "Medium", "High", "Ultra"],
+      "glance": {
+        "improves": "Sharp surfaces, signs and small print up close",
+        "recommended": "The highest level that fits in your video memory. If the game stutters or textures load late, go one step down.",
+        "aliases": "Texture Resolution, Texture Detail, Texture Pool Size, Texture Streaming"
+      }
     },
     "texture-filtering": {
       "name": "Texture Filtering",

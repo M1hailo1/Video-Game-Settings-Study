@@ -13,6 +13,7 @@ export const demos = {
   'anti-aliasing': lazy(() => import('./anti-aliasing/AntiAliasingDemo.jsx')),
   upscaling: lazy(() => import('./upscaling/UpscalingDemo.jsx')),
   'frame-generation': lazy(() => import('./frame-generation/FrameGenerationDemo.jsx')),
+  'texture-quality': lazy(() => import('./texture-quality/TextureQualityDemo.jsx')),
   'texture-filtering': lazy(() => import('./texture-filtering/TextureFilteringDemo.jsx')),
   shadows: lazy(() => import('./shadows/ShadowsDemo.jsx')),
   'ray-tracing': lazy(() => import('./ray-tracing/RayTracingDemo.jsx')),

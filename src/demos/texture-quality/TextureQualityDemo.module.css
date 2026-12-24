@@ -1,0 +1,150 @@
+.legend {
+  display: grid;
+  gap: 4px;
+  margin: -8px 0 20px;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+}
+
+.legend li::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 8px;
+  border-radius: 2px;
+  background: #ff5a4a;
+}
+
+.legend li[data-fit='enough']::before {
+  background: #4cd07d;
+}
+
+.legend li[data-fit='extra']::before {
+  background: #4c9dff;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+}
+
+.stats dt {
+  color: var(--color-text-muted);
+}
+
+.stats dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  text-align: right;
+}
+
+.statsNote {
+  margin: 10px 0 0;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.preparing {
+  margin: 0;
+  color: #e8eaf0;
+}
+
+/* lets drags through, so the scene can be rotated from here too */
+.overlay {
+  align-self: end;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  width: min(620px, calc(100% - 32px));
+  margin-bottom: 16px;
+  color: #e8eaf0;
+  pointer-events: none;
+}
+
+.note {
+  padding: 5px 14px;
+  border-radius: var(--radius-sm);
+  background: #ffb454;
+  color: #10131a;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.memory {
+  display: grid;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(10, 12, 18, 0.78);
+  font-size: 0.8rem;
+  backdrop-filter: blur(4px);
+}
+
+.memoryTitle {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.memoryTitle strong {
+  font-family: var(--font-mono);
+}
+
+.memoryTitle strong[data-full='true'] {
+  color: #ff8175;
+}
+
+.bar {
+  position: relative;
+  display: flex;
+  height: 14px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.bar i {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  margin-left: -2px;
+  background: #fff;
+}
+
+.other,
+.keys [data-key='other']::before {
+  background: #8b93a7;
+}
+
+.textures,
+.keys [data-key='textures']::before {
+  background: #4fd1c5;
+}
+
+.over,
+.keys [data-key='over']::before {
+  background: #ff5a4a;
+}
+
+.keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  font-size: 0.75rem;
+}
+
+.keys span::before {
+  content: '';
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+}

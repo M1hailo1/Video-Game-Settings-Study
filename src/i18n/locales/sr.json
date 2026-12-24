@@ -334,6 +334,75 @@
       "lagReal": "Kašnjenje uz {{fps}} pravih FPS",
       "statsHint": "Kašnjenje je izračunato iz vremenske linije: od trenutka kad frejm pročita komandu dok se ne pojavi na ekranu. U pravoj igri se dodaju još miš, procesor i ekran."
     },
+    "texture-quality": {
+      "levelHints": {
+        "low": "Svaka tekstura je 8 puta uža i niža nego na Ultra. Sitna slova i šare drveta su nestali.",
+        "medium": "Četvrtina širine i visine sa Ultra. Iz daljine je u redu, izbliza je mutno.",
+        "high": "Pola širine i visine sa Ultra. Odavde izgleda skoro isto kao Ultra; zumiraj da vidiš razliku.",
+        "ultra": "Puna veličina. Dodatne detalje vidiš tek kad priđeš blizu površini."
+      },
+      "card": "Video memorija na kartici",
+      "cardHint": "Simulirana kartica. Pregledač ne može da pročita koliko memorije ima tvoja, pa se ona prava ovim ne menja.",
+      "full": "Kad ne može sve da stane",
+      "stream": "Mutne teksture",
+      "keep": "Seckanje",
+      "streamHint": "Igra prvo učita male verzije, a oštrije ubaci kad stignu. Pomeri kameru da to vidiš.",
+      "keepHint": "Igra hoće sve teksture u punoj veličini, pa stane dok se kopiraju iz sistemske memorije. Pomeri kameru i prati zastoje.",
+      "fitsHint": "Sve staje, pa ničega ne moraš da se odrekneš. Izaberi manju karticu ili viši nivo.",
+      "spot": "Kamera",
+      "spots": {
+        "left": "Alat",
+        "middle": "Mapa",
+        "right": "Sanduk",
+        "moving": "Kreće se"
+      },
+      "spotHint": "Kad je memorija puna, teksture koje izađu iz kadra se izbacuju, pa se ponovo učitavaju kad se vrate.",
+      "compression": "Kompresija tekstura",
+      "on": "Uključeno",
+      "off": "Isključeno",
+      "compressedHint": "BC1, pravi format iz igara: 8 puta manje memorije. Zumiraj odštampan tekst i potraži male blokove pogrešne boje.",
+      "uncompressedHint": "Svaki teksel čuva svoju tačnu boju, ali iste teksture zauzimaju 8 puta više memorije. Staje jedino Nisko na kartici sa bar 12 GB, pa tamo uporedi boje.",
+      "unsupportedHint": "Tvoja grafička kartica ili pregledač ne podržava ovaj format, pa teksture nisu kompresovane.",
+      "view": "Prikaz",
+      "imageView": "Slika",
+      "densityView": "Gustina teksela",
+      "imageHint": "Radionica onako kako bi je igra prikazala.",
+      "densityHint": "Poredi teksele sa pikselima tvog ekrana. Zumiraj i udaljavaj se i prati kako se boje menjaju.",
+      "fit": {
+        "few": "Premalo teksela: izgleda mutno",
+        "enough": "Otprilike jedan teksel po pikselu ili malo više",
+        "extra": "Više teksela nego što ekran može da prikaže"
+      },
+      "largest": "Najveća tekstura",
+      "sceneMemory_one": "{{count}} tekstura u ovoj sceni",
+      "sceneMemory_few": "{{count}} teksture u ovoj sceni",
+      "sceneMemory_other": "{{count}} tekstura u ovoj sceni",
+      "statsHint": "Ovo je tačna veličina tekstura iz samog demoa. Traka ispod scene prikazuje primer cele velike igre.",
+      "memoryTitle": "Video memorija, primer cele igre",
+      "other": "Sve ostalo",
+      "textures": "Teksture",
+      "over": "Ne staje",
+      "frozen": "Zastoj od",
+      "loadingTextures": "Teksture koje se učitavaju:",
+      "preparing": "Crtanje tekstura…",
+      "map": {
+        "title": "ARAKIS",
+        "subtitle": "pustinjska planeta zvana Dina",
+        "warning": "Pazi, crvi!",
+        "north": "S",
+        "east": "I",
+        "places": [
+          "Arakin",
+          "Kartag",
+          "Sič Tabr",
+          "Tuekov sič",
+          "Prolaz vetrova",
+          "Carski basen",
+          "Velika ravnica",
+          "Zaštitni zid"
+        ]
+      }
+    },
     "texture-filtering": {
       "filter": "Filter",
       "filters": {
@@ -1266,7 +1335,12 @@
     "texture-quality": {
       "name": "Kvalitet tekstura",
       "summary": "Rezolucija slika na površinama i zašto zavisi od video memorije, a ne od brzine grafičke.",
-      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
+      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"],
+      "glance": {
+        "improves": "Oštre površine, natpise i sitna slova izbliza",
+        "recommended": "Najviši nivo koji staje u tvoju video memoriju. Ako igra secka ili teksture kasne, spusti za jedan nivo.",
+        "aliases": "Texture Resolution, Texture Detail, Texture Pool Size, Texture Streaming"
+      }
     },
     "texture-filtering": {
       "name": "Filtriranje tekstura",
