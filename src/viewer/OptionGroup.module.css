@@ -24,6 +24,7 @@
 
 .option {
   position: relative;
+  min-width: 0;
 }
 
 .option input {
@@ -42,6 +43,8 @@
   background: var(--color-surface-2);
   font-size: 0.85rem;
   text-align: center;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   cursor: pointer;
 }
 
