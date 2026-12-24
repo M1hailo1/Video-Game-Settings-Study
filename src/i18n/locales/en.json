@@ -76,7 +76,8 @@
       "aim-assist": "Click the scene to take the controls · Esc hands them back",
       "field-of-view": "Drag to look around · Double-click to face forward",
       "ui-scale": "Move the distance slider to step closer or farther",
-      "hold-toggle": "A: sprint · S: crouch · D: aim"
+      "hold-toggle": "A: sprint · S: crouch · D: aim",
+      "difficulty": "Click the scene to fight · Esc hands it back"
     }
   },
   "playground": {
@@ -1040,6 +1041,64 @@
       "graphTitle": "Time per frame",
       "graph": "The last 4 seconds. A lower line means faster frames, a flat one means smooth motion. Orange dashes: the limit."
     },
+    "difficulty": {
+      "levelHints": {
+        "easy": "One enemy attacks at a time and warns you well ahead. You can take plenty of hits.",
+        "normal": "Two enemies may attack at once, and there is less time to react.",
+        "hard": "Three at once, short warnings and twice as much health as on Easy. The knife arrives almost as fast as you can see it.",
+        "adaptive": "The game watches how you do: every hit you take makes it easier, every enemy you beat makes it harder.",
+        "custom": "Your own mix. The table below shows how hard it is."
+      },
+      "graphLabel": "How the difficulty level changed during the last minute",
+      "rules": "What the level changes",
+      "names": {
+        "health": "Enemy health",
+        "damage": "Damage you take per hit",
+        "attackers": "Attack at the same time",
+        "warning": "Warning before the strike",
+        "pause": "Break between attacks"
+      },
+      "hits_one": "{{count}} hit",
+      "hits_other": "{{count}} hits",
+      "ofEnemies": "{{value}} of 4",
+      "seconds": "{{value}} s",
+      "rulesHint": "Move just one slider and see how much the table below changes.",
+      "rulesAdaptive": "Here the game moves these by itself, during the fight.",
+      "player": "Who fights",
+      "players": {
+        "beginner": "Beginner",
+        "average": "Average",
+        "expert": "Expert",
+        "you": "You"
+      },
+      "playerHints": {
+        "beginner": "A simulated player who notices a raised knife after about half a second and often mistimes the parry.",
+        "average": "A simulated player with decent reactions who sometimes attacks at the wrong moment.",
+        "expert": "A simulated player who notices almost every warning and parries precisely.",
+        "you": "WASD or arrows to move, click or Space to strike, right click or Shift to parry. A gamepad works too. A parried enemy takes double damage."
+      },
+      "hidden": "Hidden rules",
+      "show": "Show",
+      "hide": "Hide",
+      "hiddenHint": "The game never tells you this: the enemies don't all rush at you, they take turns.",
+      "legend": {
+        "attack": "Attacking, the circle fills until the strike",
+        "queue": "Ready, waiting for its turn",
+        "rest": "Taking a break",
+        "open": "Parried and open, takes double damage"
+      },
+      "chances": "Fights won",
+      "yours": "Your rules",
+      "chancesHint": "Each number comes from 200 fights played in the background with the same rules.",
+      "length": "With the current choice, a fight lasts about {{value}} s.",
+      "score": "Won: {{won}} · Lost: {{lost}}",
+      "fightStats": "This fight: hits taken {{hits}}, parries {{parries}}",
+      "won": "Victory",
+      "lost": "Defeat",
+      "health": "Health",
+      "keys": "WASD move · click strike · right click parry · Esc back",
+      "takeOver": "Click to fight yourself"
+    },
     "subtitles": {
       "presetHint": "Try to follow who's saying what without any sound.",
       "size": "Text size",
@@ -1583,7 +1642,12 @@
     "difficulty": {
       "name": "Difficulty",
       "summary": "What actually changes behind Easy, Normal and Hard.",
-      "levels": ["Easy", "Normal", "Hard"]
+      "levels": ["Easy", "Normal", "Hard", "Adaptive"],
+      "glance": {
+        "improves": "How hard and how long the fights are, and how much room for mistakes you have",
+        "recommended": "Normal, unless you mostly care about the story. Change it whenever the game stops being fun, there is no shame in that.",
+        "aliases": "Difficulty Level, Game Mode, Story Mode, Challenge, Dynamic Difficulty"
+      }
     },
     "subtitles": {
       "name": "Subtitles",

@@ -7,6 +7,7 @@ import { drawChromaticAberration } from './chromaticAberration.js'
 import { drawColorblindMode } from './colorblindMode.js'
 import { drawDeadzone } from './deadzone.js'
 import { drawDepthOfField } from './depthOfField.js'
+import { drawDifficulty } from './difficulty.js'
 import { drawDisplayMode } from './displayMode.js'
 import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
@@ -61,6 +62,7 @@ export const previews = {
   deadzone: drawDeadzone,
   'aim-assist': drawAimAssist,
   'field-of-view': drawFieldOfView,
+  difficulty: drawDifficulty,
   subtitles: drawSubtitles,
   'ui-scale': drawUiScale,
   'hold-toggle': drawHoldToggle,

@@ -76,7 +76,8 @@
       "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
       "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred",
       "ui-scale": "Klizačem za razdaljinu priđi bliže ili se udalji",
-      "hold-toggle": "A: trčanje · S: čučanje · D: nišanjenje"
+      "hold-toggle": "A: trčanje · S: čučanje · D: nišanjenje",
+      "difficulty": "Klikni na scenu da se boriš · Esc vraća kontrole"
     }
   },
   "playground": {
@@ -1037,6 +1038,65 @@
       "graphTitle": "Trajanje frejma",
       "graph": "Poslednje 4 sekunde. Niža linija znači brže frejmove, a ravna glatko kretanje. Narandžasto isprekidano: limit."
     },
+    "difficulty": {
+      "levelHints": {
+        "easy": "Napada samo jedan protivnik i to dugo najavljuje. Možeš da primiš mnogo udaraca.",
+        "normal": "Dvojica smeju da napadnu istovremeno, a ima i manje vremena za reakciju.",
+        "hard": "Trojica odjednom, kratke najave i duplo više zdravlja nego na Lako. Nož stiže skoro čim ga primetiš.",
+        "adaptive": "Igra prati kako ti ide: svaki primljen udarac je olakša, a svaki pobeđen protivnik oteža.",
+        "custom": "Tvoja mešavina. Tabela ispod pokazuje koliko je teška."
+      },
+      "graphLabel": "Kako se težina menjala u poslednjem minutu",
+      "rules": "Šta nivo menja",
+      "names": {
+        "health": "Zdravlje protivnika",
+        "damage": "Šteta koju primaš po udarcu",
+        "attackers": "Napadaju istovremeno",
+        "warning": "Najava pre udarca",
+        "pause": "Pauza između napada"
+      },
+      "hits_one": "{{count}} udarac",
+      "hits_few": "{{count}} udarca",
+      "hits_other": "{{count}} udaraca",
+      "ofEnemies": "{{value}} od 4",
+      "seconds": "{{value}} s",
+      "rulesHint": "Pomeri samo jedan klizač i pogledaj koliko se menja tabela ispod.",
+      "rulesAdaptive": "Ovde ih igra pomera sama, usred borbe.",
+      "player": "Ko se bori",
+      "players": {
+        "beginner": "Početnik",
+        "average": "Prosečan",
+        "expert": "Iskusan",
+        "you": "Ti"
+      },
+      "playerHints": {
+        "beginner": "Simulirani igrač koji podignut nož primeti tek posle oko pola sekunde i često promaši trenutak za blok.",
+        "average": "Simulirani igrač sa pristojnim refleksima koji ponekad napadne u pogrešnom trenutku.",
+        "expert": "Simulirani igrač koji primeti skoro svaku najavu i precizno blokira.",
+        "you": "WASD ili strelice za kretanje, klik ili Space za udarac, desni klik ili Shift za blok. Radi i gejmped. Blokiran protivnik prima duplu štetu."
+      },
+      "hidden": "Skrivena pravila",
+      "show": "Prikaži",
+      "hide": "Sakrij",
+      "hiddenHint": "Ovo ti igra nikad ne kaže: protivnici ne jurišaju svi odjednom, nego čekaju red.",
+      "legend": {
+        "attack": "Napada, krug se puni do udarca",
+        "queue": "Spreman, čeka svoj red",
+        "rest": "Pravi pauzu",
+        "open": "Blokiran i otvoren, prima duplu štetu"
+      },
+      "chances": "Dobijene borbe",
+      "yours": "Tvoja pravila",
+      "chancesHint": "Svaki broj je iz 200 borbi odigranih u pozadini po istim pravilima.",
+      "length": "Sa trenutnim izborom borba traje oko {{value}} s.",
+      "score": "Pobede: {{won}} · Porazi: {{lost}}",
+      "fightStats": "Ova borba: primljeni udarci {{hits}}, blokovi {{parries}}",
+      "won": "Pobeda",
+      "lost": "Poraz",
+      "health": "Zdravlje",
+      "keys": "WASD kretanje · klik udarac · desni klik blok · Esc nazad",
+      "takeOver": "Klikni da se ti boriš"
+    },
     "subtitles": {
       "presetHint": "Probaj da bez zvuka pratiš ko šta govori.",
       "size": "Veličina teksta",
@@ -1580,7 +1640,12 @@
     "difficulty": {
       "name": "Težina",
       "summary": "Šta se zapravo menja iza Lako, Normalno i Teško.",
-      "levels": ["Lako", "Normalno", "Teško"]
+      "levels": ["Lako", "Normalno", "Teško", "Prilagodljivo"],
+      "glance": {
+        "improves": "Koliko su borbe teške i duge, i koliko grešaka smeš da napraviš",
+        "recommended": "Normalno, osim ako te najviše zanima priča. Promeni je čim igra prestane da bude zabavna, to nije sramota.",
+        "aliases": "Difficulty Level, Game Mode, Story Mode, Challenge, Dynamic Difficulty"
+      }
     },
     "subtitles": {
       "name": "Titlovi",

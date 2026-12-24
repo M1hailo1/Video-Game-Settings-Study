@@ -32,6 +32,7 @@ export const demos = {
   deadzone: lazy(() => import('./deadzone/DeadzoneDemo.jsx')),
   'aim-assist': lazy(() => import('./aim-assist/AimAssistDemo.jsx')),
   'field-of-view': lazy(() => import('./field-of-view/FieldOfViewDemo.jsx')),
+  difficulty: lazy(() => import('./difficulty/DifficultyDemo.jsx')),
   subtitles: lazy(() => import('./subtitles/SubtitlesDemo.jsx')),
   'ui-scale': lazy(() => import('./ui-scale/UiScaleDemo.jsx')),
   'hold-toggle': lazy(() => import('./hold-toggle/HoldToggleDemo.jsx')),
