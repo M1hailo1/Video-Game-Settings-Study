@@ -285,6 +285,55 @@
       "upscaleTime": "GPU: upscaling",
       "timeHint": "Vremena se mere dok je zahtevna igra uključena. Crtica znači da nema šta da se meri ili da pregledač ne daje GPU vremena."
     },
+    "frame-generation": {
+      "offHint": "Svaku sliku na ekranu nacrtala je igra.",
+      "multiplierHint_one": "{{count}} izmišljena slika između svake dve nacrtane.",
+      "multiplierHint_few": "{{count}} izmišljene slike između svake dve nacrtane.",
+      "multiplierHint_other": "{{count}} izmišljenih slika između svake dve nacrtane.",
+      "base": "Nacrtani frejmovi",
+      "baseHint": "Koliko frejmova igra sama stigne da nacrta. Što ih je manje, to više mora da se pogađa između njih. Ekran ne može da prikaže više slika nego što mu je osvežavanje.",
+      "speed": "Brzina",
+      "speeds": {
+        "normal": "Normalno",
+        "slow": "Usporeno",
+        "paused": "Pauza"
+      },
+      "speedHints": {
+        "normal": "Okreći kameru bez generisanja, pa sa njim: pokret je glatkiji, ali odziv nije brži.",
+        "slow": "20 puta sporije, da vidiš svaku sliku posebno.",
+        "paused": "Idi sliku po sliku pomoću dugmadi na sceni. Gledaj točkove, senku i ivice automobila."
+      },
+      "hud": "Interfejs igre",
+      "hudAfter": "Dodat posle",
+      "hudBefore": "Nacrtan pre",
+      "hudAfterHint": "Brzinomer i sat idu preko gotove slike, pa ostaju čisti.",
+      "hudBeforeHint": "Brzinomer i sat su deo slike, pa ih put iza njih povuče za sobom.",
+      "view": "Prikaz",
+      "views": {
+        "image": "Slika",
+        "motion": "Vektori kretanja",
+        "error": "Greške"
+      },
+      "viewHints": {
+        "off": "Ostali prikazi postoje samo uz generisanje frejmova.",
+        "image": "Ono što igrač vidi.",
+        "motion": "Boja pokazuje u kom smeru se piksel kreće. Na belim mestima generisanog frejma nema podataka, pa mora da se pogađa.",
+        "error": "Generisana slika upoređena sa onom koju bi igra zaista nacrtala u tom trenutku. Što je svetlije, to je veća greška. Pravi frejmovi nemaju greške."
+      },
+      "real": "Pravi",
+      "generated": "Generisan",
+      "gpu": "Crtanje",
+      "screen": "Ekran",
+      "lineKey": "Kosa linija: od tvoje komande do slike na kojoj se vidi",
+      "previous": "Prethodna",
+      "next": "Sledeća",
+      "drawn": "Nacrtano",
+      "shown": "Prikazano",
+      "lagOff": "Kašnjenje bez generisanja",
+      "lagNow": "Kašnjenje sada",
+      "lagReal": "Kašnjenje uz {{fps}} pravih FPS",
+      "statsHint": "Kašnjenje je izračunato iz vremenske linije: od trenutka kad frejm pročita komandu dok se ne pojavi na ekranu. U pravoj igri se dodaju još miš, procesor i ekran."
+    },
     "texture-filtering": {
       "filter": "Filter",
       "filters": {
@@ -1207,7 +1256,12 @@
     "frame-generation": {
       "name": "Generisanje frejmova",
       "summary": "Izmišljanje dodatnih frejmova između pravih: glatkiji pokret, ali ne i brži odziv.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "2x", "3x", "4x"],
+      "glance": {
+        "improves": "Glatkoću pokreta. Kašnjenje komandi malo poraste, a oko stvari u pokretu mogu da se vide greške",
+        "recommended": "Uključeno u sporijim igrama, ako već imaš bar 60 pravih FPS-a i ekran od 120 Hz ili brži. Isključeno u takmičarskim igrama.",
+        "aliases": "DLSS Frame Generation, Multi Frame Generation, FSR Frame Generation, Fluid Motion Frames (AFMF), XeSS-FG, Smooth Motion"
+      }
     },
     "texture-quality": {
       "name": "Kvalitet tekstura",

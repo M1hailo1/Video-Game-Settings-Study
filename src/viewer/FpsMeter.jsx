@@ -20,7 +20,7 @@ function FpsMeter({ outputRef }) {
     if (elapsed < UPDATE_EVERY) return
 
     const fps = Math.round(frames.current / elapsed)
-    const frameTime = ((elapsed * 1000) / frames.current).toFixed(1)
+    const frameTime = frames.current ? ((elapsed * 1000) / frames.current).toFixed(1) : '–'
     if (outputRef.current) outputRef.current.textContent = `${fps} FPS · ${frameTime} ms`
 
     frames.current = 0

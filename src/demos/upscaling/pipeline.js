@@ -34,7 +34,7 @@ function halton(index, base) {
   return result
 }
 
-function quad(fragmentShader) {
+export function quad(fragmentShader) {
   return new FullScreenQuad(
     new ShaderMaterial({
       vertexShader: fullScreenVertex,
@@ -46,7 +46,7 @@ function quad(fragmentShader) {
   )
 }
 
-function draw(gl, fsQuad, target, values) {
+export function draw(gl, fsQuad, target, values) {
   const { uniforms } = fsQuad.material
   for (const [name, value] of Object.entries(values)) {
     uniforms[name] ??= { value }

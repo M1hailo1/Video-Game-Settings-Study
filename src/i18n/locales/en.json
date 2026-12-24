@@ -290,6 +290,54 @@
       "upscaleTime": "GPU: upscaling",
       "timeHint": "The times are measured while the demanding game is on. A dash means there's nothing to measure, or that your browser doesn't give out GPU times."
     },
+    "frame-generation": {
+      "offHint": "Every picture on the screen is drawn by the game.",
+      "multiplierHint_one": "One made-up picture between every two drawn ones.",
+      "multiplierHint_other": "{{count}} made-up pictures between every two drawn ones.",
+      "base": "Drawn frames",
+      "baseHint": "How many frames the game itself manages to draw. The fewer there are, the more has to be guessed between them. The screen can't show more pictures than its refresh rate.",
+      "speed": "Speed",
+      "speeds": {
+        "normal": "Normal",
+        "slow": "Slow",
+        "paused": "Paused"
+      },
+      "speedHints": {
+        "normal": "Rotate the camera with generation off and then on: the motion is smoother, but the response isn't faster.",
+        "slow": "20 times slower, so you can see each picture on its own.",
+        "paused": "Go through the pictures one by one with the buttons on the scene. Watch the wheels, the shadow and the edges of the car."
+      },
+      "hud": "Game interface",
+      "hudAfter": "Added after",
+      "hudBefore": "Drawn before",
+      "hudAfterHint": "The speedometer and the clock go over the finished picture, so they stay clean.",
+      "hudBeforeHint": "The speedometer and the clock are part of the picture, so they get dragged along with the road behind them.",
+      "view": "View",
+      "views": {
+        "image": "Picture",
+        "motion": "Motion vectors",
+        "error": "Errors"
+      },
+      "viewHints": {
+        "off": "The other views exist only with frame generation.",
+        "image": "What the player sees.",
+        "motion": "The color shows the direction each pixel moves in. In white places of a generated frame there's no data, so it has to guess.",
+        "error": "The generated picture compared with the one the game would really have drawn at that moment. The brighter, the more wrong. Real frames have no errors."
+      },
+      "real": "Real",
+      "generated": "Generated",
+      "gpu": "Drawing",
+      "screen": "Screen",
+      "lineKey": "Slanted line: from your input to the picture that shows it",
+      "previous": "Previous",
+      "next": "Next",
+      "drawn": "Drawn",
+      "shown": "Shown",
+      "lagOff": "Lag without generation",
+      "lagNow": "Lag now",
+      "lagReal": "Lag at {{fps}} real FPS",
+      "statsHint": "Lag is calculated from the timeline: from the moment a frame reads your input until it's on the screen. A real game adds the mouse, the processor and the screen."
+    },
     "texture-filtering": {
       "filter": "Filter",
       "filters": {
@@ -1212,7 +1260,12 @@
     "frame-generation": {
       "name": "Frame Generation",
       "summary": "Inventing extra frames between real ones: smoother motion, but not a faster response.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "2x", "3x", "4x"],
+      "glance": {
+        "improves": "Smoothness of motion. Input lag gets slightly worse, and there can be errors around moving things",
+        "recommended": "On in slower games if you already have at least 60 real FPS and a 120 Hz or faster screen. Off in competitive games.",
+        "aliases": "DLSS Frame Generation, Multi Frame Generation, FSR Frame Generation, Fluid Motion Frames (AFMF), XeSS-FG, Smooth Motion"
+      }
     },
     "texture-quality": {
       "name": "Texture Quality",
