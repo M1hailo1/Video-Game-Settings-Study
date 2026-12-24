@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { decimals } from '../../i18n/decimals.js'
 import AudioStart from '../../viewer/AudioStart.jsx'
 import DemoViewer from '../../viewer/DemoViewer.jsx'
 import OptionGroup from '../../viewer/OptionGroup.jsx'
@@ -53,7 +54,7 @@ function DynamicRangeDemo() {
       graphRef.current?.push(levels.before, levels.after)
       if (reductionRef.current) {
         const reduction = preset === 'wide' ? 0 : -levels.reduction
-        reductionRef.current.textContent = `${reduction.toFixed(1)} dB`
+        reductionRef.current.textContent = `${decimals(reduction)} dB`
       }
       // a whisper only counts when nothing louder is playing over it
       const types = activeEvents(time).map(({ event }) => event.type)

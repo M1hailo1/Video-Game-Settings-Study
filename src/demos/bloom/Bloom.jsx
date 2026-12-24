@@ -1,10 +1,12 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import { useEffect, useMemo } from 'react'
+import { useTranslation } from 'react-i18next'
 import { AdditiveBlending, HalfFloatType, NoBlending, Vector2, WebGLRenderTarget } from 'three'
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js'
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js'
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js'
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js'
+import { decimals } from '../../i18n/decimals.js'
 
 const LEVELS = 5
 const BYTES_PER_TEXEL = 8 // half float RGBA
@@ -39,6 +41,7 @@ function Bloom({ intensity, threshold, radius, glowOnly = false, sizeRef, memory
   const camera = useThree((state) => state.camera)
   const size = useThree((state) => state.size)
   const dpr = useThree((state) => state.viewport.dpr)
+  const { i18n } = useTranslation()
   const enabled = intensity > 0
 
   const { composer, bloom } = useMemo(() => {
@@ -70,8 +73,8 @@ function Bloom({ intensity, threshold, radius, glowOnly = false, sizeRef, memory
     }
     const { first, megabytes } = bloomTargets(size.width * dpr, size.height * dpr)
     sizeRef.current.textContent = `${first[0]} × ${first[1]}`
-    memoryRef.current.textContent = `${megabytes.toFixed(1)} MB`
-  }, [bloom, size, dpr, sizeRef, memoryRef])
+    memoryRef.current.textContent = `${decimals(megabytes)} MB`
+  }, [bloom, size, dpr, sizeRef, memoryRef, i18n.language])
 
   useEffect(
     () => () => {

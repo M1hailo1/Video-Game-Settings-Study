@@ -1,5 +1,6 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import { useEffect, useMemo, useRef } from 'react'
+import { useTranslation } from 'react-i18next'
 import {
   Color,
   HalfFloatType,
@@ -12,6 +13,7 @@ import {
 } from 'three'
 import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js'
 import { FullScreenQuad } from 'three/examples/jsm/postprocessing/Pass.js'
+import { decimals } from '../../i18n/decimals.js'
 import { blurShader, neighbourMaxShader, TILE, tileMaxShader, velocityShader } from './shaders.js'
 
 const GAME_FRAME = 1 / 30
@@ -182,6 +184,7 @@ function MotionBlur({ enabled, strength, samples, showVelocity, capped, sizeRef,
   const gl = useThree((state) => state.gl)
   const size = useThree((state) => state.size)
   const dpr = useThree((state) => state.viewport.dpr)
+  const { i18n } = useTranslation()
   const pipeline = useMemo(() => createPipeline(gl), [gl])
   const sinceFrame = useRef(0)
   const wasEnabled = useRef(false)
@@ -192,9 +195,9 @@ function MotionBlur({ enabled, strength, samples, showVelocity, capped, sizeRef,
     const megabytes = resize(pipeline, width, height, strength)
     if (sizeRef?.current) sizeRef.current.textContent = enabled ? `${width} × ${height}` : '--'
     if (memoryRef?.current) {
-      memoryRef.current.textContent = `${enabled ? megabytes.toFixed(1) : 0} MB`
+      memoryRef.current.textContent = `${enabled ? decimals(megabytes) : 0} MB`
     }
-  }, [pipeline, size, dpr, strength, enabled, sizeRef, memoryRef])
+  }, [pipeline, size, dpr, strength, enabled, sizeRef, memoryRef, i18n.language])
 
   useEffect(() => () => dispose(pipeline), [pipeline])
 

@@ -252,7 +252,6 @@ function VolumeMixScene({ audioRef, onUpdate, lines }) {
   const subtitleRef = useRef(null)
   const ringsRef = useRef({})
   const clock = useRef(0)
-  const shownLine = useRef(-1)
 
   useFrame(({ camera }, delta) => {
     clock.current += delta
@@ -311,8 +310,8 @@ function VolumeMixScene({ audioRef, onUpdate, lines }) {
     )
     const bubble = subtitleRef.current
     if (bubble) {
-      if (line >= 0 && line !== shownLine.current) bubble.textContent = lines[line]
-      if (line >= 0) shownLine.current = line
+      // compares the text, not the line, so it also changes with the language
+      if (line >= 0 && bubble.textContent !== lines[line]) bubble.textContent = lines[line]
       bubble.style.opacity = line >= 0 ? 1 : 0
     }
 

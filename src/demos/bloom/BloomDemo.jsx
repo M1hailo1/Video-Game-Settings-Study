@@ -18,7 +18,7 @@ const CAMERA = { position: [2, 2.5, 8], fov: 50 }
 const TARGET = [0, 3, -6]
 
 function BloomDemo() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [enabled, setEnabled] = useState(true)
   const [intensity, setIntensity] = useState(PRESETS[2].intensity)
   const [threshold, setThreshold] = useState(PRESETS[2].threshold)
@@ -56,7 +56,10 @@ function BloomDemo() {
       />
       <OptionGroup
         label={t('demos.bloom.intensity')}
-        options={INTENSITIES.map((value) => ({ value, label: String(value) }))}
+        options={INTENSITIES.map((value) => ({
+          value,
+          label: value.toLocaleString(i18n.language),
+        }))}
         value={intensity}
         onChange={setIntensity}
         disabled={off}
@@ -64,7 +67,7 @@ function BloomDemo() {
       />
       <OptionGroup
         label={t('demos.bloom.threshold')}
-        options={THRESHOLDS.map((value) => ({ value, label: String(value) }))}
+        options={THRESHOLDS.map((value) => ({ value, label: value.toLocaleString(i18n.language) }))}
         value={threshold}
         onChange={setThreshold}
         disabled={off}

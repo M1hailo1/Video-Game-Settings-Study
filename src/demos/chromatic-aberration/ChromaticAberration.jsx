@@ -1,5 +1,6 @@
 import { useFrame } from '@react-three/fiber'
 import { useMemo } from 'react'
+import { decimals } from '../../i18n/decimals.js'
 import PostEffect from '../street/PostEffect.jsx'
 import { write } from '../street/write.js'
 import { fragmentShader, shiftAt } from './shader.js'
@@ -21,7 +22,7 @@ function ChromaticAberration({
     const width = size.width * viewport.dpr
     const height = size.height * viewport.dpr
     const shown = enabled ? strength : 0
-    const at = (spot) => `${shiftAt(spot, width, height, shown, lens).toFixed(1)} px`
+    const at = (spot) => `${decimals(shiftAt(spot, width, height, shown, lens))} px`
     write(cornerRef, at([1, 1]))
     write(centerRef, at([0.5, 0.5]))
     write(hereRef, at(spotRef.current))

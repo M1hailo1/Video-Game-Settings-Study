@@ -408,7 +408,6 @@ function SpeakerSetupScene({ audioRef, game, gear, onUpdate, lines }) {
   const rotorRef = useRef(null)
   const subtitleRef = useRef(null)
   const clock = useRef(0)
-  const shownLine = useRef(-1)
   const { lost } = routing(game, gear)
 
   useFrame((_, delta) => {
@@ -428,8 +427,8 @@ function SpeakerSetupScene({ audioRef, game, gear, onUpdate, lines }) {
     const line = LAYOUTS.findIndex((l) => time >= l.at && time < l.at + l.length + 0.4)
     const subtitle = subtitleRef.current
     if (subtitle) {
-      if (line >= 0 && line !== shownLine.current) subtitle.textContent = lines[line]
-      if (line >= 0) shownLine.current = line
+      // compares the text, not the line, so it also changes with the language
+      if (line >= 0 && subtitle.textContent !== lines[line]) subtitle.textContent = lines[line]
       subtitle.style.opacity = line >= 0 ? 1 : 0
     }
 

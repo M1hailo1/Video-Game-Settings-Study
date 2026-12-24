@@ -19,6 +19,7 @@ import {
   gaussianShader,
   mixShader,
 } from './shaders.js'
+import { decimals } from '../../i18n/decimals.js'
 
 // f² / sensor height of the virtual lens, in metres. About 2.5x a real 35 mm camera,
 // otherwise the blur would barely show at the distances of a scene you orbit around
@@ -127,7 +128,7 @@ function DepthOfField({ mode, aperture, focus, focusMap = false, focusTextRef, b
 
     // only touch the DOM when the text changes
     const background = mode === 'off' ? 0 : Math.min(cocScale / currentFocus.current, MAX_RADIUS)
-    const text = [`${currentFocus.current.toFixed(1)} m`, `${background.toFixed(0)} px`]
+    const text = [`${decimals(currentFocus.current)} m`, `${background.toFixed(0)} px`]
     if (text.join() !== shownText.current) {
       shownText.current = text.join()
       if (focusTextRef?.current) focusTextRef.current.textContent = text[0]

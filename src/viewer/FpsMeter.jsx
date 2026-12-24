@@ -1,5 +1,6 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import { useRef } from 'react'
+import { decimals } from '../i18n/decimals.js'
 
 const UPDATE_EVERY = 0.5
 
@@ -20,7 +21,7 @@ function FpsMeter({ outputRef }) {
     if (elapsed < UPDATE_EVERY) return
 
     const fps = Math.round(frames.current / elapsed)
-    const frameTime = frames.current ? ((elapsed * 1000) / frames.current).toFixed(1) : '–'
+    const frameTime = frames.current ? decimals((elapsed * 1000) / frames.current) : '–'
     if (outputRef.current) outputRef.current.textContent = `${fps} FPS · ${frameTime} ms`
 
     frames.current = 0

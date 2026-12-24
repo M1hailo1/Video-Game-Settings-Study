@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { decimals } from '../../i18n/decimals.js'
 import DemoViewer from '../../viewer/DemoViewer.jsx'
 import OptionGroup from '../../viewer/OptionGroup.jsx'
 import ShadowsScene from './ShadowsScene.jsx'
@@ -99,7 +100,7 @@ function ShadowsDemo() {
         <dt>{t('demos.shadows.memory')}</dt>
         <dd>{t('demos.shadows.memoryValue', { mb: memory })}</dd>
         <dt>{t('demos.shadows.texel')}</dt>
-        <dd>{t('demos.shadows.texelValue', { cm: texel.toFixed(1) })}</dd>
+        <dd>{t('demos.shadows.texelValue', { cm: decimals(texel) })}</dd>
       </dl>
     </>
   )

@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Vector3 } from 'three'
+import { decimals } from '../../i18n/decimals.js'
 import AudioStart from '../../viewer/AudioStart.jsx'
 import DemoViewer from '../../viewer/DemoViewer.jsx'
 import OptionGroup from '../../viewer/OptionGroup.jsx'
@@ -67,7 +68,7 @@ function SpatialAudioDemo() {
           : degrees > 165
             ? t('demos.spatial.behind')
             : t(azimuth > 0 ? 'demos.spatial.right' : 'demos.spatial.left', { degrees })
-      const text = [direction, `${Math.round(elevation)}°`, `${distance.toFixed(1)} m`]
+      const text = [direction, `${Math.round(elevation)}°`, `${decimals(distance)} m`]
       if (text.join() !== shown.current) {
         shown.current = text.join()
         if (directionRef.current) directionRef.current.textContent = text[0]

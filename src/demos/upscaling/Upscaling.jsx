@@ -1,6 +1,7 @@
 import { useFrame, useThree } from '@react-three/fiber'
 import { useEffect, useMemo, useRef } from 'react'
 import { Vector2, Vector3 } from 'three'
+import { decimals } from '../../i18n/decimals.js'
 import { LOUPE_BOX, LOUPE_GAP, LOUPE_PIXELS } from '../street/loupe.js'
 import { write } from '../street/write.js'
 import {
@@ -99,7 +100,12 @@ function Upscaling({
       const time = (...names) => {
         // a card with little to do slows itself down, so its times would say nothing
         const values = demanding ? names.map(timer.value).filter((value) => value !== null) : []
-        return values.length ? `${values.reduce((a, b) => a + b).toFixed(2)} ms` : '–'
+        return values.length
+          ? `${decimals(
+              values.reduce((a, b) => a + b),
+              2,
+            )} ms`
+          : '–'
       }
       write(statsRefs.drawn, `${inputSize.x} × ${inputSize.y}`)
       write(statsRefs.shown, `${outputSize.x} × ${outputSize.y}`)
