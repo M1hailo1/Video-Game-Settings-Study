@@ -550,6 +550,59 @@
         "headline": ["KO JE UKRAO", "BARICE"]
       }
     },
+    "globalIllumination": {
+      "method": "Metoda",
+      "methodHints": {
+        "off": "Svetli samo ono što sunce ili lampa direktno pogode. Sve ostalo dobija istu sivu svetlost, kao u starijim igrama.",
+        "baked": "Odbijeno svetlo je izračunato unapred i sačuvano kao slika. Lepo je i skoro besplatno, ali se ne menja.",
+        "probes": "Tačke u vazduhu mere svetlost oko sebe. Prate svaku promenu, ali su retke, pa se sitni detalji gube.",
+        "rt": "Iz svakog piksela kreću zraci koji traže odakle stiže svetlost. Najtačnije i najskuplje."
+      },
+      "sun": "Visina sunca",
+      "open": "Otvor na plafonu",
+      "wall": "Boja zida",
+      "walls": {
+        "red": "Crvena",
+        "green": "Zelena",
+        "blue": "Plava",
+        "white": "Bela"
+      },
+      "changeHint": "Gledaj belu bistu pored zida: dobija boju od njega. Onda promeni nešto dok je izabrano zapečeno svetlo.",
+      "bake": "Zapeci ponovo",
+      "baking": "Pečenje… {{percent}}%",
+      "bakedNow": "Zapečeno",
+      "bakeHint": "Pomeri sunce, zatvori otvor ili promeni boju zida i pogledaj šta se desi.",
+      "staleHint": "Scena se promenila, a odbijeno svetlo je ostalo staro. U pravoj igri ovo dugme ima samo studio.",
+      "view": "Prikaz",
+      "final": "Gotova slika",
+      "only": "Samo odbijeno",
+      "viewHint": "„Samo odbijeno“ sakriva direktno svetlo i boje površina, pa se vidi šta podešavanje dodaje.",
+      "bounces": "Broj odbijanja",
+      "bouncesHint": "Koliko puta svetlost sme da se odbije pre nego što stigne do kamere. Prvo odbijanje donosi najviše.",
+      "probes": "Prikaži sonde",
+      "probesHint": "Svaka kuglica je jedna sonda, obojena svetlom koje čuva za taj pravac.",
+      "probesOnly": "Izaberi sonde da ih vidiš u prostoru.",
+      "rays": "Zraka po frejmu",
+      "rayCounts": {
+        "off": "0",
+        "baked": "0",
+        "probes": "{{rays}} po sondi",
+        "rt": "{{rays}} po pikselu"
+      },
+      "stored": "Svetlo se čuva u",
+      "storedIn": {
+        "off": "–",
+        "baked": "mapi svetla",
+        "probes": "sondama ({{count}})",
+        "rt": "pikselima ekrana"
+      },
+      "signs": {
+        "name": "VUKOV SPOMENIK",
+        "line": "M1",
+        "poster": ["BEOGRADSKI METRO", "SVEČANO OTVARANJE", "2033."],
+        "warning": "RADIJACIJA"
+      }
+    },
     "bloom": {
       "preset": "Kvalitet",
       "presetHint": "Podešava intenzitet, prag i radijus ispod, kao opcija za bloom u meniju igre.",
@@ -1585,7 +1638,12 @@
     "global-illumination": {
       "name": "Globalno osvetljenje",
       "summary": "Svetlost koja se odbija od površina i osvetljava i boji sve oko njih.",
-      "levels": ["Nisko", "Srednje", "Visoko"]
+      "levels": ["Isključeno", "Zapečeno", "Sonde", "Ray tracing"],
+      "glance": {
+        "improves": "Enterijere, pećine i sve što je u senci, naročito kada se svetlo menja",
+        "recommended": "Najniži nivo na kom senke u enterijerima izgledaju prirodno. Ray tracing samo ako imaš frejmova na pretek.",
+        "aliases": "GI, Indirect Lighting, Lumen, RTXGI, SSGI, Ray Traced Global Illumination, Bounce Lighting"
+      }
     },
     "ray-tracing": {
       "name": "Ray tracing",

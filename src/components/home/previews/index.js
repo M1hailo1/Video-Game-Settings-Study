@@ -14,6 +14,7 @@ import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
 import { drawFilmGrain } from './filmGrain.js'
 import { drawFrameRateLimit } from './frameRateLimit.js'
+import { drawGlobalIllumination } from './globalIllumination.js'
 import { drawHud } from './hud.js'
 import { drawLensFlare } from './lensFlare.js'
 import { drawMotionBlur } from './motionBlur.js'
@@ -52,6 +53,7 @@ export const previews = {
   'ray-tracing': drawRayTracing,
   'ambient-occlusion': drawAmbientOcclusion,
   reflections: drawReflections,
+  'global-illumination': drawGlobalIllumination,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,

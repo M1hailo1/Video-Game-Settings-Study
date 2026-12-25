@@ -553,6 +553,59 @@
         "headline": ["WHO STOLE", "THE PUDDLES"]
       }
     },
+    "globalIllumination": {
+      "method": "Method",
+      "methodHints": {
+        "off": "Only what the sun or the lamp hits directly is lit. Everything else gets the same gray light, as in older games.",
+        "baked": "Bounced light was calculated in advance and saved as a picture. It looks good and is almost free, but it never changes.",
+        "probes": "Points in the air measure the light around them. They follow every change, but they are far apart, so small details get lost.",
+        "rt": "Rays leave every pixel to find where its light comes from. The most accurate and the most expensive."
+      },
+      "sun": "Height of the sun",
+      "open": "Hole in the ceiling",
+      "wall": "Wall color",
+      "walls": {
+        "red": "Red",
+        "green": "Green",
+        "blue": "Blue",
+        "white": "White"
+      },
+      "changeHint": "Watch the white bust by the wall: it picks up the wall's color. Then change something while baked light is selected.",
+      "bake": "Bake again",
+      "baking": "Baking… {{percent}}%",
+      "bakedNow": "Baked",
+      "bakeHint": "Move the sun, close the hole or change the wall color and see what happens.",
+      "staleHint": "The scene has changed, but the bounced light is still the old one. In a real game only the studio has this button.",
+      "view": "Show",
+      "final": "Final image",
+      "only": "Only bounced",
+      "viewHint": "\"Only bounced\" hides direct light and surface colors, so you see what the setting adds.",
+      "bounces": "Number of bounces",
+      "bouncesHint": "How many times light may bounce before it reaches the camera. The first bounce adds the most.",
+      "probes": "Show the probes",
+      "probesHint": "Each ball is one probe, painted with the light it stores for that direction.",
+      "probesOnly": "Choose probes to see them in the scene.",
+      "rays": "Rays per frame",
+      "rayCounts": {
+        "off": "0",
+        "baked": "0",
+        "probes": "{{rays}} per probe",
+        "rt": "{{rays}} per pixel"
+      },
+      "stored": "Light is stored in",
+      "storedIn": {
+        "off": "–",
+        "baked": "a light map",
+        "probes": "probes ({{count}})",
+        "rt": "screen pixels"
+      },
+      "signs": {
+        "name": "VUK'S MONUMENT",
+        "line": "M1",
+        "poster": ["BELGRADE METRO", "GRAND OPENING", "2033"],
+        "warning": "RADIATION"
+      }
+    },
     "bloom": {
       "preset": "Quality",
       "presetHint": "Sets the intensity, threshold and radius below, like the bloom option in a game's menu.",
@@ -1587,7 +1640,12 @@
     "global-illumination": {
       "name": "Global Illumination",
       "summary": "Light bouncing off surfaces to brighten and tint everything around them.",
-      "levels": ["Low", "Medium", "High"]
+      "levels": ["Off", "Baked", "Probes", "Ray tracing"],
+      "glance": {
+        "improves": "Interiors, caves and everything in shadow, especially when the light changes",
+        "recommended": "The lowest level at which shaded interiors still look natural. Ray tracing only if you have frames to spare.",
+        "aliases": "GI, Indirect Lighting, Lumen, RTXGI, SSGI, Ray Traced Global Illumination, Bounce Lighting"
+      }
     },
     "ray-tracing": {
       "name": "Ray Tracing",
