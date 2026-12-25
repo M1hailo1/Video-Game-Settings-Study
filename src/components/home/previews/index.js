@@ -14,6 +14,7 @@ import { drawDynamicRange } from './dynamicRange.js'
 import { drawFieldOfView } from './fieldOfView.js'
 import { drawFilmGrain } from './filmGrain.js'
 import { drawFrameRateLimit } from './frameRateLimit.js'
+import { drawHud } from './hud.js'
 import { drawLensFlare } from './lensFlare.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawRayTracing } from './rayTracing.js'
@@ -67,6 +68,7 @@ export const previews = {
   'aim-assist': drawAimAssist,
   'field-of-view': drawFieldOfView,
   difficulty: drawDifficulty,
+  hud: drawHud,
   subtitles: drawSubtitles,
   'ui-scale': drawUiScale,
   'hold-toggle': drawHoldToggle,

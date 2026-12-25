@@ -77,7 +77,8 @@
       "field-of-view": "Prevuci da pogledaš okolo · Dupli klik za pogled napred",
       "ui-scale": "Klizačem za razdaljinu priđi bliže ili se udalji",
       "hold-toggle": "A: trčanje · S: čučanje · D: nišanjenje",
-      "difficulty": "Klikni na scenu da se boriš · Esc vraća kontrole"
+      "difficulty": "Klikni na scenu da se boriš · Esc vraća kontrole",
+      "hud": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća"
     }
   },
   "playground": {
@@ -1177,6 +1178,65 @@
       "keys": "WASD kretanje · klik udarac · desni klik blok · Esc nazad",
       "takeOver": "Klikni da se ti boriš"
     },
+    "hud": {
+      "modeHints": {
+        "off": "Baš ništa. Najviše te uvuče u igru, ali da nemaš metaka saznaš tek kada oružje ne opali.",
+        "world": "Podaci su deo same igre, kao u igri Dead Space: zdravlje svetli na kičmi odela, a municija lebdi iznad oružja.",
+        "dynamic": "Element se pojavi samo kada se promeni ili postane važan, pa izbledi.",
+        "full": "Sve, i to stalno. Ništa ne može da te iznenadi, ali imaš mnogo toga da gledaš."
+      },
+      "elements": "Elementi",
+      "names": {
+        "health": "Zdravlje",
+        "ammo": "Municija",
+        "map": "Mapa",
+        "crosshair": "Nišan",
+        "goal": "Cilj",
+        "damage": "Šteta i zdravlje neprijatelja"
+      },
+      "places": {
+        "health": "na kičmi",
+        "ammo": "iznad oružja",
+        "map": "kod leve ruke",
+        "crosshair": "tri laserske tačke",
+        "goal": "linija na podu",
+        "damage": "užarene rane"
+      },
+      "opacity": "Vidljivost",
+      "opacityHint": "Providniji HUD manje zaklanja igru, ali se teže čita na svetloj pozadini.",
+      "opacityOff": "Važi samo za HUD koji se crta preko ekrana.",
+      "player": "Igrač",
+      "players": {
+        "bot": "Simuliran",
+        "you": "Ti"
+      },
+      "playerHints": {
+        "bot": "Sam prolazi kroz brod, pa možeš na miru da porediš nivoe. Klikni na scenu da preuzmeš.",
+        "you": "WASD za kretanje, miš za nišanjenje i pucanje, R za punjenje, Q za lečenje. Esc vraća kontrole."
+      },
+      "covered": "HUD zaklanja",
+      "shown": "Elemenata na ekranu",
+      "quiz": "Test pažnje",
+      "quizHint": "Šest puta vidiš po jednu sekundu borbe. Onda kažeš koliko je bilo zdravlja i metaka. Nivoi idu nasumičnim redom.",
+      "quizStart": "Počni test",
+      "quizStop": "Prekini test",
+      "round": "{{now}} od {{all}}",
+      "ready": "Pripremi se…",
+      "ask": {
+        "health": "Koliko je bilo zdravlja?",
+        "ammo": "Koliko je metaka ostalo?"
+      },
+      "takeOver": "Preuzmi kontrolu",
+      "keys": "WASD · miš · R punjenje · Q lečenje · Esc",
+      "game": {
+        "health": "ZDRAVLJE",
+        "weapon": "PLAZMA SEKAČ",
+        "reloading": "PUNJENJE…",
+        "goals": ["Stigni do mašinske sobe", "Pokreni generator", "Nađi put do šatla"],
+        "doors": ["MAŠINSKA SOBA", "GENERATOR", "ŠATL"],
+        "graffiti": ["HUD TI JE", "IZA LEĐA"]
+      }
+    },
     "subtitles": {
       "presetHint": "Probaj da bez zvuka pratiš ko šta govori.",
       "size": "Veličina teksta",
@@ -1725,7 +1785,12 @@
     "hud": {
       "name": "HUD",
       "summary": "Trake zdravlja, mini-mapa i oznake preko igre, i kada je manje više.",
-      "levels": ["Isključeno", "Minimalno", "Puno"]
+      "levels": ["Isključeno", "U svetu igre", "Dinamičan", "Pun"],
+      "glance": {
+        "improves": "Preglednost ili uživljavanje, zavisi na koju stranu kreneš",
+        "recommended": "Dinamičan za igre za jednog igrača. Pun u takmičarskim igrama, ali bez onoga što nikad ne gledaš.",
+        "aliases": "HUD, Heads-Up Display, Interface, Immersive Mode, Dynamic HUD, HUD Opacity, Minimal HUD"
+      }
     },
     "difficulty": {
       "name": "Težina",

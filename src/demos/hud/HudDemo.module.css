@@ -1,0 +1,182 @@
+.elements,
+.slider {
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  font-size: 0.85rem;
+}
+
+.elements:disabled,
+.slider:disabled {
+  opacity: 0.5;
+}
+
+.elements legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: 600;
+}
+
+.elements label {
+  display: grid;
+  grid-template-columns: auto auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+}
+
+.elements input {
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.elements small {
+  text-align: right;
+  color: var(--color-text-muted);
+}
+
+.slider label {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 10px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.slider output {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  color: var(--color-accent);
+}
+
+.slider input {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.slider p,
+.quiz p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 6px 12px;
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+}
+
+.stats div {
+  display: contents;
+}
+
+.stats dt {
+  color: var(--color-text-muted);
+}
+
+.stats dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  text-align: right;
+}
+
+.quiz {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.quiz h3 {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.quiz button {
+  padding: 8px 14px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+/* clicks go through to the scene, where they take over or shoot */
+div.overlay {
+  align-self: end;
+  padding-bottom: 20px;
+  pointer-events: none;
+}
+
+.overlay button,
+.overlay span {
+  padding: 7px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-sm);
+  background: rgba(6, 12, 15, 0.8);
+  color: #e4eef0;
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.overlay button {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.overlay button:hover {
+  border-color: var(--color-accent);
+}
+
+div.blackout {
+  align-self: stretch;
+  justify-self: stretch;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 18px;
+  background: #05080a;
+  color: #e4eef0;
+  text-align: center;
+}
+
+.blackout p {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+
+.blackout small {
+  color: #93a6ab;
+}
+
+.blackout div {
+  display: flex;
+  gap: 12px;
+}
+
+.blackout button {
+  min-width: 76px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-sm);
+  background: #10191d;
+  color: inherit;
+  font: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.blackout button:hover {
+  border-color: var(--color-accent);
+}

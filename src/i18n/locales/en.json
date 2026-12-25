@@ -77,7 +77,8 @@
       "field-of-view": "Drag to look around · Double-click to face forward",
       "ui-scale": "Move the distance slider to step closer or farther",
       "hold-toggle": "A: sprint · S: crouch · D: aim",
-      "difficulty": "Click the scene to fight · Esc hands it back"
+      "difficulty": "Click the scene to fight · Esc hands it back",
+      "hud": "Click the scene to take over · Esc gives the controls back"
     }
   },
   "playground": {
@@ -1179,6 +1180,65 @@
       "keys": "WASD move · click strike · right click parry · Esc back",
       "takeOver": "Click to fight yourself"
     },
+    "hud": {
+      "modeHints": {
+        "off": "Nothing at all. Most immersive, but you won't know that you're out of ammo until the weapon stays silent.",
+        "world": "The data is part of the game itself, like in Dead Space: health glows on the spine of the suit and the ammo floats above the weapon.",
+        "dynamic": "An element appears only when it changes or becomes important, then fades away.",
+        "full": "Everything, all the time. Nothing can surprise you, but there is a lot to look at."
+      },
+      "elements": "Elements",
+      "names": {
+        "health": "Health",
+        "ammo": "Ammo",
+        "map": "Map",
+        "crosshair": "Crosshair",
+        "goal": "Objective",
+        "damage": "Damage and enemy health"
+      },
+      "places": {
+        "health": "on the spine",
+        "ammo": "above the weapon",
+        "map": "by the left hand",
+        "crosshair": "three laser dots",
+        "goal": "line on the floor",
+        "damage": "glowing wounds"
+      },
+      "opacity": "Opacity",
+      "opacityHint": "A more transparent HUD hides less of the game, but it's harder to read against a bright background.",
+      "opacityOff": "Works only for a HUD that is drawn on the screen.",
+      "player": "Player",
+      "players": {
+        "bot": "Simulated",
+        "you": "You"
+      },
+      "playerHints": {
+        "bot": "Goes through the ship alone, so you can calmly compare the levels. Click the scene to take over.",
+        "you": "WASD to move, mouse to aim and shoot, R to reload, Q to heal. Esc gives the controls back."
+      },
+      "covered": "HUD covers",
+      "shown": "Elements on the screen",
+      "quiz": "Attention test",
+      "quizHint": "Six times you see one second of a fight. Then say how much health and ammo you had. The levels come in random order.",
+      "quizStart": "Start the test",
+      "quizStop": "Stop the test",
+      "round": "{{now}} of {{all}}",
+      "ready": "Get ready…",
+      "ask": {
+        "health": "How much health did you have?",
+        "ammo": "How many shots were left?"
+      },
+      "takeOver": "Take over",
+      "keys": "WASD · mouse · R reload · Q heal · Esc",
+      "game": {
+        "health": "HEALTH",
+        "weapon": "PLASMA CUTTER",
+        "reloading": "RELOADING…",
+        "goals": ["Reach the engine room", "Restart the generator", "Find the way to the shuttle"],
+        "doors": ["ENGINE ROOM", "GENERATOR", "SHUTTLE"],
+        "graffiti": ["YOUR HUD IS", "BEHIND YOU"]
+      }
+    },
     "subtitles": {
       "presetHint": "Try to follow who's saying what without any sound.",
       "size": "Text size",
@@ -1727,7 +1787,12 @@
     "hud": {
       "name": "HUD",
       "summary": "Health bars, minimap and markers drawn over the game, and when less is more.",
-      "levels": ["Off", "Minimal", "Full"]
+      "levels": ["Off", "In the world", "Dynamic", "Full"],
+      "glance": {
+        "improves": "Overview or immersion, depending on which way you go",
+        "recommended": "Dynamic for single-player games. Full in competitive games, with everything you never look at turned off.",
+        "aliases": "HUD, Heads-Up Display, Interface, Immersive Mode, Dynamic HUD, HUD Opacity, Minimal HUD"
+      }
     },
     "difficulty": {
       "name": "Difficulty",
