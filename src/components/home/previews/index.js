@@ -17,6 +17,7 @@ import { drawFrameRateLimit } from './frameRateLimit.js'
 import { drawLensFlare } from './lensFlare.js'
 import { drawMotionBlur } from './motionBlur.js'
 import { drawRayTracing } from './rayTracing.js'
+import { drawReflections } from './reflections.js'
 import { drawResolution } from './resolution.js'
 import { drawShadowQuality } from './shadows.js'
 import { drawSharpening } from './sharpening.js'
@@ -49,6 +50,7 @@ export const previews = {
   shadows: drawShadowQuality,
   'ray-tracing': drawRayTracing,
   'ambient-occlusion': drawAmbientOcclusion,
+  reflections: drawReflections,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,

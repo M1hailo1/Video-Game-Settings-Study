@@ -509,6 +509,46 @@
         "secret": "NE OTVARAJ"
       }
     },
+    "reflections": {
+      "method": "Metoda",
+      "methodHints": {
+        "off": "Put je mokar, ali se u njemu ništa ne ogleda. Barice izgledaju kao tamne mrlje.",
+        "cubemap": "Slika okoline, snimljena jednom i sa jednog mesta. Ne košta skoro ništa, ali junaka u njoj nema i sve je malo pomereno.",
+        "ssr": "Prepisuje odraz iz slike koja je već na ekranu. Oštar je i tačan, dokle god je ono što se ogleda u kadru.",
+        "rt": "Sa svakog mesta na putu zrak zaista krene kroz ulicu. Nađe junaka i kada ga ti ne vidiš."
+      },
+      "view": "Kamera",
+      "views": {
+        "street": "Niz ulicu",
+        "puddle": "U baricu"
+      },
+      "viewHint": "Junak visi naopako, pa njegov odraz stoji uspravno. Pogledaj u baricu dok je uključen SSR i on nestane iz nje.",
+      "missing": "Prikaži šta SSR ne vidi",
+      "missingHint": "Za obojene delove nema podataka. Igra ih popuni iz cubemap-a.",
+      "missingOnlySsr": "Izaberi SSR da vidiš koji delovi odraza mu nedostaju.",
+      "outside": "Nije u kadru",
+      "hidden": "Zaklonjeno je nečim",
+      "puddles": "Barice",
+      "sizes": {
+        "trailer": "Kao u najavi 2017.",
+        "game": "Kao u igri 2018."
+      },
+      "puddlesHint": "Marvel's Spider-Man je izašao sa manjim baricama nego u najavi, pa su igrači to nazvali „puddlegate“. Studio je odgovorio da im je promenjena samo veličina, a ne kvalitet.",
+      "wetness": "Vlažnost",
+      "roughness": "Hrapavost",
+      "slidersHint": "Što je površina hrapavija, odraz je mutniji, i to više što je predmet dalje od nje.",
+      "steps": "Koraci po zraku (SSR)",
+      "stepsHint": "Koliko puta SSR proveri dubinu duž zraka. Sa malo koraka preskače tanke stvari, a ivice postanu nazubljene.",
+      "resolution": "Rezolucija refleksija",
+      "full": "Puna",
+      "half": "Pola",
+      "resolutionHint": "Na pola rezolucije ima četiri puta manje zraka. Ivice u odrazu su mekše.",
+      "signs": {
+        "pizza": "PICERIJA",
+        "paper": "DNEVNE VESTI",
+        "headline": ["KO JE UKRAO", "BARICE"]
+      }
+    },
     "bloom": {
       "preset": "Kvalitet",
       "presetHint": "Podešava intenzitet, prag i radijus ispod, kao opcija za bloom u meniju igre.",
@@ -1475,7 +1515,12 @@
     "reflections": {
       "name": "Refleksije",
       "summary": "Kako ogledala, voda i sjajni podovi odražavaju svet i gde jeftini trikovi zakazuju.",
-      "levels": ["Nisko", "Srednje", "Visoko"]
+      "levels": ["Isključeno", "Cubemap", "SSR", "Ray tracing"],
+      "glance": {
+        "improves": "Barice, vodu, staklo, uglačane podove i metal",
+        "recommended": "SSR na srednjem ili visokom. Ray tracing samo ako imaš frejmova na pretek.",
+        "aliases": "SSR, Screen Space Reflections, Cubemap, Reflection Quality, Ray Traced Reflections"
+      }
     },
     "global-illumination": {
       "name": "Globalno osvetljenje",

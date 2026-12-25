@@ -18,6 +18,7 @@ export const demos = {
   shadows: lazy(() => import('./shadows/ShadowsDemo.jsx')),
   'ray-tracing': lazy(() => import('./ray-tracing/RayTracingDemo.jsx')),
   'ambient-occlusion': lazy(() => import('./ambient-occlusion/AmbientOcclusionDemo.jsx')),
+  reflections: lazy(() => import('./reflections/ReflectionsDemo.jsx')),
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
   'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
   'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),

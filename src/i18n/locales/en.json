@@ -512,6 +512,46 @@
         "secret": "DO NOT OPEN"
       }
     },
+    "reflections": {
+      "method": "Method",
+      "methodHints": {
+        "off": "The road is wet, but nothing is reflected in it. The puddles look like dark stains.",
+        "cubemap": "A picture of the surroundings, taken once from a single spot. It costs almost nothing, but the hero isn't in it and everything is a little out of place.",
+        "ssr": "Copies the reflection from the picture that is already on the screen. It is sharp and accurate, as long as the thing being reflected is in the picture.",
+        "rt": "From every spot on the road a ray really travels through the street. It finds the hero even when you can't see him."
+      },
+      "view": "Camera",
+      "views": {
+        "street": "Down the street",
+        "puddle": "Into the puddle"
+      },
+      "viewHint": "The hero hangs upside down, so his reflection stands upright. Look into the puddle with SSR and he disappears from it.",
+      "missing": "Show what SSR can't see",
+      "missingHint": "The colored parts have no data. The game fills them in from the cubemap.",
+      "missingOnlySsr": "Choose SSR to see which parts of the reflection it doesn't have.",
+      "outside": "It is outside the picture",
+      "hidden": "It is hidden behind something",
+      "puddles": "Puddles",
+      "sizes": {
+        "trailer": "Like in the 2017 trailer",
+        "game": "Like in the 2018 game"
+      },
+      "puddlesHint": "Marvel's Spider-Man came out with smaller puddles than in the trailer, and players called it “puddlegate”. The studio answered that only their size had changed, not the quality.",
+      "wetness": "Wetness",
+      "roughness": "Roughness",
+      "slidersHint": "The rougher the surface, the blurrier the reflection, and the more so the further away the object is.",
+      "steps": "Steps per ray (SSR)",
+      "stepsHint": "How many times SSR checks the depth along the ray. With few steps it skips thin things and edges look jagged.",
+      "resolution": "Resolution of the reflections",
+      "full": "Full",
+      "half": "Half",
+      "resolutionHint": "At half resolution there are four times fewer rays. Edges in the reflection get softer.",
+      "signs": {
+        "pizza": "PIZZA",
+        "paper": "DAILY NEWS",
+        "headline": ["WHO STOLE", "THE PUDDLES"]
+      }
+    },
     "bloom": {
       "preset": "Quality",
       "presetHint": "Sets the intensity, threshold and radius below, like the bloom option in a game's menu.",
@@ -1477,7 +1517,12 @@
     "reflections": {
       "name": "Reflections",
       "summary": "How mirrors, water and shiny floors reflect the world, and where cheap tricks fail.",
-      "levels": ["Low", "Medium", "High"]
+      "levels": ["Off", "Cubemap", "SSR", "Ray tracing"],
+      "glance": {
+        "improves": "Puddles, water, glass, polished floors and metal",
+        "recommended": "SSR on medium or high. Ray tracing only if you have frames to spare.",
+        "aliases": "SSR, Screen Space Reflections, Cubemap, Reflection Quality, Ray Traced Reflections"
+      }
     },
     "global-illumination": {
       "name": "Global Illumination",
