@@ -1,4 +1,5 @@
 import { drawAimAssist } from './aimAssist.js'
+import { drawAmbientOcclusion } from './ambientOcclusion.js'
 import { drawAntiAliasing } from './antiAliasing.js'
 import { drawBloom } from './bloom.js'
 import { drawBrightness } from './brightness.js'
@@ -47,6 +48,7 @@ export const previews = {
   'texture-filtering': drawTextureFiltering,
   shadows: drawShadowQuality,
   'ray-tracing': drawRayTracing,
+  'ambient-occlusion': drawAmbientOcclusion,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,

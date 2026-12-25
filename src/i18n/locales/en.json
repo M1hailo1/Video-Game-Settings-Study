@@ -472,6 +472,46 @@
       "texel": "One texel covers",
       "texelValue": "{{cm}} cm"
     },
+    "ambientOcclusion": {
+      "method": "Method",
+      "methodHints": {
+        "off": "The soft light reaches every corner equally, so the furniture looks like it floats a little above the floor.",
+        "ssao": "The oldest one. It checks random points around each pixel and counts how many are behind something. It easily leaves dark halos on whatever is far behind an object.",
+        "hbao": "Walks in several directions from each pixel and looks for the horizon: how high the things around it rise.",
+        "gtao": "Finds the horizon on both sides and calculates exactly how much light gets in between. Closest to how it would look in reality."
+      },
+      "view": "Show",
+      "final": "Final image",
+      "only": "Only occlusion",
+      "viewHint": "\"Only occlusion\" shows what the effect adds: white is full light, darker is less light.",
+      "quality": "Quality",
+      "levels": {
+        "low": "Low",
+        "medium": "Medium",
+        "high": "High"
+      },
+      "qualityHint": "{{samples}} depth reads for each pixel. All three methods get the same number, so the comparison is fair.",
+      "radius": "Radius",
+      "strength": "Strength",
+      "slidersHint": "The radius is how far around a point the effect looks for obstacles. With both sliders far to the right, dirty edges and dark halos appear around objects.",
+      "blur": "Blur",
+      "on": "On",
+      "offLabel": "Off",
+      "blurOnHint": "The noise is averaged with the neighboring pixels on the same surface.",
+      "blurOffHint": "This is what the effect really calculates: a grainy image that games always hide.",
+      "resolution": "Resolution of the effect",
+      "full": "Full",
+      "half": "Half",
+      "resolutionHint": "At half resolution the effect is calculated for four times fewer pixels, then stretched. Thin objects lose some of their shadow.",
+      "reads": "Depth reads per calculated pixel",
+      "readsPerPixel": "Average per screen pixel",
+      "boxes": {
+        "books": "BOOKS",
+        "winter": "WINTER",
+        "games": "GAMES",
+        "secret": "DO NOT OPEN"
+      }
+    },
     "bloom": {
       "preset": "Quality",
       "presetHint": "Sets the intensity, threshold and radius below, like the bloom option in a game's menu.",
@@ -1427,7 +1467,12 @@
     "ambient-occlusion": {
       "name": "Ambient Occlusion",
       "summary": "Soft contact shadows in corners and creases that make objects feel grounded.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "SSAO", "HBAO", "GTAO"],
+      "glance": {
+        "improves": "Depth: corners, creases and places where objects touch",
+        "recommended": "On, in the best version your card runs smoothly. The first thing to try lower is its quality, not turning it off.",
+        "aliases": "AO, SSAO, HBAO+, GTAO, CACAO, RTAO, Contact Shadows"
+      }
     },
     "reflections": {
       "name": "Reflections",

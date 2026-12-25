@@ -469,6 +469,46 @@
       "texel": "Jedan teksel pokriva",
       "texelValue": "{{cm}} cm"
     },
+    "ambientOcclusion": {
+      "method": "Metoda",
+      "methodHints": {
+        "off": "Meko svetlo jednako stiže u svaki ugao, pa nameštaj izgleda kao da lebdi malo iznad poda.",
+        "ssao": "Najstarija. Proverava nasumične tačke oko svakog piksela i broji koliko ih je iza nečega. Lako ostavi tamne oreole na onome što je daleko iza predmeta.",
+        "hbao": "Od svakog piksela kreće u nekoliko pravaca i traži horizont: koliko se visoko dižu stvari oko njega.",
+        "gtao": "Nađe horizont sa obe strane i tačno izračuna koliko svetla ulazi između. Najbliže onome kako bi izgledalo u stvarnosti."
+      },
+      "view": "Prikaz",
+      "final": "Gotova slika",
+      "only": "Samo okluzija",
+      "viewHint": "„Samo okluzija“ pokazuje šta efekat dodaje: belo je puno svetlo, a tamnije je manje svetla.",
+      "quality": "Kvalitet",
+      "levels": {
+        "low": "Nisko",
+        "medium": "Srednje",
+        "high": "Visoko"
+      },
+      "qualityHint": "Broj čitanja dubine za svaki piksel: {{samples}}. Sve tri metode dobijaju isti broj, pa je poređenje pošteno.",
+      "radius": "Poluprečnik",
+      "strength": "Jačina",
+      "slidersHint": "Poluprečnik je koliko daleko oko tačke efekat traži prepreke. Kada oba klizača odvučeš skroz udesno, oko predmeta se pojave prljave ivice i tamni oreoli.",
+      "blur": "Zamućenje",
+      "on": "Uključeno",
+      "offLabel": "Isključeno",
+      "blurOnHint": "Šum se uprosečuje sa susednim pikselima na istoj površini.",
+      "blurOffHint": "Ovo efekat zaista izračuna: zrnastu sliku koju igre uvek sakriju.",
+      "resolution": "Rezolucija efekta",
+      "full": "Puna",
+      "half": "Pola",
+      "resolutionHint": "Na pola rezolucije efekat se računa za četiri puta manje piksela, pa se razvuče. Tanki predmeti tada izgube deo svoje senke.",
+      "reads": "Čitanja dubine po izračunatom pikselu",
+      "readsPerPixel": "Prosek po pikselu ekrana",
+      "boxes": {
+        "books": "KNJIGE",
+        "winter": "ZIMA",
+        "games": "IGRE",
+        "secret": "NE OTVARAJ"
+      }
+    },
     "bloom": {
       "preset": "Kvalitet",
       "presetHint": "Podešava intenzitet, prag i radijus ispod, kao opcija za bloom u meniju igre.",
@@ -1425,7 +1465,12 @@
     "ambient-occlusion": {
       "name": "Ambijentalna okluzija",
       "summary": "Meke senke u uglovima i pregibima zbog kojih objekti deluju kao da stoje na tlu.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "SSAO", "HBAO", "GTAO"],
+      "glance": {
+        "improves": "Osećaj dubine: uglove, pregibe i mesta gde se predmeti dodiruju",
+        "recommended": "Uključeno, u najboljoj verziji koju ti karta lako podnosi. Ako fali frejmova, prvo mu smanji kvalitet umesto da ga isključiš.",
+        "aliases": "AO, SSAO, HBAO+, GTAO, CACAO, RTAO, Contact Shadows"
+      }
     },
     "reflections": {
       "name": "Refleksije",
