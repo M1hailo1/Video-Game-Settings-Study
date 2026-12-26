@@ -79,7 +79,8 @@
       "hold-toggle": "A: trčanje · S: čučanje · D: nišanjenje",
       "difficulty": "Klikni na scenu da se boriš · Esc vraća kontrole",
       "hud": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
-      "volumetrics": "Pomeraj miš da uperiš lampu · Prevuci da okreneš kameru"
+      "volumetrics": "Pomeraj miš da uperiš lampu · Prevuci da okreneš kameru",
+      "draw-distance": "Prevuci da gledaš okolo · Točkić je dvogled · Dupli klik vraća pogled"
     }
   },
   "playground": {
@@ -603,6 +604,51 @@
         "poster": ["BEOGRADSKI METRO", "SVEČANO OTVARANJE", "2033."],
         "warning": "RADIJACIJA"
       }
+    },
+    "drawDistance": {
+      "level": "Kvalitet",
+      "levelHint": "Nivo menja oba klizača ispod. Gledaj ivicu šume dok balon leti.",
+      "customHint": "Tvoja kombinacija daljine i detalja.",
+      "custom": "Po izboru",
+      "distance": "Daljina prikaza",
+      "detail": "Nivo detalja",
+      "slidersHint": "Daljina određuje dokle se predmeti uopšte crtaju. Detalj određuje dokle se koriste finiji modeli.",
+      "smoothing": "Skrivanje iskakanja",
+      "ways": {
+        "none": "Ništa",
+        "blend": "Pretapanje",
+        "fog": "Uz maglu"
+      },
+      "wayHints": {
+        "none": "Predmeti se pojave odjednom, a modeli se naglo zamene.",
+        "blend": "Dve verzije kratko dele piksele, pa jedna polako prelazi u drugu.",
+        "fog": "Pretapanje, a uz to magla sakrije mesto gde se drveće završava."
+      },
+      "view": "Prikaz",
+      "views": {
+        "picture": "Slika",
+        "levels": "Nivoi",
+        "mesh": "Mreža"
+      },
+      "viewHints": {
+        "picture": "Kako igra izgleda igraču.",
+        "levels": "Zeleno je najfiniji model (LOD 0), crveno najprostiji (LOD 3). Drvo je tada samo slika.",
+        "mesh": "Trouglovi od kojih je sve napravljeno. Približi dvogledom daleko drveće."
+      },
+      "flight": "Let",
+      "speeds": {
+        "stop": "Pauza",
+        "slow": "Sporo",
+        "fast": "Brzo"
+      },
+      "flightHint": "Što se brže krećeš, to se iskakanje više primeti.",
+      "numbers": {
+        "drawn": "Nacrtano predmeta",
+        "triangles": "Trouglova",
+        "without": "Bez uprošćavanja",
+        "saved": "Ušteda"
+      },
+      "map": "Dolina odozgo, sa nacrtanim predmetima obojenim po nivou detalja"
     },
     "volumetrics": {
       "level": "Kvalitet",
@@ -1709,7 +1755,12 @@
     "draw-distance": {
       "name": "Daljina prikaza i nivo detalja",
       "summary": "Koliko daleko se stvari vide i koliko se pojednostave u daljini.",
-      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"]
+      "levels": ["Nisko", "Srednje", "Visoko", "Ultra"],
+      "glance": {
+        "improves": "Koliko daleko vidiš drveće, kuće i predmete i koliko naglo se pojavljuju",
+        "recommended": "Visoko ako procesor stiže. Ako igra secka u gradu ili na otvorenom, ovo spusti među prvima.",
+        "aliases": "Draw Distance, View Distance, Level of Detail, LOD, Object Detail, World Detail, Render Distance"
+      }
     },
     "volumetrics": {
       "name": "Volumetrijska magla i svetlo",
