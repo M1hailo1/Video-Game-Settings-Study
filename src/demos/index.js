@@ -20,6 +20,7 @@ export const demos = {
   'ambient-occlusion': lazy(() => import('./ambient-occlusion/AmbientOcclusionDemo.jsx')),
   reflections: lazy(() => import('./reflections/ReflectionsDemo.jsx')),
   'global-illumination': lazy(() => import('./global-illumination/GlobalIlluminationDemo.jsx')),
+  volumetrics: lazy(() => import('./volumetrics/VolumetricsDemo.jsx')),
   bloom: lazy(() => import('./bloom/BloomDemo.jsx')),
   'motion-blur': lazy(() => import('./motion-blur/MotionBlurDemo.jsx')),
   'depth-of-field': lazy(() => import('./depth-of-field/DepthOfFieldDemo.jsx')),

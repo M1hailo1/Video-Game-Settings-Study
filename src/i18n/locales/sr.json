@@ -78,7 +78,8 @@
       "ui-scale": "Klizačem za razdaljinu priđi bliže ili se udalji",
       "hold-toggle": "A: trčanje · S: čučanje · D: nišanjenje",
       "difficulty": "Klikni na scenu da se boriš · Esc vraća kontrole",
-      "hud": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća"
+      "hud": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
+      "volumetrics": "Pomeraj miš da uperiš lampu · Prevuci da okreneš kameru"
     }
   },
   "playground": {
@@ -601,6 +602,56 @@
         "line": "M1",
         "poster": ["BEOGRADSKI METRO", "SVEČANO OTVARANJE", "2033."],
         "warning": "RADIJACIJA"
+      }
+    },
+    "volumetrics": {
+      "level": "Kvalitet",
+      "levelHints": {
+        "off": "Vazduh je potpuno čist. Lampa osvetli zid, ali se njen snop ne vidi.",
+        "plain": "Stari, jeftini način: što je nešto dalje, to je više obojeno maglom. Magla ne zna gde su svetla.",
+        "low": "Svetlo se računa u malo tačaka i u četvrtini rezolucije. Snopovi postoje, ali su mutni.",
+        "high": "Četiri puta više tačaka i duplo veća rezolucija. Snopovi i senke u magli su oštriji.",
+        "custom": "Tvoja kombinacija koraka i rezolucije."
+      },
+      "custom": "Po izboru",
+      "lamp": "Lampa",
+      "uv": "UV",
+      "white": "Obična",
+      "uvHint": "Noćnik ne podnosi UV svetlo. Zadrži ga u snopu, pa će pobeći među stubove. Osvetli i zid iznad lukova.",
+      "whiteHint": "Obična svetlost mu ne smeta, pa priđe skoro do ograde. Poruka na zidu se sada ne vidi.",
+      "view": "Prikaz",
+      "final": "Gotova slika",
+      "only": "Samo magla",
+      "viewHint": "„Samo magla“ sakriva ulicu i ostavlja svetlo koje je magla uhvatila.",
+      "density": "Gustina magle",
+      "forward": "Rasipanje unapred",
+      "slidersHint": "Kada je rasipanje unapred veliko, snop zablista tek kada gledaš prema svetlu. Pogledaj farove, pa okreni kameru.",
+      "steps": "Koraci po zraku",
+      "stepsHint": "U koliko tačaka između kamere i zida se proverava svetlo.",
+      "resolution": "Rezolucija magle",
+      "scales": {
+        "1": "Puna",
+        "2": "1/2",
+        "4": "1/4"
+      },
+      "resolutionHint": "Magla je mekana, pa može da se računa u manjoj slici i zatim uveća.",
+      "cleanup": "Skrivanje pruga",
+      "cleanups": {
+        "none": "Ništa",
+        "noise": "Šum",
+        "blur": "Šum + blur"
+      },
+      "cleanupHints": {
+        "none": "Svi pikseli proveravaju iste udaljenosti, pa se vide pruge. Najjasnije su sa 8 koraka.",
+        "noise": "Svaki piksel kreće sa malo drugog mesta. Pruge se pretvore u zrnca.",
+        "blur": "Zrnca se uproseče sa susednim pikselima koji su na sličnoj udaljenosti."
+      },
+      "points": "Tačaka po frejmu",
+      "millions": "{{count}} mil.",
+      "lights": "Svetala u svakoj tački",
+      "signs": {
+        "board": ["SIGURNO", "DO ZORE"],
+        "ink": "Good night. Good luck."
       }
     },
     "bloom": {
@@ -1663,7 +1714,12 @@
     "volumetrics": {
       "name": "Volumetrijska magla i svetlo",
       "summary": "Vidljivi snopovi svetlosti i magla, kao sunčevi zraci u prašnjavoj sobi.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Obična magla", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Snopove svetlosti, maglu, dim i prašinu u vazduhu",
+        "recommended": "Nisko ili srednje. Snopovi su tu već na najnižem nivou, a najviši košta mnogo za malu razliku.",
+        "aliases": "Volumetric Lighting, Volumetric Fog, Volumetrics, God Rays, Light Shafts, Fog Quality"
+      }
     },
     "bloom": {
       "name": "Bloom",

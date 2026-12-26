@@ -78,7 +78,8 @@
       "ui-scale": "Move the distance slider to step closer or farther",
       "hold-toggle": "A: sprint · S: crouch · D: aim",
       "difficulty": "Click the scene to fight · Esc hands it back",
-      "hud": "Click the scene to take over · Esc gives the controls back"
+      "hud": "Click the scene to take over · Esc gives the controls back",
+      "volumetrics": "Move the mouse to aim the lamp · Drag to rotate the camera"
     }
   },
   "playground": {
@@ -604,6 +605,56 @@
         "line": "M1",
         "poster": ["BELGRADE METRO", "GRAND OPENING", "2033"],
         "warning": "RADIATION"
+      }
+    },
+    "volumetrics": {
+      "level": "Quality",
+      "levelHints": {
+        "off": "The air is perfectly clear. The lamp lights up a wall, but you can't see its beam.",
+        "plain": "The old, cheap way: the farther something is, the more fog color it gets. The fog doesn't know where the lights are.",
+        "low": "Light is checked at few points and at a quarter of the resolution. The beams are there, but blurry.",
+        "high": "Four times the points and twice the resolution. Beams and shadows in the fog are sharper.",
+        "custom": "Your own mix of steps and resolution."
+      },
+      "custom": "Custom",
+      "lamp": "Lamp",
+      "uv": "UV",
+      "white": "Ordinary",
+      "uvHint": "The nightling can't stand UV light. Keep it in the beam and it will run behind the pillars. Try the wall above the arches too.",
+      "whiteHint": "Ordinary light doesn't bother it, so it comes almost up to the fence. The message on the wall can't be seen now.",
+      "view": "Show",
+      "final": "Final image",
+      "only": "Only fog",
+      "viewHint": "\"Only fog\" hides the street and leaves the light caught by the fog.",
+      "density": "Fog density",
+      "forward": "Forward scattering",
+      "slidersHint": "With strong forward scattering, a beam only shines when you look toward its light. Look at the headlights, then turn the camera.",
+      "steps": "Steps per ray",
+      "stepsHint": "How many points between the camera and the wall are checked for light.",
+      "resolution": "Fog resolution",
+      "scales": {
+        "1": "Full",
+        "2": "1/2",
+        "4": "1/4"
+      },
+      "resolutionHint": "Fog is soft, so it can be calculated in a smaller picture and then enlarged.",
+      "cleanup": "Hiding the stripes",
+      "cleanups": {
+        "none": "Nothing",
+        "noise": "Noise",
+        "blur": "Noise + blur"
+      },
+      "cleanupHints": {
+        "none": "Every pixel checks the same distances, so you see stripes. They are clearest with 8 steps.",
+        "noise": "Every pixel starts from a slightly different spot. The stripes turn into grain.",
+        "blur": "The grain is averaged with neighboring pixels at a similar distance."
+      },
+      "points": "Points per frame",
+      "millions": "{{count}} M",
+      "lights": "Lights at each point",
+      "signs": {
+        "board": ["SAFE UNTIL", "DAWN"],
+        "ink": "Good night. Good luck."
       }
     },
     "bloom": {
@@ -1665,7 +1716,12 @@
     "volumetrics": {
       "name": "Volumetric Fog & Lighting",
       "summary": "Visible light shafts and fog, like sunbeams in a dusty room.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Plain fog", "Low", "High"],
+      "glance": {
+        "improves": "Light beams, fog, smoke and dust in the air",
+        "recommended": "Low or medium. The beams are there even at the lowest level, and the highest costs a lot for a small difference.",
+        "aliases": "Volumetric Lighting, Volumetric Fog, Volumetrics, God Rays, Light Shafts, Fog Quality"
+      }
     },
     "bloom": {
       "name": "Bloom",

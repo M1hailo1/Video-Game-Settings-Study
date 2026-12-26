@@ -34,6 +34,7 @@ import { drawFrameGeneration } from './frameGeneration.js'
 import { drawUpscaling } from './upscaling.js'
 import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
+import { drawVolumetrics } from './volumetrics.js'
 import { drawVsync } from './vsync.js'
 
 // draw(ctx, width, height, levelIndex, dpr); the level index matches settings.<id>.levels
@@ -54,6 +55,7 @@ export const previews = {
   'ambient-occlusion': drawAmbientOcclusion,
   reflections: drawReflections,
   'global-illumination': drawGlobalIllumination,
+  volumetrics: drawVolumetrics,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
   'depth-of-field': drawDepthOfField,
