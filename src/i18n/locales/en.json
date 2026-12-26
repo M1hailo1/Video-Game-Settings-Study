@@ -80,7 +80,8 @@
       "difficulty": "Click the scene to fight · Esc hands it back",
       "hud": "Click the scene to take over · Esc gives the controls back",
       "volumetrics": "Move the mouse to aim the lamp · Drag to rotate the camera",
-      "draw-distance": "Drag to look around · Scroll for binoculars · Double-click to reset the view"
+      "draw-distance": "Drag to look around · Scroll for binoculars · Double-click to reset the view",
+      "camera-shake": "Drag to look around · Double-click to look ahead again"
     }
   },
   "playground": {
@@ -1582,6 +1583,84 @@
       "perPixel": "Rays per pixel (average)",
       "perFrame": "Rays per frame",
       "size": "Picture size"
+    },
+    "cameraShake": {
+      "level": "Strength",
+      "levelHints": {
+        "off": "The camera is still. The cage in the hand keeps swinging, because the player really is walking.",
+        "low": "You feel hits and steps, but the picture stays readable.",
+        "full": "The full effect. It bothers some people after a few minutes.",
+        "custom": "Your own mix of shake and bob."
+      },
+      "custom": "Custom",
+      "shake": "Shake from impacts",
+      "bob": "Bob while walking",
+      "slidersHint": "Many games separate these, because bob never stops, while shake is brief.",
+      "blast": "Dynamite",
+      "blasts": {
+        "near": "Near",
+        "far": "Far"
+      },
+      "blastHint": "The farther the explosion, the weaker the shake.",
+      "pace": "Movement",
+      "paces": {
+        "stand": "Stand",
+        "walk": "Walk",
+        "run": "Run"
+      },
+      "paceHints": {
+        "stand": "No steps means no bob, so you see only the shake.",
+        "walk": "The head drops with every step and leans toward the foot you land on.",
+        "run": "Steps are faster and longer, so the bob is twice as strong."
+      },
+      "collapse": "Mine collapse",
+      "collapseOn": "On its own",
+      "collapseOff": "Buttons only",
+      "collapseHint": "Turn it off to watch the bob in peace.",
+      "kind": "Kind of shake",
+      "kinds": {
+        "move": "Movement",
+        "turn": "Rotation",
+        "both": "Both"
+      },
+      "kindHints": {
+        "move": "The camera jumps sideways, up and down. Close things move a lot, distant ones barely.",
+        "turn": "The camera turns. The whole picture moves, so even a small rotation feels strong.",
+        "both": "This is what most games do."
+      },
+      "noise": "Shape of the shake",
+      "noises": {
+        "jumpy": "Random",
+        "smooth": "Smooth noise"
+      },
+      "noiseHints": {
+        "jumpy": "The camera jumps to a new spot 30 times per second. The picture flickers.",
+        "smooth": "The camera glides from one spot to the next, as if someone were really holding it."
+      },
+      "center": "Middle of the screen",
+      "centers": {
+        "none": "Nothing",
+        "aim": "Crosshair",
+        "dot": "Dot"
+      },
+      "centerHints": {
+        "none": "No mark in the middle.",
+        "aim": "The orange ring is the spot you were aiming at. Watch how far it runs from the crosshair.",
+        "dot": "A still dot for your eyes to rest on. It reduces nausea for some people."
+      },
+      "numbers": {
+        "trauma": "Impact strength",
+        "moved": "Camera moved",
+        "turned": "Camera turned",
+        "miss": "Miss at 20 m"
+      },
+      "graphHits": "Impacts",
+      "graphSteps": "Steps",
+      "signs": {
+        "danger": ["Danger!", "Blasting"],
+        "exit": ["Exit"],
+        "days": ["Days since accident:", "0"]
+      }
     }
   },
   "categories": {
@@ -1947,7 +2026,12 @@
     "camera-shake": {
       "name": "Camera Shake & Head Bob",
       "summary": "Shaking and bobbing that add impact but can make you dizzy.",
-      "levels": ["Off", "Low", "Full"]
+      "levels": ["Off", "Low", "Full"],
+      "glance": {
+        "improves": "Impact: explosions feel stronger and walking more convincing",
+        "recommended": "Low. If you feel sick or play competitively, turn both off.",
+        "aliases": "Camera Shake, Screen Shake, Head Bob, Camera Bob, Camera Sway, Camera Movement"
+      }
     },
     "hud": {
       "name": "HUD",

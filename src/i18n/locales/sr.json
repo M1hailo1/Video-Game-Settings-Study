@@ -80,7 +80,8 @@
       "difficulty": "Klikni na scenu da se boriš · Esc vraća kontrole",
       "hud": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
       "volumetrics": "Pomeraj miš da uperiš lampu · Prevuci da okreneš kameru",
-      "draw-distance": "Prevuci da gledaš okolo · Točkić je dvogled · Dupli klik vraća pogled"
+      "draw-distance": "Prevuci da gledaš okolo · Točkić je dvogled · Dupli klik vraća pogled",
+      "camera-shake": "Prevuci da gledaš okolo · Dupli klik vraća pogled"
     }
   },
   "playground": {
@@ -1580,6 +1581,84 @@
       "perPixel": "Zraka po pikselu (prosek)",
       "perFrame": "Zraka po frejmu",
       "size": "Veličina slike"
+    },
+    "cameraShake": {
+      "level": "Jačina",
+      "levelHints": {
+        "off": "Kamera miruje. Kavez u ruci se i dalje njiše, jer igrač stvarno hoda.",
+        "low": "Udari i koraci se osete, ali slika ostaje čitljiva.",
+        "full": "Pun utisak. Nekima posle nekoliko minuta zasmeta.",
+        "custom": "Tvoja kombinacija drmanja i ljuljanja."
+      },
+      "custom": "Po izboru",
+      "shake": "Drmanje od udara",
+      "bob": "Ljuljanje pri hodu",
+      "slidersHint": "Mnoge igre ovo razdvajaju, jer ljuljanje traje stalno, a drmanje samo kratko.",
+      "blast": "Dinamit",
+      "blasts": {
+        "near": "Blizu",
+        "far": "Daleko"
+      },
+      "blastHint": "Što je eksplozija dalje, to je drmanje slabije.",
+      "pace": "Kretanje",
+      "paces": {
+        "stand": "Stoji",
+        "walk": "Hoda",
+        "run": "Trči"
+      },
+      "paceHints": {
+        "stand": "Bez koraka nema ni ljuljanja, pa se vidi samo drmanje.",
+        "walk": "Glava se spusti pri svakom koraku i nagne na stranu na koju staješ.",
+        "run": "Koraci su brži i duži, pa je ljuljanje duplo jače."
+      },
+      "collapse": "Rušenje rudnika",
+      "collapseOn": "Samo od sebe",
+      "collapseOff": "Samo dugmad",
+      "collapseHint": "Isključi ga da na miru vidiš samo ljuljanje.",
+      "kind": "Vrsta drmanja",
+      "kinds": {
+        "move": "Pomeranje",
+        "turn": "Rotacija",
+        "both": "Oba"
+      },
+      "kindHints": {
+        "move": "Kamera skače levo-desno i gore-dole. Bliske stvari se pomere mnogo, daleke skoro nimalo.",
+        "turn": "Kamera se okreće. Cela slika se pomeri, pa i mala rotacija deluje jako.",
+        "both": "Tako radi većina igara."
+      },
+      "noise": "Oblik drmanja",
+      "noises": {
+        "jumpy": "Nasumično",
+        "smooth": "Glatki šum"
+      },
+      "noiseHints": {
+        "jumpy": "Kamera skače na novo mesto 30 puta u sekundi. Slika treperi.",
+        "smooth": "Kamera klizi od jednog mesta do drugog, kao da je neko stvarno drži."
+      },
+      "center": "Sredina ekrana",
+      "centers": {
+        "none": "Ništa",
+        "aim": "Nišan",
+        "dot": "Tačka"
+      },
+      "centerHints": {
+        "none": "Bez oznake na sredini.",
+        "aim": "Narandžasti krug je mesto koje si gađao. Gledaj koliko beži od nišana.",
+        "dot": "Mirna tačka u koju oči mogu da se upru. Nekima smanjuje mučninu."
+      },
+      "numbers": {
+        "trauma": "Jačina udara",
+        "moved": "Kamera pomerena",
+        "turned": "Kamera okrenuta",
+        "miss": "Promašaj na 20 m"
+      },
+      "graphHits": "Udari",
+      "graphSteps": "Koraci",
+      "signs": {
+        "danger": ["Opasnost!", "Miniranje"],
+        "exit": ["Izlaz"],
+        "days": ["Dana bez nesreće:", "0"]
+      }
     }
   },
   "categories": {
@@ -1945,7 +2024,12 @@
     "camera-shake": {
       "name": "Drmanje kamere i ljuljanje",
       "summary": "Drmanje i ljuljanje koje pojačava utisak, ali može da izazove vrtoglavicu.",
-      "levels": ["Isključeno", "Nisko", "Puno"]
+      "levels": ["Isključeno", "Nisko", "Puno"],
+      "glance": {
+        "improves": "Utisak: eksplozije deluju snažnije, a hod uverljivije",
+        "recommended": "Nisko. Ako ti bude muka ili igraš takmičarski, isključi oba.",
+        "aliases": "Camera Shake, Screen Shake, Head Bob, Camera Bob, Camera Sway, Camera Movement"
+      }
     },
     "hud": {
       "name": "HUD",

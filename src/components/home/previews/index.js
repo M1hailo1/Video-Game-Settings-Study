@@ -35,6 +35,7 @@ import { drawUpscaling } from './upscaling.js'
 import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
 import { drawDrawDistance } from './drawDistance.js'
+import { drawCameraShake } from './cameraShake.js'
 import { drawVolumetrics } from './volumetrics.js'
 import { drawVsync } from './vsync.js'
 
@@ -57,6 +58,7 @@ export const previews = {
   reflections: drawReflections,
   'global-illumination': drawGlobalIllumination,
   'draw-distance': drawDrawDistance,
+  'camera-shake': drawCameraShake,
   volumetrics: drawVolumetrics,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,
