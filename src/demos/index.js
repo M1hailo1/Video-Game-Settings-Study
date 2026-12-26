@@ -35,6 +35,7 @@ export const demos = {
   'spatial-audio': lazy(() => import('./spatial-audio/SpatialAudioDemo.jsx')),
   'dynamic-range': lazy(() => import('./dynamic-range/DynamicRangeDemo.jsx')),
   deadzone: lazy(() => import('./deadzone/DeadzoneDemo.jsx')),
+  'mouse-sensitivity': lazy(() => import('./mouse-sensitivity/MouseSensitivityDemo.jsx')),
   'aim-assist': lazy(() => import('./aim-assist/AimAssistDemo.jsx')),
   'field-of-view': lazy(() => import('./field-of-view/FieldOfViewDemo.jsx')),
   'camera-shake': lazy(() => import('./camera-shake/CameraShakeDemo.jsx')),

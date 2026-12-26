@@ -36,6 +36,7 @@ import { drawVignette } from './vignette.js'
 import { drawVolumeMix } from './volumeMix.js'
 import { drawDrawDistance } from './drawDistance.js'
 import { drawCameraShake } from './cameraShake.js'
+import { drawMouseSensitivity } from './mouseSensitivity.js'
 import { drawVolumetrics } from './volumetrics.js'
 import { drawVsync } from './vsync.js'
 
@@ -59,6 +60,7 @@ export const previews = {
   'global-illumination': drawGlobalIllumination,
   'draw-distance': drawDrawDistance,
   'camera-shake': drawCameraShake,
+  'mouse-sensitivity': drawMouseSensitivity,
   volumetrics: drawVolumetrics,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,

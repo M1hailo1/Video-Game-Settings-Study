@@ -81,7 +81,8 @@
       "hud": "Click the scene to take over · Esc gives the controls back",
       "volumetrics": "Move the mouse to aim the lamp · Drag to rotate the camera",
       "draw-distance": "Drag to look around · Scroll for binoculars · Double-click to reset the view",
-      "camera-shake": "Drag to look around · Double-click to look ahead again"
+      "camera-shake": "Drag to look around · Double-click to look ahead again",
+      "mouse-sensitivity": "Click to lock the mouse · Left click shoots · Right click zooms · Esc frees it"
     }
   },
   "playground": {
@@ -1661,6 +1662,57 @@
         "exit": ["Exit"],
         "days": ["Days since accident:", "0"]
       }
+    },
+    "mouseSensitivity": {
+      "level": "Sensitivity",
+      "levelHints": {
+        "low": "Small targets are easy, but turning around means lifting the mouse.",
+        "medium": "A compromise that suits most people.",
+        "high": "A small movement turns you around, but you easily overshoot small targets.",
+        "custom": "Your own mix of sensitivity and DPI."
+      },
+      "custom": "Custom",
+      "sens": "In-game sensitivity",
+      "dpi": "Mouse DPI",
+      "dpiHint": "800 DPI × 1 gives the same result as 400 DPI × 2. Only their product matters, the eDPI. The centimeters are exact if your mouse is set to 800 DPI.",
+      "numbers": {
+        "cm": "For a full turn",
+        "edpi": "eDPI",
+        "step": "Smallest step"
+      },
+      "test": "Aim test",
+      "testStart": "Start the test",
+      "testHint": "{{count}} targets: small ones need care, big turns need speed. Take it at two sensitivities and compare.",
+      "columns": {
+        "cm": "cm",
+        "fine": "Small (s)",
+        "wide": "Turn (s)",
+        "accuracy": "Hits",
+        "over": "Overshot"
+      },
+      "zoom": "While zoomed",
+      "zooms": {
+        "same": "Same",
+        "matched": "Matched"
+      },
+      "zoomSens": "Zoom sensitivity",
+      "zoomHints": {
+        "same": "The same movement turns you equally, but zoom enlarges the picture, so it all feels about three times faster.",
+        "matched": "The picture around the crosshair moves equally fast with and without zoom.",
+        "custom": "Your own value for the right click."
+      },
+      "takeOver": "Click to aim",
+      "failed": "The mouse was not locked, try again",
+      "playing": "Left click shoots · Right click zooms · Esc frees the mouse",
+      "first": "Hit the marked target to start the test",
+      "round": "Target {{round}} of {{count}}",
+      "pads": "{{count}} pads",
+      "signs": {
+        "mice": "Catch the Mouse!",
+        "balloons": "Balloons",
+        "bottles": "Bottles",
+        "plates": "Plates"
+      }
     }
   },
   "categories": {
@@ -1976,7 +2028,12 @@
     "mouse-sensitivity": {
       "name": "Mouse Sensitivity",
       "summary": "How far the camera turns when you move the mouse, and what DPI has to do with it.",
-      "levels": ["Low", "Medium", "High"]
+      "levels": ["Low", "Medium", "High"],
+      "glance": {
+        "improves": "How easily you hit small targets and how fast you turn around",
+        "recommended": "Between 25 and 50 cm for a full turn. Once you find your value, don’t change it often.",
+        "aliases": "Mouse Sensitivity, Look Sensitivity, Aim Sensitivity, ADS Sensitivity, Zoom Sensitivity, cm/360"
+      }
     },
     "mouse-acceleration": {
       "name": "Mouse Acceleration",

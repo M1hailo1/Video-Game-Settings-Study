@@ -81,7 +81,8 @@
       "hud": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
       "volumetrics": "Pomeraj miš da uperiš lampu · Prevuci da okreneš kameru",
       "draw-distance": "Prevuci da gledaš okolo · Točkić je dvogled · Dupli klik vraća pogled",
-      "camera-shake": "Prevuci da gledaš okolo · Dupli klik vraća pogled"
+      "camera-shake": "Prevuci da gledaš okolo · Dupli klik vraća pogled",
+      "mouse-sensitivity": "Klik zaključava miš · Levi klik puca · Desni klik zumira · Esc pušta miš"
     }
   },
   "playground": {
@@ -1659,6 +1660,57 @@
         "exit": ["Izlaz"],
         "days": ["Dana bez nesreće:", "0"]
       }
+    },
+    "mouseSensitivity": {
+      "level": "Osetljivost",
+      "levelHints": {
+        "low": "Sitne mete su lake, ali za okret iza sebe moraš da podigneš miša.",
+        "medium": "Kompromis koji većini odgovara.",
+        "high": "Okreneš se malim pokretom, ali na sitnim metama lako prebaciš.",
+        "custom": "Tvoja kombinacija osetljivosti i DPI-ja."
+      },
+      "custom": "Po izboru",
+      "sens": "Osetljivost u igri",
+      "dpi": "DPI miša",
+      "dpiHint": "800 DPI × 1 daje isto što i 400 DPI × 2. Zato je važan samo njihov proizvod, eDPI. Centimetri su tačni ako je tvoj miš na 800 DPI.",
+      "numbers": {
+        "cm": "Za pun krug",
+        "edpi": "eDPI",
+        "step": "Najmanji korak"
+      },
+      "test": "Test nišana",
+      "testStart": "Počni test",
+      "testHint": "{{count}} meta: sitne tražiš polako, a za velike okrete žuriš. Uradi ga na dve osetljivosti, pa uporedi.",
+      "columns": {
+        "cm": "cm",
+        "fine": "Sitno (s)",
+        "wide": "Okret (s)",
+        "accuracy": "Tačno",
+        "over": "Prebačeno"
+      },
+      "zoom": "Pod zumom",
+      "zooms": {
+        "same": "Ista",
+        "matched": "Usklađena"
+      },
+      "zoomSens": "Osetljivost pod zumom",
+      "zoomHints": {
+        "same": "Isti pokret okrene isto, ali zum uveća sliku, pa sve deluje oko tri puta brže.",
+        "matched": "Slika oko nišana se pomera jednako brzo sa zumom i bez njega.",
+        "custom": "Tvoja vrednost za desni klik."
+      },
+      "takeOver": "Klikni da nišaniš",
+      "failed": "Miš nije zaključan, probaj ponovo",
+      "playing": "Levi klik puca · Desni klik zumira · Esc pušta miš",
+      "first": "Pogodi označenu metu da test krene",
+      "round": "Meta {{round}} od {{count}}",
+      "pads": "{{count}} podloge",
+      "signs": {
+        "mice": "Uhvati miša!",
+        "balloons": "Baloni",
+        "bottles": "Flaše",
+        "plates": "Tanjiri"
+      }
     }
   },
   "categories": {
@@ -1974,7 +2026,12 @@
     "mouse-sensitivity": {
       "name": "Osetljivost miša",
       "summary": "Koliko se kamera okrene kad pomeriš miš i kakve veze ima DPI.",
-      "levels": ["Nisko", "Srednje", "Visoko"]
+      "levels": ["Nisko", "Srednje", "Visoko"],
+      "glance": {
+        "improves": "Koliko lako pogađaš sitne mete i koliko brzo se okreneš",
+        "recommended": "Između 25 i 50 cm za pun krug. Kad nađeš svoju vrednost, ne menjaj je često.",
+        "aliases": "Mouse Sensitivity, Look Sensitivity, Aim Sensitivity, ADS Sensitivity, Zoom Sensitivity, cm/360"
+      }
     },
     "mouse-acceleration": {
       "name": "Ubrzanje miša",
