@@ -41,7 +41,7 @@ function Bloom({ intensity, threshold, radius, glowOnly = false, sizeRef, memory
   const camera = useThree((state) => state.camera)
   const size = useThree((state) => state.size)
   const dpr = useThree((state) => state.viewport.dpr)
-  const { i18n } = useTranslation()
+  const { t } = useTranslation()
   const enabled = intensity > 0
 
   const { composer, bloom } = useMemo(() => {
@@ -68,13 +68,13 @@ function Bloom({ intensity, threshold, radius, glowOnly = false, sizeRef, memory
     if (!sizeRef?.current || !memoryRef?.current) return
     if (!bloom) {
       sizeRef.current.textContent = '--'
-      memoryRef.current.textContent = '0 MB'
+      memoryRef.current.textContent = `0 ${t('units.mb')}`
       return
     }
     const { first, megabytes } = bloomTargets(size.width * dpr, size.height * dpr)
     sizeRef.current.textContent = `${first[0]} × ${first[1]}`
-    memoryRef.current.textContent = `${decimals(megabytes)} MB`
-  }, [bloom, size, dpr, sizeRef, memoryRef, i18n.language])
+    memoryRef.current.textContent = `${decimals(megabytes)} ${t('units.mb')}`
+  }, [bloom, size, dpr, sizeRef, memoryRef, t])
 
   useEffect(
     () => () => {

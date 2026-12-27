@@ -184,7 +184,7 @@ function MotionBlur({ enabled, strength, samples, showVelocity, capped, sizeRef,
   const gl = useThree((state) => state.gl)
   const size = useThree((state) => state.size)
   const dpr = useThree((state) => state.viewport.dpr)
-  const { i18n } = useTranslation()
+  const { t } = useTranslation()
   const pipeline = useMemo(() => createPipeline(gl), [gl])
   const sinceFrame = useRef(0)
   const wasEnabled = useRef(false)
@@ -195,9 +195,9 @@ function MotionBlur({ enabled, strength, samples, showVelocity, capped, sizeRef,
     const megabytes = resize(pipeline, width, height, strength)
     if (sizeRef?.current) sizeRef.current.textContent = enabled ? `${width} × ${height}` : '--'
     if (memoryRef?.current) {
-      memoryRef.current.textContent = `${enabled ? decimals(megabytes) : 0} MB`
+      memoryRef.current.textContent = `${enabled ? decimals(megabytes) : 0} ${t('units.mb')}`
     }
-  }, [pipeline, size, dpr, strength, enabled, sizeRef, memoryRef, i18n.language])
+  }, [pipeline, size, dpr, strength, enabled, sizeRef, memoryRef, t])
 
   useEffect(() => () => dispose(pipeline), [pipeline])
 

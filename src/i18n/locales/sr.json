@@ -68,6 +68,7 @@
     "aliases": "U igrama se zove i",
     "levels": ["Vrlo niska", "Niska", "Srednja", "Visoka", "Vrlo visoka"]
   },
+  "units": { "mb": "MB", "gb": "GB" },
   "viewer": {
     "options": "Opcije",
     "optionsLabel": "Kontrole podešavanja",

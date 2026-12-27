@@ -78,7 +78,7 @@ function TextureQualityDemo() {
       />
       <OptionGroup
         label={text('card')}
-        options={CARDS.map((value) => ({ value, label: `${value} GB` }))}
+        options={CARDS.map((value) => ({ value, label: `${value} ${t('units.gb')}` }))}
         value={card}
         onChange={setCard}
         hint={text('cardHint')}
@@ -139,7 +139,11 @@ function TextureQualityDemo() {
           {2048 >> (LEVELS.length - 1 - LEVELS.indexOf(level))}
         </dd>
         <dt>{text('sceneMemory', { count: TEXTURE_IDS.length })}</dt>
-        <dd>{baked ? `${number(sceneBytes(baked, level, compressed) / 2 ** 20)} MB` : '–'}</dd>
+        <dd>
+          {baked
+            ? `${number(sceneBytes(baked, level, compressed) / 2 ** 20)} ${t('units.mb')}`
+            : '–'}
+        </dd>
       </dl>
       <p className={styles.statsNote}>{text('statsHint')}</p>
     </>
@@ -155,7 +159,7 @@ function TextureQualityDemo() {
         <div className={styles.memoryTitle}>
           <span>{text('memoryTitle')}</span>
           <strong data-full={full}>
-            {number(game.total)} / {card} GB
+            {number(game.total)} / {card} {t('units.gb')}
           </strong>
         </div>
         <div className={styles.bar} aria-hidden="true">
@@ -166,14 +170,14 @@ function TextureQualityDemo() {
         </div>
         <div className={styles.keys}>
           <span data-key="other">
-            {text('other')} {number(OTHER)} GB
+            {text('other')} {number(OTHER)} {t('units.gb')}
           </span>
           <span data-key="textures">
-            {text('textures')} {number(game.textures)} GB
+            {text('textures')} {number(game.textures)} {t('units.gb')}
           </span>
           {full && (
             <span data-key="over">
-              {text('over')} {number(game.over)} GB
+              {text('over')} {number(game.over)} {t('units.gb')}
             </span>
           )}
         </div>

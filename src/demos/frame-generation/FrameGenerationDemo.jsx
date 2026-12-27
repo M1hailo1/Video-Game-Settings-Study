@@ -78,7 +78,7 @@ function FrameGenerationDemo() {
         options={MULTIPLIERS.map((value, i) => ({ value, label: levels[i] }))}
         value={multiplier}
         onChange={setMultiplier}
-        columns={4}
+        columns={2}
         hint={text(off ? 'offHint' : 'multiplierHint', { count: multiplier - 1 })}
       />
       <OptionGroup
