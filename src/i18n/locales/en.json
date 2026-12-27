@@ -82,7 +82,10 @@
       "volumetrics": "Move the mouse to aim the lamp · Drag to rotate the camera",
       "draw-distance": "Drag to look around · Scroll for binoculars · Double-click to reset the view",
       "camera-shake": "Drag to look around · Double-click to look ahead again",
-      "mouse-sensitivity": "Click to lock the mouse · Left click shoots · Right click zooms · Esc frees it"
+      "mouse-sensitivity": "Click to lock the mouse · Left click shoots · Right click zooms · Esc frees it",
+      "mouse-acceleration": "Click to lock the mouse · Left click throws · Esc frees it",
+      "invert-y": "Click to lock the mouse · Move it to fly · Esc frees it",
+      "vibration": "The Yugo drives itself · The buttons start events · A connected controller vibrates"
     }
   },
   "playground": {
@@ -1713,6 +1716,147 @@
         "bottles": "Bottles",
         "plates": "Plates"
       }
+    },
+    "mouseAcceleration": {
+      "level": "Acceleration",
+      "levelHints": {
+        "off": "Only the distance counts. The same movement always gives the same turn.",
+        "on": "Hand speed counts too. A slow movement turns you less and a fast one more, over the same distance."
+      },
+      "tempo": "Movement tempo",
+      "tempos": {
+        "mix": "Mixed",
+        "slow": "Slow",
+        "medium": "Medium",
+        "fast": "Fast"
+      },
+      "tempoHint": "The hand has learned one movement, {{count}} cm to the right. Only the speed of it changes.",
+      "turns": "Turn for the same {{count}} cm",
+      "columns": {
+        "tempo": "Tempo",
+        "setting": "Acceleration",
+        "slow": "Slow",
+        "fast": "Fast",
+        "miss": "Miss"
+      },
+      "test": "Muscle memory test",
+      "testStart": "Start the test",
+      "testHint": "First {{learn}} throws with the light on, so your hand learns the turn to the target. Then {{blind}} in the dark, some slow, some fast. Plus means you turned too far, minus means not far enough. Try it with acceleration and without.",
+      "takeOver": "Click to throw stars",
+      "failed": "The mouse was not locked, try again",
+      "playing": "Left click throws · Esc frees the mouse",
+      "learning": "Learning {{round}} of {{count}}: turn to the target and click",
+      "blind": {
+        "slow": "In the dark {{round}} of {{count}}: the same turn, SLOW",
+        "fast": "In the dark {{round}} of {{count}}: the same turn, FAST"
+      },
+      "curve": "Turn per centimeter",
+      "axis": "Hand speed (cm/s)",
+      "fromAbove": "Throws from above",
+      "scroll": ["Slow is", "smooth,", "smooth", "is fast"]
+    },
+    "invertY": {
+      "level": "Inverted Y-axis",
+      "levelHints": {
+        "off": "Push the mouse away and the nose goes up, as if you moved a crosshair on the screen.",
+        "on": "Push the mouse away and the nose goes down, as if you held a real stick."
+      },
+      "view": "View",
+      "views": {
+        "cockpit": "From the cockpit",
+        "behind": "From outside"
+      },
+      "viewHints": {
+        "cockpit": "Watch the glove on the stick. When it pulls back, the nose rises.",
+        "behind": "When the camera follows the plane, some people prefer the other setting."
+      },
+      "columns": {
+        "hand": "Hand",
+        "setting": "Y-axis",
+        "hits": "Rings",
+        "wrong": "Wrong starts"
+      },
+      "ways": {
+        "away": "Away",
+        "toward": "Toward you"
+      },
+      "up": "nose up",
+      "down": "nose down",
+      "test": "Which one is yours?",
+      "testStart": "Start the test",
+      "testHint": "Fly through {{count}} rings. The test also counts how often your hand first went the wrong way. Try both settings, without practice.",
+      "takeOver": "Click to take over the plane",
+      "failed": "The mouse was not locked, try again",
+      "playing": "Move the mouse to fly · Esc frees the mouse",
+      "ring": "Ring {{round}} of {{count}}",
+      "parts": {
+        "hand": "Hand",
+        "stick": "Stick",
+        "nose": "Nose"
+      },
+      "follows": "The stick follows the hand",
+      "opposes": "The stick goes against the hand"
+    },
+    "vibration": {
+      "level": "Vibration",
+      "levelHints": {
+        "off": "The controller is still. Only your eyes and ears tell you about the road and the hits.",
+        "low": "You feel hits clearly, and the fine buzz barely.",
+        "high": "Full strength. You feel the road and the engine too.",
+        "custom": "Your own strength."
+      },
+      "strength": "Strength",
+      "kind": "Kind of haptics",
+      "kinds": {
+        "motors": "Regular motors",
+        "precise": "Precise"
+      },
+      "kindHints": {
+        "motors": "The weight has to spin up and stop, so small hits melt into a buzz.",
+        "precise": "The magnet starts and stops almost at once, so you feel every hit separately."
+      },
+      "road": "Surface",
+      "roads": {
+        "stage": "Whole stage",
+        "asphalt": "Asphalt",
+        "gravel": "Gravel",
+        "curb": "Curb"
+      },
+      "roadHints": {
+        "stage": "The surfaces take turns, with a jump and a barrel on the way.",
+        "asphalt": "You feel only the engine. A good surface for trying the events.",
+        "gravel": "Pebbles drive the small motor and holes the big one.",
+        "curb": "Nine hits per second. This is where the two kinds of haptics differ the most."
+      },
+      "events": "Events",
+      "eventNames": {
+        "gear": "Gear",
+        "jump": "Jump",
+        "crash": "Crash"
+      },
+      "eventsHint": "A gear change is the shortest. See how much of it is left with regular motors.",
+      "pad": "Your controller",
+      "connected": "Connected, and it vibrates along with the demo.",
+      "notConnected": "Not connected. If you have one, connect it and press a button on it.",
+      "line": {
+        "motors": "White line: the same with precise haptics",
+        "precise": "White line: the same with regular motors"
+      },
+      "graph": {
+        "low": "Big motor, left",
+        "high": "Small motor, right",
+        "surfaces": {
+          "asphalt": "Asphalt",
+          "gravel": "Gravel",
+          "curb": "Curb",
+          "air": "Air"
+        },
+        "events": {
+          "gear": "Gear",
+          "jump": "Landing",
+          "crash": "Crash"
+        }
+      }
     }
   },
   "categories": {
@@ -2038,12 +2182,22 @@
     "mouse-acceleration": {
       "name": "Mouse Acceleration",
       "summary": "Why fast flicks turning further than slow ones ruins muscle memory.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "How reliably your hand lands the same turn",
+        "recommended": "Off for shooters. If you have used it for years and it feels right, you don’t have to change it.",
+        "aliases": "Mouse Acceleration, Pointer Acceleration, Enhance Pointer Precision, Mouse Smoothing, Raw Input"
+      }
     },
     "invert-y": {
       "name": "Invert Y-Axis",
       "summary": "Pushing up to look down: the flight-sim habit some players swear by.",
-      "levels": ["Off", "On"]
+      "levels": ["Off", "On"],
+      "glance": {
+        "improves": "Whether the view goes where your hand expects it to",
+        "recommended": "Whatever you are used to. Inverted is natural for flying, normal is more common in shooters.",
+        "aliases": "Invert Y-Axis, Invert Look, Invert Vertical Look, Invert Mouse, Invert Aim, Invert Flight Controls"
+      }
     },
     "deadzone": {
       "name": "Stick Dead Zone",
@@ -2068,7 +2222,12 @@
     "vibration": {
       "name": "Vibration",
       "summary": "Rumble and haptic feedback: feeling the game in your hands.",
-      "levels": ["Off", "Low", "High"]
+      "levels": ["Off", "Low", "High"],
+      "glance": {
+        "improves": "Feeling hits, surfaces and engines in your hands",
+        "recommended": "On in racing and single-player games. Off if it disturbs your aim or tires your hands.",
+        "aliases": "Vibration, Rumble, Controller Vibration, Haptic Feedback, Vibration Intensity, Force Feedback"
+      }
     },
     "field-of-view": {
       "name": "Field of View",

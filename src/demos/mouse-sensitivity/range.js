@@ -144,6 +144,7 @@ function watch(range) {
   range.test.over++
 }
 
+// returns the result when the last target of a test is hit
 export function shoot(range) {
   if (range.time - range.lastShot < SHOT_GAP) return null
   range.lastShot = range.time
@@ -230,20 +231,17 @@ function stepBot(range, dt, settings, move) {
   return false
 }
 
-// returns the result when the last target of a test is hit
 export function stepRange(range, dt, { player, settings, otherSettings }) {
   range.time += dt
   range.hand.up = Math.max(0, range.hand.up - dt)
-  let result = null
   if (player === 'bot') {
     const move = (cm) => moveHand(range, cm, settings, otherSettings)
-    if (stepBot(range, dt, settings, move)) result = shoot(range)
+    if (stepBot(range, dt, settings, move)) shoot(range)
   }
   const goal = range.zooming ? 1 : 0
   const step = dt / ZOOM_TIME
   range.zoom += Math.max(-step, Math.min(step, goal - range.zoom))
   watch(range)
-  return result
 }
 
 export function handOver(range) {

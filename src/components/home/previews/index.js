@@ -37,6 +37,9 @@ import { drawVolumeMix } from './volumeMix.js'
 import { drawDrawDistance } from './drawDistance.js'
 import { drawCameraShake } from './cameraShake.js'
 import { drawMouseSensitivity } from './mouseSensitivity.js'
+import { drawMouseAcceleration } from './mouseAcceleration.js'
+import { drawInvertY } from './invertY.js'
+import { drawVibration } from './vibration.js'
 import { drawVolumetrics } from './volumetrics.js'
 import { drawVsync } from './vsync.js'
 
@@ -61,6 +64,9 @@ export const previews = {
   'draw-distance': drawDrawDistance,
   'camera-shake': drawCameraShake,
   'mouse-sensitivity': drawMouseSensitivity,
+  'mouse-acceleration': drawMouseAcceleration,
+  'invert-y': drawInvertY,
+  vibration: drawVibration,
   volumetrics: drawVolumetrics,
   bloom: drawBloom,
   'motion-blur': drawMotionBlur,

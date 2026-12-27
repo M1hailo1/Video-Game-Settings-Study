@@ -82,7 +82,10 @@
       "volumetrics": "Pomeraj miš da uperiš lampu · Prevuci da okreneš kameru",
       "draw-distance": "Prevuci da gledaš okolo · Točkić je dvogled · Dupli klik vraća pogled",
       "camera-shake": "Prevuci da gledaš okolo · Dupli klik vraća pogled",
-      "mouse-sensitivity": "Klik zaključava miš · Levi klik puca · Desni klik zumira · Esc pušta miš"
+      "mouse-sensitivity": "Klik zaključava miš · Levi klik puca · Desni klik zumira · Esc pušta miš",
+      "mouse-acceleration": "Klik zaključava miš · Levi klik baca · Esc pušta miš",
+      "invert-y": "Klik zaključava miš · Pomeraj miš da letiš · Esc pušta miš",
+      "vibration": "Jugo vozi sam · Događaje pokrećeš dugmadima · Povezan kontroler vibrira"
     }
   },
   "playground": {
@@ -1711,6 +1714,147 @@
         "bottles": "Flaše",
         "plates": "Tanjiri"
       }
+    },
+    "mouseAcceleration": {
+      "level": "Ubrzanje",
+      "levelHints": {
+        "off": "Važi samo koliko je ruka prešla. Isti pokret uvek daje isti okret.",
+        "on": "Važi i brzina ruke. Spor pokret okrene manje, a brz više, iako je put isti."
+      },
+      "tempo": "Tempo pokreta",
+      "tempos": {
+        "mix": "Pomešano",
+        "slow": "Sporo",
+        "medium": "Srednje",
+        "fast": "Brzo"
+      },
+      "tempoHint": "Ruka je naučila jedan pokret, {{count}} cm udesno. Menja se samo koliko brzo ga izvede.",
+      "turns": "Okret za istih {{count}} cm",
+      "columns": {
+        "tempo": "Tempo",
+        "setting": "Ubrzanje",
+        "slow": "Sporo",
+        "fast": "Brzo",
+        "miss": "Promašaj"
+      },
+      "test": "Test mišićne memorije",
+      "testStart": "Počni test",
+      "testHint": "Prvo {{learn}} bacanja po svetlu, da ruka nauči okret do mete. Zatim {{blind}} po mraku, nekad sporo, nekad brzo. Plus znači da si prebacio metu, minus da nisi stigao do nje. Probaj sa ubrzanjem i bez njega.",
+      "takeOver": "Klikni da bacaš šurikene",
+      "failed": "Miš nije zaključan, probaj ponovo",
+      "playing": "Levi klik baca · Esc pušta miš",
+      "learning": "Učenje {{round}} od {{count}}: okreni se do mete i klikni",
+      "blind": {
+        "slow": "Po mraku {{round}} od {{count}}: isti okret, SPORO",
+        "fast": "Po mraku {{round}} od {{count}}: isti okret, BRZO"
+      },
+      "curve": "Okret po centimetru",
+      "axis": "Brzina ruke (cm/s)",
+      "fromAbove": "Bacanja odozgo",
+      "scroll": ["Polako,", "ali", "sigurno"]
+    },
+    "invertY": {
+      "level": "Obrnuta Y osa",
+      "levelHints": {
+        "off": "Guraš miš od sebe i nos ide gore, kao da pomeraš nišan po ekranu.",
+        "on": "Guraš miš od sebe i nos ide dole, kao da držiš pravu palicu."
+      },
+      "view": "Pogled",
+      "views": {
+        "cockpit": "Iz kabine",
+        "behind": "Spolja"
+      },
+      "viewHints": {
+        "cockpit": "Gledaj rukavicu na palici. Kada je povuče ka sebi, nos se diže.",
+        "behind": "Kada kamera prati avion, nekima je druga kontrola prirodnija."
+      },
+      "columns": {
+        "hand": "Ruka",
+        "setting": "Y osa",
+        "hits": "Prstenovi",
+        "wrong": "Pogrešan početak"
+      },
+      "ways": {
+        "away": "Od sebe",
+        "toward": "Ka sebi"
+      },
+      "up": "nos gore",
+      "down": "nos dole",
+      "test": "Koja je tvoja?",
+      "testStart": "Počni test",
+      "testHint": "Proleti kroz {{count}} prstenova. Test broji i koliko puta je ruka prvo krenula na pogrešnu stranu. Probaj sa oba podešavanja, bez vežbe.",
+      "takeOver": "Klikni da preuzmeš avion",
+      "failed": "Miš nije zaključan, probaj ponovo",
+      "playing": "Pomeraj miš da letiš · Esc pušta miš",
+      "ring": "Prsten {{round}} od {{count}}",
+      "parts": {
+        "hand": "Ruka",
+        "stick": "Palica",
+        "nose": "Nos"
+      },
+      "follows": "Palica prati ruku",
+      "opposes": "Palica ide suprotno od ruke"
+    },
+    "vibration": {
+      "level": "Vibracija",
+      "levelHints": {
+        "off": "Kontroler miruje. O podlozi i udarcima ti govore samo oči i uši.",
+        "low": "Udarce osećaš jasno, a sitno zujanje jedva.",
+        "high": "Puna jačina. Osećaš i podlogu i motor.",
+        "custom": "Tvoja jačina."
+      },
+      "strength": "Jačina",
+      "kind": "Vrsta haptike",
+      "kinds": {
+        "motors": "Obični motori",
+        "precise": "Precizna"
+      },
+      "kindHints": {
+        "motors": "Teg mora da se zavrti i da stane, pa se sitni udarci stope u zujanje.",
+        "precise": "Magnet krene i stane skoro odmah, pa se svaki udarac oseti posebno."
+      },
+      "road": "Podloga",
+      "roads": {
+        "stage": "Cela staza",
+        "asphalt": "Asfalt",
+        "gravel": "Šljunak",
+        "curb": "Ivičnjak"
+      },
+      "roadHints": {
+        "stage": "Podloge se smenjuju, a usput su skok i bure.",
+        "asphalt": "Oseća se samo motor auta. Dobra podloga za probu događaja.",
+        "gravel": "Kamenčići pokreću mali motor, a rupe veliki.",
+        "curb": "Devet udaraca u sekundi. Ovde se dve vrste haptike najviše razlikuju."
+      },
+      "events": "Događaji",
+      "eventNames": {
+        "gear": "Menjač",
+        "jump": "Skok",
+        "crash": "Udar"
+      },
+      "eventsHint": "Promena brzine je najkraća. Vidi koliko od nje ostane sa običnim motorima.",
+      "pad": "Tvoj kontroler",
+      "connected": "Povezan je i vibrira zajedno sa demoom.",
+      "notConnected": "Nije povezan. Ako ga imaš, poveži ga i pritisni neko dugme na njemu.",
+      "line": {
+        "motors": "Bela linija: isto to sa preciznom haptikom",
+        "precise": "Bela linija: isto to sa običnim motorima"
+      },
+      "graph": {
+        "low": "Veliki motor, levo",
+        "high": "Mali motor, desno",
+        "surfaces": {
+          "asphalt": "Asfalt",
+          "gravel": "Šljunak",
+          "curb": "Ivičnjak",
+          "air": "Vazduh"
+        },
+        "events": {
+          "gear": "Menjač",
+          "jump": "Doskok",
+          "crash": "Udar"
+        }
+      }
     }
   },
   "categories": {
@@ -2036,12 +2180,22 @@
     "mouse-acceleration": {
       "name": "Ubrzanje miša",
       "summary": "Zašto brzi pokreti koji okreću više od sporih kvare mišićnu memoriju.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Koliko pouzdano ruka pogađa isti okret",
+        "recommended": "Isključeno za pucačine. Ako ti je uključeno godinama i navika ti odgovara, ne moraš da ga menjaš.",
+        "aliases": "Mouse Acceleration, Pointer Acceleration, Enhance Pointer Precision, Mouse Smoothing, Raw Input"
+      }
     },
     "invert-y": {
       "name": "Obrnuta Y osa",
       "summary": "Gurneš gore da bi pogledao dole: navika iz simulatora letenja koju neki igrači obožavaju.",
-      "levels": ["Isključeno", "Uključeno"]
+      "levels": ["Isključeno", "Uključeno"],
+      "glance": {
+        "improves": "Da pogled ide tamo kuda tvoja ruka očekuje",
+        "recommended": "Ono na šta si navikao. Obrnuta je prirodna za letenje, a obična je češća u pucačinama.",
+        "aliases": "Invert Y-Axis, Invert Look, Invert Vertical Look, Invert Mouse, Invert Aim, Invert Flight Controls"
+      }
     },
     "deadzone": {
       "name": "Mrtva zona palice",
@@ -2066,7 +2220,12 @@
     "vibration": {
       "name": "Vibracija",
       "summary": "Vibracija i haptički odziv: kad igru osetiš u rukama.",
-      "levels": ["Isključeno", "Nisko", "Visoko"]
+      "levels": ["Isključeno", "Nisko", "Visoko"],
+      "glance": {
+        "improves": "Osećaj udaraca, podloge i motora u rukama",
+        "recommended": "Uključeno u vožnji i igrama za jednog igrača. Isključeno ako ti smeta dok nišaniš ili ti zamara ruke.",
+        "aliases": "Vibration, Rumble, Controller Vibration, Haptic Feedback, Vibration Intensity, Force Feedback"
+      }
     },
     "field-of-view": {
       "name": "Vidno polje",

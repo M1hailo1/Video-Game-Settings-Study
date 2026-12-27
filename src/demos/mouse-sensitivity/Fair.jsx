@@ -92,8 +92,8 @@ function Signs({ labels }) {
   ))
 }
 
-function Mouse({ range, inputRef }) {
-  useLockedMouse(range, inputRef)
+function Mouse({ inputRef }) {
+  useLockedMouse(inputRef)
   return null
 }
 
@@ -124,8 +124,7 @@ function Fair({ range, main = false, player, settings, otherSettings, labels, in
   useFrame(({ camera }, delta) => {
     if (main) {
       const dt = Math.min(delta, 0.05)
-      const result = stepRange(range, dt, { player, settings, otherSettings })
-      if (result && player === 'you') inputRef.current.onResult(result)
+      stepRange(range, dt, { player, settings, otherSettings })
     }
     const aim = main ? range.aim : range.other
     camera.rotation.order = 'YXZ'
@@ -217,7 +216,7 @@ function Fair({ range, main = false, player, settings, otherSettings, labels, in
 
   return (
     <>
-      {main && <Mouse range={range} inputRef={inputRef} />}
+      {main && <Mouse inputRef={inputRef} />}
       <fog attach="fog" args={['#3a2742', 22, 85]} />
       <hemisphereLight args={['#8f8fd0', '#6a4a38', 1.15]} />
       <directionalLight

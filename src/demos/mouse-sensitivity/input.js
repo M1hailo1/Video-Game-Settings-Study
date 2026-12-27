@@ -1,15 +1,15 @@
 import { useThree } from '@react-three/fiber'
 import { useEffect } from 'react'
 import { toCm } from './mouse.js'
-import { handOver, moveHand, shoot } from './range.js'
 
 // some browsers report a huge jump right after the pointer is locked
 const GLITCH = 1500
 // a browser can't ask the mouse for its DPI, so the most common value is assumed
 const REAL_DPI = 800
+const SCROLL_KEYS = ['Space', 'ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End']
 
-// inputRef.current = { settings, otherSettings, onLock, onFail, onResult }
-export function useLockedMouse(range, inputRef) {
+// inputRef.current = { onLock, onFail, onMove, onButton }, movement is in cm of the hand
+export function useLockedMouse(inputRef) {
   // the viewer sends pointer events to the element around the canvas
   const surface = useThree((state) => state.events.connected ?? state.gl.domElement)
 
@@ -30,30 +30,28 @@ export function useLockedMouse(range, inputRef) {
         inputRef.current.onFail()
       }
     }
-    const change = () => {
-      handOver(range)
-      inputRef.current.onLock(locked())
-    }
+    const change = () => inputRef.current.onLock(locked())
     const move = ({ movementX: x, movementY: y }) => {
       if (!locked() || Math.hypot(x, y) > GLITCH) return
-      const { settings, otherSettings } = inputRef.current
-      moveHand(range, [toCm(x, REAL_DPI), toCm(y, REAL_DPI)], settings, otherSettings)
+      inputRef.current.onMove([toCm(x, REAL_DPI), toCm(y, REAL_DPI)])
     }
     const down = (event) => {
-      if (!locked()) {
-        if (event.button === 0) lock()
-        return
-      }
-      if (event.button === 2) range.zooming = true
-      else if (event.button === 0) {
-        const result = shoot(range)
-        if (result) inputRef.current.onResult(result)
-      }
+      if (locked()) {
+        event.preventDefault()
+        inputRef.current.onButton(event.button, true)
+      } else if (event.button === 0) lock()
     }
     const up = ({ button }) => {
-      if (locked() && button === 2) range.zooming = false
+      if (locked()) inputRef.current.onButton(button, false)
     }
     const menu = (event) => event.preventDefault()
+    // the page must not scroll away in the middle of a shot
+    const wheel = (event) => {
+      if (locked()) event.preventDefault()
+    }
+    const key = (event) => {
+      if (locked() && SCROLL_KEYS.includes(event.code)) event.preventDefault()
+    }
 
     inputRef.current.lock = lock
     surface.addEventListener('mousedown', down)
@@ -61,6 +59,8 @@ export function useLockedMouse(range, inputRef) {
     document.addEventListener('mouseup', up)
     document.addEventListener('mousemove', move)
     document.addEventListener('pointerlockchange', change)
+    document.addEventListener('wheel', wheel, { passive: false })
+    document.addEventListener('keydown', key)
     return () => {
       if (locked()) document.exitPointerLock()
       surface.removeEventListener('mousedown', down)
@@ -68,6 +68,8 @@ export function useLockedMouse(range, inputRef) {
       document.removeEventListener('mouseup', up)
       document.removeEventListener('mousemove', move)
       document.removeEventListener('pointerlockchange', change)
+      document.removeEventListener('wheel', wheel)
+      document.removeEventListener('keydown', key)
     }
-  }, [surface, range, inputRef])
+  }, [surface, inputRef])
 }

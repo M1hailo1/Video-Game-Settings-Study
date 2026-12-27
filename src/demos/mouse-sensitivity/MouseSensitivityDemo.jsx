@@ -6,7 +6,16 @@ import OptionGroup from '../../viewer/OptionGroup.jsx'
 import Fair from './Fair.jsx'
 import { cmPerTurn, DPIS, levelOf, LEVELS, MATCHED, PAD, SENS, TURN, VIEW } from './mouse.js'
 import { drawPad } from './pad.js'
-import { activeOf, createRange, errorTo, ROUNDS, startTest } from './range.js'
+import {
+  activeOf,
+  createRange,
+  errorTo,
+  handOver,
+  moveHand,
+  ROUNDS,
+  shoot,
+  startTest,
+} from './range.js'
 import styles from './MouseSensitivityDemo.module.css'
 
 const KEYS = Object.keys(LEVELS)
@@ -49,9 +58,8 @@ function MouseSensitivityDemo() {
 
   useEffect(() => {
     Object.assign(inputRef.current, {
-      settings,
-      otherSettings,
       onLock(locked) {
+        handOver(range)
         setFailed(false)
         setMode(!locked ? 'idle' : wantsTestRef.current ? 'test' : 'free')
         if (locked && wantsTestRef.current) startTest(range)
@@ -61,7 +69,13 @@ function MouseSensitivityDemo() {
         wantsTestRef.current = false
         setFailed(true)
       },
-      onResult(result) {
+      onMove(cm) {
+        moveHand(range, cm, settings, otherSettings)
+      },
+      onButton(button, down) {
+        if (button === 2) range.zooming = down
+        const result = button === 0 && down && shoot(range)
+        if (!result) return
         document.exitPointerLock()
         setResults((old) => [{ ...result, cm, id: range.time }, ...old].slice(0, KEPT))
       },

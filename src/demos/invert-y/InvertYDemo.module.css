@@ -1,0 +1,120 @@
+.table {
+  width: 100%;
+  margin: 0 0 20px;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+.table th,
+.table td {
+  padding: 5px 2px;
+  font-weight: 400;
+  text-align: right;
+}
+
+.table th:first-child {
+  text-align: left;
+}
+
+.table thead th {
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  vertical-align: bottom;
+}
+
+.table .chosen {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.box {
+  margin: 0 0 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+}
+
+.box h3 {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+}
+
+.box p {
+  margin: 8px 0 12px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.box button {
+  padding: 8px 12px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  background: var(--color-accent-soft);
+  color: inherit;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.box button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.chain {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  box-sizing: border-box;
+  width: 286px;
+  margin: 0;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  background: rgba(10, 12, 18, 0.72);
+  color: #e8eaf0;
+  font-size: 0.75rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.chain canvas {
+  display: block;
+  width: 270px;
+  height: 104px;
+  margin: 4px 0;
+}
+
+.parts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  color: #9aa3b5;
+}
+
+div.overlay {
+  align-self: start;
+  padding-top: 14px;
+  pointer-events: none;
+}
+
+.overlay button,
+.overlay span {
+  display: inline-block;
+  max-width: 420px;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--radius-sm);
+  background: rgba(6, 12, 15, 0.8);
+  color: #e4eef0;
+  font: inherit;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.overlay button {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.overlay button:hover {
+  border-color: var(--color-accent);
+}
