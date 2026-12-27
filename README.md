@@ -16,8 +16,8 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 ## Features
 
 - [x] 3D viewer: rotate, zoom and pan the camera, reset view
-- [ ] Interactive 3D demo tailored to each setting
-- [ ] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off (done for render scale, display mode, V-Sync, frame rate limit, brightness, HDR, anti-aliasing, upscaling, frame generation, texture quality, texture filtering, shadows, ambient occlusion, reflections, global illumination, ray tracing, draw distance, camera shake, mouse sensitivity, volumetric fog and lighting, bloom, motion blur, depth of field, lens flare, chromatic aberration, film grain, vignette, sharpening, volume mix, speaker setup, spatial audio, dynamic range, stick dead zone, aim assist, field of view, HUD, difficulty, subtitles, UI & text size, hold or toggle and colorblind mode)
+- [x] Interactive 3D demo tailored to each setting
+- [x] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off
 - [x] Optional before/after comparison slider
 - [x] FPS / frame time indicator
 - [ ] Theory section for each setting: what it is, how it works, performance cost, when to use it (done for render scale, display mode, V-Sync, frame rate limit, brightness, HDR, anti-aliasing, upscaling, frame generation, texture quality, texture filtering, shadows, ambient occlusion, reflections, global illumination, ray tracing, draw distance, camera shake, mouse sensitivity, volumetric fog and lighting, bloom, motion blur, depth of field, lens flare, chromatic aberration, film grain, vignette, sharpening, volume mix, speaker setup, spatial audio, dynamic range, stick dead zone, aim assist, field of view, HUD, difficulty, subtitles, UI & text size, hold or toggle and colorblind mode)
@@ -33,11 +33,11 @@ The site covers the settings found in the options menu of most PC and console ga
 - **Graphics** (12): Anti-Aliasing ✅, Upscaling (DLSS / FSR / XeSS) ✅, Frame Generation ✅, Texture Quality ✅, Texture Filtering ✅, Shadow Quality ✅, Ambient Occlusion ✅, Reflections ✅, Global Illumination ✅, Ray Tracing ✅, Draw Distance & Level of Detail ✅, Volumetric Fog & Lighting ✅
 - **Effects** (8): Bloom ✅, Motion Blur ✅, Depth of Field ✅, Lens Flare ✅, Chromatic Aberration ✅, Film Grain ✅, Vignette ✅, Sharpening ✅
 - **Audio** (4): Volume Mix ✅, Speaker Setup ✅, Spatial Audio ✅, Dynamic Range ✅
-- **Controls** (6): Mouse Sensitivity ✅, Mouse Acceleration, Invert Y-Axis, Stick Dead Zone ✅, Aim Assist ✅, Vibration
+- **Controls** (6): Mouse Sensitivity ✅, Mouse Acceleration ✅, Invert Y-Axis ✅, Stick Dead Zone ✅, Aim Assist ✅, Vibration ✅
 - **Gameplay** (4): Field of View ✅, Camera Shake & Head Bob ✅, HUD ✅, Difficulty ✅
 - **Accessibility** (4): Subtitles ✅, Colorblind Mode ✅, UI & Text Size ✅, Hold or Toggle ✅
 
-✅ = finished (demo and theory). The others are listed in the menu and will be built one by one.
+✅ = finished (demo and theory).
 
 ## Tech stack
 
