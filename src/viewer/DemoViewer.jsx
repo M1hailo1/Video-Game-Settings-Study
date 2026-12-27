@@ -4,6 +4,7 @@ import { useCallback, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import CameraSync from './CameraSync.jsx'
 import CompareDivider from './CompareDivider.jsx'
+import ContextWatch from './ContextWatch.jsx'
 import FpsMeter from './FpsMeter.jsx'
 import styles from './DemoViewer.module.css'
 
@@ -51,6 +52,7 @@ function DemoViewer({
               <Canvas camera={camera} {...canvasProps} {...compare.canvasProps}>
                 {compare.scene}
                 <CameraSync controlsRef={controlsRef} />
+                <ContextWatch />
               </Canvas>
             </div>
           )}
@@ -69,6 +71,7 @@ function DemoViewer({
                 />
               )}
               <FpsMeter outputRef={fpsRef} />
+              <ContextWatch />
             </Canvas>
           </div>
         </div>

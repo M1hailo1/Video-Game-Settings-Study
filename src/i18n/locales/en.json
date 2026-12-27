@@ -81,6 +81,21 @@
     "fpsHidden": "FPS hidden while comparing",
     "fpsHiddenTitle": "Both sides are rendered at the same time, so the FPS number would not be accurate",
     "dividerLabel": "Comparison divider",
+    "retry": "Try again",
+    "problems": {
+      "unsupported": {
+        "title": "The 3D view can't start",
+        "text": "It needs WebGL2, which isn't available here. Check that hardware acceleration is on in your browser and that your graphics driver is up to date. The theory below works without the 3D view."
+      },
+      "lost": {
+        "title": "The connection to the graphics card was lost",
+        "text": "This happens when the driver restarts, when the computer wakes from sleep or when the scene is too heavy. Trying again is usually enough."
+      },
+      "crashed": {
+        "title": "The demo couldn't start",
+        "text": "Something went wrong while loading it. The button reloads the page, and the theory below works without the demo."
+      }
+    },
     "hints": {
       "deadzone": "Drag anywhere to push the stick · Esc hands it back",
       "aim-assist": "Click the scene to take the controls · Esc hands them back",

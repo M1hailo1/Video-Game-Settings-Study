@@ -4,6 +4,7 @@ import { Link, useParams } from 'react-router'
 import GlanceCard from '../components/GlanceCard.jsx'
 import { demos, PreviewDemo } from '../demos/index.js'
 import { getSettingById } from '../settings/registry.js'
+import ViewerGuard from '../viewer/ViewerGuard.jsx'
 import ViewerSkeleton from '../viewer/ViewerSkeleton.jsx'
 import NotFoundPage from './NotFoundPage.jsx'
 import styles from './SettingPage.module.css'
@@ -37,9 +38,11 @@ function SettingPage() {
           <p className={styles.summary}>{t(`settings.${setting.id}.summary`)}</p>
         </header>
 
-        <Suspense fallback={<ViewerSkeleton />}>
-          <Demo />
-        </Suspense>
+        <ViewerGuard key={setting.id}>
+          <Suspense fallback={<ViewerSkeleton />}>
+            <Demo />
+          </Suspense>
+        </ViewerGuard>
 
         <div className={styles.bottomBar}>
           <button type="button" className={styles.more} onClick={scrollToTheory}>

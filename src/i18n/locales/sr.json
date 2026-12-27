@@ -82,6 +82,21 @@
     "fpsHidden": "FPS je skriven tokom poređenja",
     "fpsHiddenTitle": "Obe strane se iscrtavaju istovremeno, pa broj FPS-a ne bi bio tačan",
     "dividerLabel": "Linija za poređenje",
+    "retry": "Pokušaj ponovo",
+    "problems": {
+      "unsupported": {
+        "title": "3D prikaz ne može da se pokrene",
+        "text": "Potreban mu je WebGL2, a on ovde nije dostupan. Proveri da li je u pregledaču uključeno hardversko ubrzanje i da li je drajver grafičke kartice ažuran. Teorija ispod radi i bez 3D prikaza."
+      },
+      "lost": {
+        "title": "Veza sa grafičkom karticom je prekinuta",
+        "text": "To se dešava kad se drajver restartuje, kad se računar probudi iz režima spavanja ili kad je scena preteška. Obično je dovoljno da probaš ponovo."
+      },
+      "crashed": {
+        "title": "Demo nije uspeo da se pokrene",
+        "text": "Nešto je pošlo naopako pri učitavanju. Dugme ponovo učitava stranicu, a teorija ispod radi i bez demoa."
+      }
+    },
     "hints": {
       "deadzone": "Prevuci bilo gde da pomeriš palicu · Esc je vraća",
       "aim-assist": "Klikni na scenu da preuzmeš kontrole · Esc ih vraća",
