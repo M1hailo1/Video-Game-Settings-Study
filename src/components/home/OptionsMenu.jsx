@@ -255,6 +255,9 @@ function OptionsMenu() {
           <span>
             <kbd>Enter</kbd> {t('home.menu.keyOpen')}
           </span>
+          <span>
+            <kbd>/</kbd> {t('home.menu.keySearch')}
+          </span>
         </div>
       </div>
     </section>

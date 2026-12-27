@@ -4,12 +4,12 @@ import { Link, NavLink, useLocation } from 'react-router'
 import GitHubLink from '../GitHubLink.jsx'
 import LanguageSwitch from '../LanguageSwitch.jsx'
 import ThemeToggle from '../ThemeToggle.jsx'
-import { ChevronIcon, PlaygroundIcon, SettingsIcon } from './icons.jsx'
+import { ChevronIcon, PlaygroundIcon, SearchIcon, SettingsIcon } from './icons.jsx'
 import styles from './Rail.module.css'
 
 const itemClass = (active) => (active ? `${styles.item} ${styles.active}` : styles.item)
 
-function Rail() {
+function Rail({ onSearch }) {
   const { t } = useTranslation()
   const [expanded, setExpanded] = useState(false)
   const railRef = useRef(null)
@@ -58,6 +58,20 @@ function Rail() {
       >
         <ChevronIcon />
         <span className={styles.label}>{toggleLabel}</span>
+      </button>
+
+      <button
+        type="button"
+        className={styles.item}
+        title={tip(`${t('search.title')} ( / )`)}
+        aria-keyshortcuts="/ Control+K"
+        onClick={() => {
+          close()
+          onSearch()
+        }}
+      >
+        <SearchIcon />
+        <span className={styles.label}>{t('search.title')}</span>
       </button>
 
       <nav className={styles.group} aria-label={t('nav.main')}>

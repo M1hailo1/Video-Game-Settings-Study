@@ -8,6 +8,15 @@
     "expand": "Expand sidebar",
     "collapse": "Collapse sidebar"
   },
+  "search": {
+    "title": "Search",
+    "placeholder": "Search settings, e.g. shadows or DLSS",
+    "alias": "Also called: {{alias}}",
+    "empty": "No such setting. Try a shorter word or a name from a game.",
+    "count_one": "{{count}} setting",
+    "count_other": "{{count}} settings",
+    "close": "Close"
+  },
   "theme": {
     "light": "Light theme",
     "dark": "Dark theme",
@@ -40,6 +49,7 @@
       "keySelect": "Select",
       "keyChange": "Change level",
       "keyOpen": "Open",
+      "keySearch": "Search",
       "heavy": "This demo can put a fair load on the graphics card, especially on a weaker computer."
     }
   },

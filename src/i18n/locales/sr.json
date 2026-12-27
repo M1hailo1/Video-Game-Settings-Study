@@ -8,6 +8,16 @@
     "expand": "Proširi bočnu traku",
     "collapse": "Skupi bočnu traku"
   },
+  "search": {
+    "title": "Pretraga",
+    "placeholder": "Pretraži podešavanja, npr. senke ili DLSS",
+    "alias": "Zove se i: {{alias}}",
+    "empty": "Nema takvog podešavanja. Probaj kraću reč ili naziv iz neke igre.",
+    "count_one": "{{count}} podešavanje",
+    "count_few": "{{count}} podešavanja",
+    "count_other": "{{count}} podešavanja",
+    "close": "Zatvori"
+  },
   "theme": {
     "light": "Svetla tema",
     "dark": "Tamna tema",
@@ -40,6 +50,7 @@
       "keySelect": "Izaberi",
       "keyChange": "Promeni nivo",
       "keyOpen": "Otvori",
+      "keySearch": "Pretraga",
       "heavy": "Ovaj demo može dosta da optereti grafičku karticu, pogotovo na slabijem računaru."
     }
   },
