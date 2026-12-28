@@ -70,6 +70,16 @@ export function GlossaryIcon() {
   )
 }
 
+export function GuideIcon() {
+  return (
+    <Icon>
+      <path d="M5 19a9 9 0 1 1 14 0" />
+      <path d="M12 14l4-5" />
+      <circle cx="12" cy="14" r="1" />
+    </Icon>
+  )
+}
+
 export function ChevronIcon() {
   return (
     <Icon>

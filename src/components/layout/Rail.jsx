@@ -7,6 +7,7 @@ import ThemeToggle from '../ThemeToggle.jsx'
 import {
   ChevronIcon,
   GlossaryIcon,
+  GuideIcon,
   PlaygroundIcon,
   SearchIcon,
   SettingsIcon,
@@ -90,6 +91,15 @@ function Rail({ onSearch }) {
           <SettingsIcon />
           <span className={styles.label}>{t('nav.settings')}</span>
         </Link>
+        <NavLink
+          to="/guide"
+          className={({ isActive }) => itemClass(isActive)}
+          title={tip(t('nav.guide'))}
+          onClick={close}
+        >
+          <GuideIcon />
+          <span className={styles.label}>{t('nav.guide')}</span>
+        </NavLink>
         <NavLink
           to="/glossary"
           className={({ isActive }) => itemClass(isActive)}

@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Settings",
+    "guide": "Guide",
     "playground": "Playground",
     "glossary": "Glossary",
     "main": "Main"
@@ -117,6 +118,155 @@
       "mouse-acceleration": "Click to lock the mouse · Left click throws · Esc frees it",
       "invert-y": "Click to lock the mouse · Move it to fly · Esc frees it",
       "vibration": "The Yugo drives itself · The buttons start events · A connected controller vibrates"
+    }
+  },
+  "guide": {
+    "title": "My game stutters, what should I lower first?",
+    "lead": "You don't have to put everything on Low. A few settings take most of the time and the rest almost none. Find your problem and change one setting at a time, from the top down, until the game runs well.",
+    "test": {
+      "title": "Try this first",
+      "text": "Set the render scale to 50% and watch the FPS in the same spot in the game. If it jumps, the graphics card is holding you back. If it hardly changes, it's the processor, and then different settings help. Set the scale back afterwards.",
+      "jumped": "The FPS jumped",
+      "same": "It's about the same"
+    },
+    "question": "What exactly happens?",
+    "gain": "Speed gained",
+    "loss": "Looks lost",
+    "metersNote": "These are estimates for a typical recent game. The order changes a little from game to game, so check your FPS after every change.",
+    "skip": "Leave these alone",
+    "measure": {
+      "title": "Measure on your own graphics card",
+      "text": "The Playground turns settings down one at a time and shows how many milliseconds each one costs on your own computer.",
+      "link": "Open the Playground"
+    },
+    "problems": {
+      "gpu": {
+        "title": "The FPS is always low",
+        "sign": "It's slow everywhere, and a lower resolution helps.",
+        "intro": "Your graphics card is holding you back: it can't color all the pixels in time. Start with what costs the most and is hardest to notice.",
+        "steps": {
+          "ray-tracing": {
+            "do": "Turn it off, or keep just one effect.",
+            "why": "Usually the most expensive option in the menu. Several effects together can cut the FPS in half."
+          },
+          "upscaling": {
+            "do": "Turn on the Quality level.",
+            "why": "The game draws fewer pixels and the picture stays almost the same. It often brings 30 to 50% more FPS."
+          },
+          "shadows": {
+            "do": "From Ultra to High, and to Medium if you need more.",
+            "why": "Ultra adds sharpness you only see when you stop and look for it."
+          },
+          "global-illumination": {
+            "do": "Go one level down.",
+            "why": "The difference between the highest and the medium level is often small, but the gain is big."
+          },
+          "volumetrics": {
+            "do": "Set it to Low, but don't turn it off.",
+            "why": "The light beams stay, and you save most of the cost."
+          },
+          "reflections": {
+            "do": "Stay on SSR at medium.",
+            "why": "Ray traced reflections cost much more. Away from wet streets and glass you can hardly tell the difference."
+          },
+          "anti-aliasing": {
+            "do": "Instead of MSAA 8x use 2x, TAA or SMAA.",
+            "why": "MSAA is expensive at high resolutions. If you already use upscaling, it smooths the edges by itself."
+          },
+          "ambient-occlusion": {
+            "do": "Lower the quality first and turn it off only at the very end.",
+            "why": "It costs little, and without it things look like they're floating."
+          },
+          "resolution": {
+            "do": "Only if the game has no upscaling: set the scale to 75 to 85%.",
+            "why": "It brings the most FPS, but the whole picture gets blurrier. That's why it comes last."
+          }
+        },
+        "skip": "They cost little, so turning them off only makes the picture worse. Lower the textures only if you run out of video memory."
+      },
+      "cpu": {
+        "title": "The FPS drops in cities and crowds",
+        "sign": "A lower resolution changes almost nothing.",
+        "intro": "Your processor is holding you back: it can't prepare everything that has to be drawn in time. Only settings that reduce the number of objects in the scene help.",
+        "steps": {
+          "draw-distance": {
+            "do": "Go one or two levels down.",
+            "why": "Fewer objects to prepare. This takes the most work off the processor."
+          },
+          "shadows": {
+            "do": "Lower them, especially the shadow distance if the game has it.",
+            "why": "Every shadow means sending the objects to the graphics card once more."
+          },
+          "ray-tracing": {
+            "do": "Turn it off.",
+            "why": "The processor has to keep updating its data about everything that moves."
+          },
+          "field-of-view": {
+            "do": "If it's above 100°, set it back to 90°.",
+            "why": "A narrower view has fewer objects to draw."
+          },
+          "frame-rate-limit": {
+            "do": "Limit the FPS to a value the game can always hold.",
+            "why": "It doesn't make the game faster, but a steady 60 feels better than jumping between 50 and 90."
+          },
+          "frame-generation": {
+            "do": "Turn it on if you already have about 60 real FPS and a fast screen.",
+            "why": "The graphics card makes the extra frames without the processor. The controls respond a little later."
+          }
+        },
+        "skip": "These settings load the graphics card. If the processor is holding you back, lowering them gains you almost nothing."
+      },
+      "stutter": {
+        "title": "It freezes for a moment now and then",
+        "sign": "The FPS is fine, but the game hitches when you turn or enter a new area.",
+        "intro": "The usual causes are full video memory or uneven frames. Hitching only in the first few minutes after installing the game or a new driver is usually shaders being prepared, and it goes away.",
+        "steps": {
+          "texture-quality": {
+            "do": "Go one level down and restart the game.",
+            "why": "When textures don't fit in video memory, the game keeps moving them in and out, and it pauses."
+          },
+          "ray-tracing": {
+            "do": "Turn it off.",
+            "why": "It takes a gigabyte of video memory or more, and loads the processor too."
+          },
+          "frame-generation": {
+            "do": "Turn it off if your memory is full.",
+            "why": "It takes a few hundred megabytes as well."
+          },
+          "vsync": {
+            "do": "Try Adaptive, or G-Sync or FreeSync if you have it.",
+            "why": "With plain V-Sync the FPS can fall from 60 straight to 30 as soon as the game slows down a little."
+          },
+          "frame-rate-limit": {
+            "do": "Set it slightly below your average.",
+            "why": "Even frames look smoother than a higher number that keeps jumping."
+          }
+        },
+        "skip": "They use hardly any memory and don't cause hitching, so leave them as they are."
+      },
+      "response": {
+        "title": "The picture tears or the controls lag",
+        "sign": "The FPS is fine, but the game still doesn't feel right.",
+        "intro": "Speed isn't the problem here. It's the way frames reach the screen.",
+        "steps": {
+          "vsync": {
+            "do": "Tearing: turn it on. Laggy controls: turn it off.",
+            "why": "V-Sync prevents tearing by making the frame wait for the monitor, and you feel that wait as lag. G-Sync and FreeSync solve both problems."
+          },
+          "frame-rate-limit": {
+            "do": "Set it a few frames below what the game reaches.",
+            "why": "When the graphics card is always at 100%, frames wait in line and the controls lag."
+          },
+          "frame-generation": {
+            "do": "Turn it off.",
+            "why": "The picture is smoother, but the game responds more slowly than without it."
+          },
+          "display-mode": {
+            "do": "Choose Borderless or Fullscreen instead of Windowed.",
+            "why": "In a window, a frame can wait for one more refresh, up to 16.7 ms at 60 Hz."
+          }
+        }
+      }
     }
   },
   "glossary": {

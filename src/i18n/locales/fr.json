@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Réglages",
+    "guide": "Guide",
     "playground": "Bac à sable",
     "glossary": "Glossaire",
     "main": "Menu principal"
@@ -117,6 +118,155 @@
       "mouse-acceleration": "Clique pour verrouiller la souris · Clic gauche : lancer · Échap la libère",
       "invert-y": "Clique pour verrouiller la souris · Bouge-la pour voler · Échap la libère",
       "vibration": "La Yugo roule toute seule · Les boutons lancent des événements · Une manette connectée vibre"
+    }
+  },
+  "guide": {
+    "title": "Mon jeu saccade, que baisser en premier ?",
+    "lead": "Pas besoin de tout mettre au minimum. Quelques réglages prennent l'essentiel du temps, les autres presque rien. Trouve ton problème et change un réglage à la fois, de haut en bas, jusqu'à ce que le jeu tourne bien.",
+    "test": {
+      "title": "Essaie d'abord ceci",
+      "text": "Mets l'échelle de rendu à 50% et regarde les FPS au même endroit dans le jeu. S'ils bondissent, c'est la carte graphique qui te freine. S'ils ne bougent presque pas, c'est le processeur, et d'autres réglages sont alors utiles. Remets ensuite l'échelle comme avant.",
+      "jumped": "Les FPS ont bondi",
+      "same": "C'est presque pareil"
+    },
+    "question": "Que se passe-t-il exactement ?",
+    "gain": "Gain de vitesse",
+    "loss": "Perte visuelle",
+    "metersNote": "Ce sont des estimations pour un jeu récent typique. L'ordre change un peu d'un jeu à l'autre, alors regarde tes FPS après chaque changement.",
+    "skip": "Ne touche pas à ceux-ci",
+    "measure": {
+      "title": "Mesure sur ta carte graphique",
+      "text": "Le bac à sable baisse les réglages un par un et montre combien de millisecondes chacun coûte sur ton ordinateur.",
+      "link": "Ouvrir le bac à sable"
+    },
+    "problems": {
+      "gpu": {
+        "title": "Les FPS sont toujours bas",
+        "sign": "C'est lent partout, et une résolution plus basse aide.",
+        "intro": "La carte graphique te freine : elle n'arrive pas à colorer tous les pixels à temps. Commence par ce qui coûte le plus et se remarque le moins.",
+        "steps": {
+          "ray-tracing": {
+            "do": "Désactive-le ou garde un seul effet.",
+            "why": "C'est en général l'option la plus chère du menu. Plusieurs effets ensemble peuvent diviser les FPS par deux."
+          },
+          "upscaling": {
+            "do": "Active le niveau Qualité.",
+            "why": "Le jeu dessine moins de pixels et l'image reste presque la même. Cela apporte souvent 30 à 50% de FPS en plus."
+          },
+          "shadows": {
+            "do": "D'Ultra à Élevé, et à Moyen si nécessaire.",
+            "why": "Ultra ajoute une netteté que tu ne vois qu'en t'arrêtant pour la chercher."
+          },
+          "global-illumination": {
+            "do": "Descends d'un cran.",
+            "why": "La différence entre le niveau le plus haut et le niveau moyen est souvent petite, mais le gain est grand."
+          },
+          "volumetrics": {
+            "do": "Mets-le sur Faible, mais ne le désactive pas.",
+            "why": "Les rayons de lumière restent, et tu économises la plus grande partie du coût."
+          },
+          "reflections": {
+            "do": "Reste sur SSR en moyen.",
+            "why": "Les reflets en ray tracing coûtent bien plus cher. Loin des rues mouillées et des vitres, la différence se voit à peine."
+          },
+          "anti-aliasing": {
+            "do": "Au lieu du MSAA 8x, prends 2x, TAA ou SMAA.",
+            "why": "Le MSAA coûte cher en haute résolution. Si tu utilises déjà l'upscaling, il lisse les bords lui-même."
+          },
+          "ambient-occlusion": {
+            "do": "Baisse d'abord sa qualité et ne la désactive qu'à la toute fin.",
+            "why": "Elle coûte peu, et sans elle les objets semblent flotter."
+          },
+          "resolution": {
+            "do": "Seulement si le jeu n'a pas d'upscaling : mets l'échelle entre 75 et 85%.",
+            "why": "C'est ce qui apporte le plus de FPS, mais toute l'image devient plus floue. C'est pourquoi elle vient en dernier."
+          }
+        },
+        "skip": "Ils coûtent peu, donc les désactiver ne fait qu'abîmer l'image. Baisse les textures uniquement si tu manques de mémoire vidéo."
+      },
+      "cpu": {
+        "title": "Les FPS chutent en ville et dans la foule",
+        "sign": "Une résolution plus basse ne change presque rien.",
+        "intro": "Le processeur te freine : il n'arrive pas à préparer à temps tout ce qu'il faut dessiner. Seul ce qui réduit le nombre d'objets dans la scène est utile.",
+        "steps": {
+          "draw-distance": {
+            "do": "Descends d'un ou deux crans.",
+            "why": "Moins d'objets à préparer. C'est ce qui soulage le plus le processeur."
+          },
+          "shadows": {
+            "do": "Baisse-les, surtout la distance des ombres si le jeu la propose.",
+            "why": "Pour chaque ombre, les objets doivent être envoyés une fois de plus à la carte graphique."
+          },
+          "ray-tracing": {
+            "do": "Désactive-le.",
+            "why": "Le processeur doit sans cesse mettre à jour les données de tout ce qui bouge."
+          },
+          "field-of-view": {
+            "do": "S'il dépasse 100°, remets-le à 90°.",
+            "why": "Une vue plus étroite contient moins d'objets à dessiner."
+          },
+          "frame-rate-limit": {
+            "do": "Limite les FPS à une valeur que le jeu peut toujours tenir.",
+            "why": "Cela n'accélère pas le jeu, mais 60 stables sont plus agréables que des sauts entre 50 et 90."
+          },
+          "frame-generation": {
+            "do": "Active-la si tu as déjà environ 60 vrais FPS et un écran rapide.",
+            "why": "La carte graphique crée les images supplémentaires sans le processeur. Les commandes répondent un peu plus tard."
+          }
+        },
+        "skip": "Ces réglages chargent la carte graphique. Si c'est le processeur qui te freine, les baisser n'apporte presque rien."
+      },
+      "stutter": {
+        "title": "Le jeu se fige par moments",
+        "sign": "Les FPS sont bons, mais le jeu accroche quand tu te retournes ou entres dans une nouvelle zone.",
+        "intro": "Le plus souvent, la mémoire vidéo est pleine ou les images arrivent de façon irrégulière. Si cela n'arrive que dans les premières minutes après l'installation ou un nouveau pilote, le jeu prépare en général ses shaders, et cela passe tout seul.",
+        "steps": {
+          "texture-quality": {
+            "do": "Descends d'un cran et relance le jeu.",
+            "why": "Quand les textures ne tiennent pas dans la mémoire vidéo, le jeu les déplace sans cesse et se fige."
+          },
+          "ray-tracing": {
+            "do": "Désactive-le.",
+            "why": "Il occupe un gigaoctet de mémoire vidéo ou plus, et charge aussi le processeur."
+          },
+          "frame-generation": {
+            "do": "Désactive-la si ta mémoire est pleine.",
+            "why": "Elle aussi occupe quelques centaines de mégaoctets."
+          },
+          "vsync": {
+            "do": "Essaie Adaptative, ou G-Sync et FreeSync si tu les as.",
+            "why": "Avec la V-Sync simple, les FPS peuvent tomber de 60 directement à 30 dès que le jeu ralentit un peu."
+          },
+          "frame-rate-limit": {
+            "do": "Règle-la un peu en dessous de ta moyenne.",
+            "why": "Des images régulières paraissent plus fluides qu'un nombre plus élevé qui change sans cesse."
+          }
+        },
+        "skip": "Ils n'utilisent presque pas de mémoire et ne provoquent pas de blocages, alors laisse-les tels quels."
+      },
+      "response": {
+        "title": "L'image se déchire ou les commandes tardent",
+        "sign": "Les FPS sont bons, mais le jeu ne réagit pas comme il faut.",
+        "intro": "Ici, le problème n'est pas la vitesse, mais la façon dont les images arrivent à l'écran.",
+        "steps": {
+          "vsync": {
+            "do": "Image déchirée : active-la. Commandes en retard : désactive-la.",
+            "why": "La V-Sync évite la déchirure en faisant attendre l'image jusqu'au moniteur, et tu ressens cette attente comme un retard. G-Sync et FreeSync règlent les deux problèmes."
+          },
+          "frame-rate-limit": {
+            "do": "Règle-la quelques images en dessous de ce que le jeu atteint.",
+            "why": "Quand la carte graphique est toujours à 100%, les images font la queue et les commandes tardent."
+          },
+          "frame-generation": {
+            "do": "Désactive-la.",
+            "why": "L'image est plus fluide, mais le jeu réagit plus lentement que sans elle."
+          },
+          "display-mode": {
+            "do": "Choisis Sans bordure ou Plein écran plutôt que Fenêtré.",
+            "why": "Dans une fenêtre, une image peut attendre un rafraîchissement de plus, jusqu'à 16,7 ms à 60 Hz."
+          }
+        }
+      }
     }
   },
   "glossary": {

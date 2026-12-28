@@ -2,6 +2,7 @@ import { createHashRouter, RouterProvider } from 'react-router'
 import Layout from './components/layout/Layout.jsx'
 import HomePage from './pages/HomePage.jsx'
 import SettingPage from './pages/SettingPage.jsx'
+import GuidePage from './pages/GuidePage.jsx'
 import GlossaryPage from './pages/GlossaryPage.jsx'
 import PlaygroundPage from './pages/PlaygroundPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
@@ -13,6 +14,7 @@ const router = createHashRouter([
     children: [
       { path: '/', element: <HomePage /> },
       { path: '/settings/:settingId', element: <SettingPage /> },
+      { path: '/guide', element: <GuidePage /> },
       { path: '/glossary', element: <GlossaryPage /> },
       { path: '/playground', element: <PlaygroundPage /> },
       { path: '*', element: <NotFoundPage /> },

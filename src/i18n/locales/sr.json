@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Podešavanja",
+    "guide": "Vodič",
     "playground": "Poligon",
     "glossary": "Rečnik",
     "main": "Glavni meni"
@@ -118,6 +119,155 @@
       "mouse-acceleration": "Klik zaključava miš · Levi klik baca · Esc pušta miš",
       "invert-y": "Klik zaključava miš · Pomeraj miš da letiš · Esc pušta miš",
       "vibration": "Jugo vozi sam · Događaje pokrećeš dugmadima · Povezan kontroler vibrira"
+    }
+  },
+  "guide": {
+    "title": "Igra mi seče, šta prvo da smanjim?",
+    "lead": "Ne moraš sve na najniže. Nekoliko podešavanja troši većinu vremena, a ostala skoro ništa. Nađi svoj problem i menjaj jedno po jedno, odozgo nadole, dok igra ne proradi kako treba.",
+    "test": {
+      "title": "Prvo probaj ovo",
+      "text": "Spusti skalu renderovanja na 50% i gledaj FPS na istom mestu u igri. Ako skoči, koči te grafička kartica. Ako ostane skoro isti, koči te procesor, a tada pomažu druga podešavanja. Posle vrati skalu.",
+      "jumped": "FPS je skočio",
+      "same": "Skoro je isti"
+    },
+    "question": "Šta se tačno dešava?",
+    "gain": "Dobitak u brzini",
+    "loss": "Gubitak u izgledu",
+    "metersNote": "Procene važe za tipičnu noviju igru. Redosled se od igre do igre malo menja, pa posle svake promene pogledaj FPS.",
+    "skip": "Ovo ne diraj",
+    "measure": {
+      "title": "Izmeri na svojoj grafičkoj",
+      "text": "Poligon spušta jedno po jedno podešavanje i pokazuje koliko milisekundi svako troši baš na tvom računaru.",
+      "link": "Otvori Poligon"
+    },
+    "problems": {
+      "gpu": {
+        "title": "FPS je stalno nizak",
+        "sign": "Svuda je sporo, a niža rezolucija pomaže.",
+        "intro": "Koči te grafička kartica: ne stiže da oboji sve piksele. Kreni od onoga što je najskuplje, a najteže se primeti.",
+        "steps": {
+          "ray-tracing": {
+            "do": "Isključi ga ili ostavi samo jedan efekat.",
+            "why": "Obično najskuplja opcija u meniju. Više efekata zajedno može da prepolovi FPS."
+          },
+          "upscaling": {
+            "do": "Uključi nivo Kvalitet.",
+            "why": "Igra crta manje piksela, a slika ostaje skoro ista. Često donese 30 do 50% više FPS‑a."
+          },
+          "shadows": {
+            "do": "Sa Ultra na Visoko, a ako treba i na Srednje.",
+            "why": "Ultra dodaje oštrinu koju vidiš tek kad staneš i tražiš je."
+          },
+          "global-illumination": {
+            "do": "Spusti za jedan nivo.",
+            "why": "Razlika između najvišeg i srednjeg nivoa je često mala, a dobitak veliki."
+          },
+          "volumetrics": {
+            "do": "Stavi na Nisko, ali nemoj da isključuješ.",
+            "why": "Snopovi svetla ostaju, a štediš najveći deo cene."
+          },
+          "reflections": {
+            "do": "Ostavi SSR na srednjem nivou.",
+            "why": "Ray tracing refleksije su mnogo skuplje. Van mokrih ulica i stakla razliku jedva vidiš."
+          },
+          "anti-aliasing": {
+            "do": "Umesto MSAA 8x uzmi 2x, TAA ili SMAA.",
+            "why": "MSAA je skup na visokoj rezoluciji. Ako već koristiš upscaling, on sam uglađuje ivice."
+          },
+          "ambient-occlusion": {
+            "do": "Prvo smanji kvalitet, a isključi ga tek na kraju.",
+            "why": "Troši malo, a bez njega predmeti izgledaju kao da lebde."
+          },
+          "resolution": {
+            "do": "Tek ako igra nema upscaling: spusti skalu na 75 do 85%.",
+            "why": "Donosi najviše FPS-a, ali cela slika postaje mutnija. Zato je na kraju."
+          }
+        },
+        "skip": "Troše malo, pa njihovo gašenje samo kvari sliku. Teksture smanji jedino ako nemaš dovoljno video memorije."
+      },
+      "cpu": {
+        "title": "FPS pada u gradu i gužvi",
+        "sign": "Niža rezolucija ne menja skoro ništa.",
+        "intro": "Koči te procesor: ne stiže da pripremi sve što treba nacrtati. Pomaže samo ono što smanjuje broj predmeta u sceni.",
+        "steps": {
+          "draw-distance": {
+            "do": "Spusti za jedan ili dva nivoa.",
+            "why": "Manje predmeta za pripremu. Ovo najviše rasterećuje procesor."
+          },
+          "shadows": {
+            "do": "Smanji ih, a naročito udaljenost senki ako je igra ima.",
+            "why": "Svaka senka traži da se predmeti pošalju grafičkoj još jednom."
+          },
+          "ray-tracing": {
+            "do": "Isključi ga.",
+            "why": "Procesor za njega stalno osvežava podatke o svemu što se pomera."
+          },
+          "field-of-view": {
+            "do": "Ako je iznad 100°, vrati ga na 90°.",
+            "why": "U užem pogledu ima manje predmeta za crtanje."
+          },
+          "frame-rate-limit": {
+            "do": "Ograniči FPS na vrednost koju igra može stalno da drži.",
+            "why": "Ne ubrzava igru, ali je stabilnih 60 prijatnije od skakanja između 50 i 90."
+          },
+          "frame-generation": {
+            "do": "Uključi ga ako već imaš oko 60 pravih FPS-a i brz ekran.",
+            "why": "Dodatne frejmove pravi grafička, bez procesora. Komande zato malo kasne."
+          }
+        },
+        "skip": "Ova podešavanja opterećuju grafičku karticu. Ako te koči procesor, od njihovog smanjivanja ne dobijaš skoro ništa."
+      },
+      "stutter": {
+        "title": "Povremeno zastane",
+        "sign": "FPS je dobar, ali igra trzne kad se okreneš ili uđeš u novu oblast.",
+        "intro": "Najčešće je puna video memorija ili su frejmovi neravnomerni. Trzanje samo prvih nekoliko minuta posle instalacije ili novog drajvera je obično priprema šejdera i prođe samo.",
+        "steps": {
+          "texture-quality": {
+            "do": "Spusti za jedan nivo i ponovo pokreni igru.",
+            "why": "Kad teksture ne staju u video memoriju, igra ih stalno prebacuje i zastaje."
+          },
+          "ray-tracing": {
+            "do": "Isključi ga.",
+            "why": "Zauzima i do gigabajta video memorije ili više, a opterećuje i procesor."
+          },
+          "frame-generation": {
+            "do": "Isključi ga ako ti je memorija puna.",
+            "why": "I ono zauzima nekoliko stotina megabajta."
+          },
+          "vsync": {
+            "do": "Probaj Adaptivno ili G-Sync i FreeSync ako ih imaš.",
+            "why": "Sa običnim V-Syncom FPS može da padne sa 60 pravo na 30 čim igra malo uspori."
+          },
+          "frame-rate-limit": {
+            "do": "Postavi ga malo ispod proseka koji imaš.",
+            "why": "Ravnomerni frejmovi izgledaju glađe od većeg broja koji stalno skače."
+          }
+        },
+        "skip": "Ne troše primetno memoriju i ne izazivaju zastajkivanje, pa ih ostavi kako jesu."
+      },
+      "response": {
+        "title": "Slika se cepa ili komande kasne",
+        "sign": "FPS je u redu, a igra ipak ne deluje kako treba.",
+        "intro": "Ovde nije problem brzina, nego način na koji frejmovi stižu do ekrana.",
+        "steps": {
+          "vsync": {
+            "do": "Cepa se slika: uključi ga. Kasne komande: isključi ga.",
+            "why": "V-Sync sprečava cepanje tako što frejm čeka monitor, a to čekanje osećaš kao kašnjenje. G-Sync i FreeSync rešavaju oba problema."
+          },
+          "frame-rate-limit": {
+            "do": "Postavi ga nekoliko frejmova ispod onoga što igra dostiže.",
+            "why": "Kad je grafička stalno na 100%, frejmovi čekaju u redu i komande kasne."
+          },
+          "frame-generation": {
+            "do": "Isključi ga.",
+            "why": "Slika je glađa, ali igra reaguje sporije nego bez njega."
+          },
+          "display-mode": {
+            "do": "Umesto prozora izaberi Bez okvira ili Ceo ekran.",
+            "why": "U prozoru frejm može da čeka još jedno osvežavanje, na 60 Hz do 16,7 ms."
+          }
+        }
+      }
     }
   },
   "glossary": {

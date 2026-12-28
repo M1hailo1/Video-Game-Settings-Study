@@ -114,3 +114,18 @@
   display: grid;
   grid-template-columns: repeat(3, 1fr);
 }
+
+/* the smallest window of the desktop app still has to fit every icon */
+@media (max-height: 680px) {
+  .item {
+    height: 36px;
+  }
+
+  .toggle {
+    margin-bottom: 4px;
+  }
+
+  .lang button {
+    min-height: 26px;
+  }
+}
