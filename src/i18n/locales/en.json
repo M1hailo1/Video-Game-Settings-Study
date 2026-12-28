@@ -56,7 +56,8 @@
   "settingPage": {
     "readMore": "Read the theory below",
     "theoryHeading": "The theory",
-    "theoryPlaceholder": "The explanation for this setting is being written."
+    "theoryPlaceholder": "The explanation for this setting is being written.",
+    "related": "See also"
   },
   "glance": {
     "heading": "At a glance",

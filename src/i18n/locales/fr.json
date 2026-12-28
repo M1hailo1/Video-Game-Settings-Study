@@ -56,7 +56,8 @@
   "settingPage": {
     "readMore": "Lire la théorie plus bas",
     "theoryHeading": "La théorie",
-    "theoryPlaceholder": "L'explication de ce réglage est en cours d'écriture."
+    "theoryPlaceholder": "L'explication de ce réglage est en cours d'écriture.",
+    "related": "Voir aussi"
   },
   "glance": {
     "heading": "En bref",

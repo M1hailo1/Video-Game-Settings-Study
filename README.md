@@ -20,7 +20,7 @@ Every PC game has an options menu full of terms like _anti-aliasing_, _anisotrop
 - [x] Setting levels (Off / Low / Medium / High / Ultra, 2x / 4x / 8x…), not just on/off
 - [x] Optional before/after comparison slider
 - [x] FPS / frame time indicator
-- [x] Theory section for each setting: what it is, how it works, performance cost, when to use it
+- [x] Theory section for each setting: what it is, how it works, performance cost, when to use it, and links to related settings
 - [x] Serbian (Latin), English, German and French language switch, remembered between visits
 - [x] Dark theme (default) and light theme, remembered between visits
 - [x] Search across all settings, also by the names used in games
@@ -100,7 +100,8 @@ The file isn't digitally signed, so Windows may show a SmartScreen warning on th
 │   ├── App.jsx              Routes (which URL shows which page)
 │   ├── index.css            Global styles and theme colors (design tokens)
 │   ├── settings/
-│   │   └── registry.js      List of all settings: the site is generated from it
+│   │   ├── registry.js      List of all settings: the site is generated from it
+│   │   └── related.js       The "See also" links of each setting
 │   ├── i18n/
 │   │   ├── index.js         Translation setup and the list of languages
 │   │   └── locales/         en.json and sr.json, all text on the site
@@ -172,6 +173,7 @@ The file isn't digitally signed, so Windows may show a SmartScreen warning on th
 - **Hold or toggle demo:** a short obstacle course you play with A, S and D or with the buttons on the screen: sprint against strong wind, crouch through a tunnel and aim at a target. Each action can be set to hold or toggle. The rules live in `game.js` without any graphics: it gets the buttons that are down, turns them into active actions and moves the character, and it counts how long your fingers were holding buttons and how many times you pressed. Until you press something, a simple bot plays with the same settings, so you can compare the numbers of both ways.
 - **Theory text:** each setting's explanation is a Markdown file per language in `src/theory/` (e.g. `resolution.en.md`, `resolution.sr.md`, `resolution.de.md` and `resolution.fr.md`), so long text is easy to write and review. Vite's `import.meta.glob` finds the files, and only the one for the current page and language is downloaded. `react-markdown` turns it into React elements (no raw HTML is injected), and `remark-gfm` adds table support. If a translation is missing, the English file is shown.
 - **"At a glance" card:** next to the theory, a card sums up each setting: its performance and video memory cost on a scale of 1 to 5 (kept in `costs` in `src/settings/registry.js`), what it improves, a recommendation and the other names games use for it (in the locale files under `settings.<id>.glance`). On wide screens it sits in a column on the right and stays in view while you scroll (`position: sticky`); on narrower ones it moves above the text.
+- **See also:** the theory ends with three related settings (`src/settings/related.js`), so you can go from one demo to the next without returning to the home page. They are chosen by hand: settings that do the same job, depend on each other or are easy to mix up.
 - **FPS meter:** counts rendered frames every half second (only frames that actually drew something, so a demo that skips frames shows its real rate) and shows frames per second and milliseconds per frame. It writes the number straight into the page instead of using React state, because re-rendering React on every frame would itself cost performance. The FPS is capped by your monitor's refresh rate (e.g. 60 or 144), so the _frame time_ is the more honest number for comparing settings.
 - **Lazy loading:** Three.js is large (~250 kB gzipped), so demos are loaded with `React.lazy` only when a setting page is opened. The home page stays light. Each setting's demo is registered in `src/demos/index.js`; settings without one show a generic preview scene.
 

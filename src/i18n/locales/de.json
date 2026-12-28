@@ -56,7 +56,8 @@
   "settingPage": {
     "readMore": "Zur Theorie weiter unten",
     "theoryHeading": "Die Theorie",
-    "theoryPlaceholder": "Die Erklärung zu dieser Einstellung ist in Arbeit."
+    "theoryPlaceholder": "Die Erklärung zu dieser Einstellung ist in Arbeit.",
+    "related": "Siehe auch"
   },
   "glance": {
     "heading": "Auf einen Blick",

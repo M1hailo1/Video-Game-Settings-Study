@@ -57,7 +57,8 @@
   "settingPage": {
     "readMore": "Pročitaj teoriju ispod",
     "theoryHeading": "Teorija",
-    "theoryPlaceholder": "Objašnjenje za ovo podešavanje je u pripremi."
+    "theoryPlaceholder": "Objašnjenje za ovo podešavanje je u pripremi.",
+    "related": "Pogledaj i"
   },
   "glance": {
     "heading": "Ukratko",

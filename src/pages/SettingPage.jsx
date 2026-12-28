@@ -2,6 +2,7 @@ import { lazy, Suspense } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useParams } from 'react-router'
 import GlanceCard from '../components/GlanceCard.jsx'
+import RelatedSettings from '../components/RelatedSettings.jsx'
 import { demos, PreviewDemo } from '../demos/index.js'
 import { getSettingById } from '../settings/registry.js'
 import ViewerGuard from '../viewer/ViewerGuard.jsx'
@@ -64,6 +65,7 @@ function SettingPage() {
           <h2 id="theory-heading">{t('settingPage.theoryHeading')}</h2>
           <Suspense fallback={null}>
             <Theory id={setting.id} />
+            <RelatedSettings id={setting.id} />
           </Suspense>
         </div>
         <div className={styles.theorySide}>
