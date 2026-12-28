@@ -1,0 +1,54 @@
+.page {
+  max-width: 1040px;
+  padding-block: 48px 72px;
+}
+
+.page h1 {
+  font-size: 2.2rem;
+  letter-spacing: -0.02em;
+}
+
+.lead {
+  max-width: 68ch;
+  margin-top: 12px;
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}
+
+.page h2 {
+  margin: 36px 0 14px;
+  font-size: 1.2rem;
+}
+
+.terms {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 12px;
+  margin: 0;
+}
+
+.term {
+  padding: 16px 18px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.term[data-chosen] {
+  border-color: var(--color-accent);
+  background: var(--color-accent-soft);
+}
+
+.term dt {
+  font-weight: 700;
+}
+
+.term dd {
+  margin: 4px 0 0;
+}
+
+.term .see {
+  margin-top: 8px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}

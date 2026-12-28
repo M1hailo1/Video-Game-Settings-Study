@@ -2,6 +2,7 @@
   "nav": {
     "settings": "Podešavanja",
     "playground": "Poligon",
+    "glossary": "Rečnik",
     "main": "Glavni meni"
   },
   "rail": {
@@ -117,6 +118,144 @@
       "mouse-acceleration": "Klik zaključava miš · Levi klik baca · Esc pušta miš",
       "invert-y": "Klik zaključava miš · Pomeraj miš da letiš · Esc pušta miš",
       "vibration": "Jugo vozi sam · Događaje pokrećeš dugmadima · Povezan kontroler vibrira"
+    }
+  },
+  "glossary": {
+    "title": "Mali rečnik pojmova",
+    "lead": "Kratka objašnjenja reči koje se pojavljuju u teoriji. Ne treba ti nikakvo predznanje.",
+    "whole": "Ceo rečnik",
+    "see": "Vidi u demou:",
+    "groups": {
+      "picture": "Slika na ekranu",
+      "computer": "Računar",
+      "drawing": "Kako igra crta",
+      "playing": "Igranje i zvuk"
+    },
+    "terms": {
+      "pixel": {
+        "name": "Piksel",
+        "text": "Najmanja tačka slike na ekranu. Ekran 1920 × 1080 ima ih oko dva miliona, a igra mora da izračuna boju svake, mnogo puta u sekundi."
+      },
+      "resolution": {
+        "name": "Rezolucija",
+        "text": "Broj piksela od kojih se sastoji slika, na primer 1920 po širini i 1080 po visini. Više piksela daje oštriju sliku, ali i više posla grafičkoj kartici."
+      },
+      "frame": {
+        "name": "Frejm",
+        "text": "Jedna nacrtana slika. Igra ih crta jednu za drugom, kao sličice na filmskoj traci, pa oko vidi pokret."
+      },
+      "fps": {
+        "name": "FPS",
+        "text": "Broj frejmova u sekundi (frames per second). Oko 30 je dovoljno za mirne igre, a od 60 naviše pokret izgleda glatko."
+      },
+      "refreshRate": {
+        "name": "Osvežavanje ekrana (Hz)",
+        "text": "Koliko puta u sekundi ekran može da promeni sliku. Ekran od 60 Hz to radi 60 puta, pa više od 60 slika u sekundi ne može ni da prikaže u celosti."
+      },
+      "latency": {
+        "name": "Kašnjenje komandi",
+        "text": "Vreme od pritiska na dugme do trenutka kad se to vidi na ekranu. Meri se u milisekundama (ms). Kad je veliko, igra deluje tromo."
+      },
+      "nit": {
+        "name": "Nit",
+        "text": "Jedinica za jačinu svetla koje daje ekran. Običan monitor daje oko 300 nita, a dobar HDR ekran na najsvetlijim mestima preko 1000."
+      },
+      "aliasing": {
+        "name": "Aliasing",
+        "text": "Nazubljene, stepenaste ivice na kosim linijama. Nastaju zato što je slika sastavljena od kvadratića."
+      },
+      "ghosting": {
+        "name": "Ghosting",
+        "text": "Bledi trag iza predmeta koji se kreće. Nastaje kad igra u novu sliku umeša delove prethodnih koji više nisu na svom mestu."
+      },
+      "noise": {
+        "name": "Šum",
+        "text": "Sitne tačkice nasumične boje ili svetline, kao na fotografiji snimljenoj u mraku."
+      },
+      "gpu": {
+        "name": "Grafička kartica (GPU)",
+        "text": "Deo računara koji crta sliku. Radi hiljade jednostavnih računa istovremeno, pa za milione piksela stigne na vreme."
+      },
+      "cpu": {
+        "name": "Procesor (CPU)",
+        "text": "Glavni „mozak“ računara. U igri vodi pravila, protivnike i fiziku, i govori grafičkoj kartici šta da nacrta."
+      },
+      "vram": {
+        "name": "Video memorija (VRAM)",
+        "text": "Memorija na grafičkoj kartici. U njoj stoje teksture i sve drugo što treba za sliku. Kad se napuni, igra počinje da zastajkuje."
+      },
+      "bottleneck": {
+        "name": "Usko grlo",
+        "text": "Najsporiji deo, koji sve ostale tera da čekaju. Dok se on ne rastereti, smanjivanje drugih podešavanja ne ubrzava igru."
+      },
+      "engine": {
+        "name": "Endžin",
+        "text": "Gotov program na kome se igra pravi. Brine o crtanju, zvuku i fizici, pa ih autori ne pišu ispočetka. Poznati su Unreal i Unity."
+      },
+      "render": {
+        "name": "Renderovanje",
+        "text": "Pretvaranje 3D sveta u ravnu sliku za ekran. To je najveći deo posla grafičke kartice."
+      },
+      "texture": {
+        "name": "Tekstura",
+        "text": "Slika nalepljena na 3D predmet, kao tapeta na zid. Od nje cigla izgleda kao cigla, a ne kao siva kutija."
+      },
+      "texel": {
+        "name": "Teksel",
+        "text": "Jedan obojeni kvadratić teksture. Isto što i piksel, samo na slici koja je nalepljena na predmet."
+      },
+      "mipmap": {
+        "name": "Mipmapa",
+        "text": "Unapred smanjena kopija teksture. Za daleke predmete igra uzima manju kopiju, pa slika u daljini ne treperi."
+      },
+      "triangle": {
+        "name": "Trougao",
+        "text": "Osnovni deo svakog 3D predmeta. Auto, drvo i lice u igri sastavljeni su od hiljada malih trouglova."
+      },
+      "shader": {
+        "name": "Šejder (shader)",
+        "text": "Mali program koji grafička kartica izvrši za svaki piksel, da odredi njegovu boju. Njime se prave svetlo, senke, voda i većina efekata."
+      },
+      "sample": {
+        "name": "Uzorak",
+        "text": "Jedno merenje na jednom mestu, na primer boja u jednoj tački. Prosek više uzoraka daje tačniju i mirniju sliku, ali svaki dodatni košta."
+      },
+      "ray": {
+        "name": "Zrak",
+        "text": "Prava linija koju igra pusti kroz scenu da vidi na šta će naići. Tako prati put svetlosti, ili proverava da li nešto zaklanja sunce."
+      },
+      "motionVector": {
+        "name": "Vektor kretanja",
+        "text": "Podatak o tome koliko se i kuda neki piksel pomerio od prethodnog frejma. Pomoću njega igra zna gde šta da traži u staroj slici."
+      },
+      "shadowMap": {
+        "name": "Mapa senki (shadow map)",
+        "text": "Slika scene viđene iz ugla sunca ili lampe. Ono što se odatle ne vidi je u senci. Manja mapa daje kockastije senke."
+      },
+      "cubemap": {
+        "name": "Cubemap",
+        "text": "Šest slika okoline, po jedna za svaku stranu kocke. Igra ih napravi unapred, pa iz njih jeftino čita odraze."
+      },
+      "toneMapping": {
+        "name": "Tone mapping",
+        "text": "Prebacivanje jačine svetla iz igre u ono što ekran može da prikaže. Bez njega bi nebo i lampe bili samo bele mrlje."
+      },
+      "controller": {
+        "name": "Kontroler",
+        "text": "Uređaj sa palicama i dugmićima koji se drži obema rukama, kao kod konzola PlayStation i Xbox. Zove se i džojstik ili gejmped."
+      },
+      "hud": {
+        "name": "HUD",
+        "text": "Podaci ispisani preko slike igre: zdravlje, municija, mapa. Ime dolazi iz aviona (head-up display), gde pilot podatke vidi ne spuštajući pogled."
+      },
+      "crosshair": {
+        "name": "Nišan",
+        "text": "Mali znak na sredini ekrana koji pokazuje kuda igrač cilja."
+      },
+      "decibel": {
+        "name": "Decibel (dB)",
+        "text": "Jedinica za jačinu zvuka. Zvuk jači za 10 dB većini ljudi zvuči otprilike dvostruko glasnije."
+      }
     }
   },
   "playground": {

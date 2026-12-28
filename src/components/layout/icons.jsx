@@ -61,6 +61,15 @@ export function PlaygroundIcon() {
   )
 }
 
+export function GlossaryIcon() {
+  return (
+    <Icon>
+      <path d="M5 5a2 2 0 0 1 2-2h12v18H7a2 2 0 0 1-2-2zM5 19a2 2 0 0 1 2-2h12" />
+      <path d="M9 8h6" />
+    </Icon>
+  )
+}
+
 export function ChevronIcon() {
   return (
     <Icon>

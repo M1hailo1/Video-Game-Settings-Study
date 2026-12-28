@@ -4,7 +4,13 @@ import { Link, NavLink, useLocation } from 'react-router'
 import GitHubLink from '../GitHubLink.jsx'
 import LanguageSwitch from '../LanguageSwitch.jsx'
 import ThemeToggle from '../ThemeToggle.jsx'
-import { ChevronIcon, PlaygroundIcon, SearchIcon, SettingsIcon } from './icons.jsx'
+import {
+  ChevronIcon,
+  GlossaryIcon,
+  PlaygroundIcon,
+  SearchIcon,
+  SettingsIcon,
+} from './icons.jsx'
 import styles from './Rail.module.css'
 
 const itemClass = (active) => (active ? `${styles.item} ${styles.active}` : styles.item)
@@ -84,6 +90,15 @@ function Rail({ onSearch }) {
           <SettingsIcon />
           <span className={styles.label}>{t('nav.settings')}</span>
         </Link>
+        <NavLink
+          to="/glossary"
+          className={({ isActive }) => itemClass(isActive)}
+          title={tip(t('nav.glossary'))}
+          onClick={close}
+        >
+          <GlossaryIcon />
+          <span className={styles.label}>{t('nav.glossary')}</span>
+        </NavLink>
         <NavLink
           to="/playground"
           className={({ isActive }) => itemClass(isActive)}

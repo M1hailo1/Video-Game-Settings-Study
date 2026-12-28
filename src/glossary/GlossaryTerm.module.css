@@ -1,0 +1,49 @@
+.word {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted var(--color-accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  cursor: help;
+  /* a button normally can't be selected together with the text around it */
+  user-select: text;
+}
+
+.word:hover,
+.word:focus-visible {
+  color: var(--color-accent);
+}
+
+.box {
+  position: fixed;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 340px;
+  padding: 14px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card-hover);
+  font-size: 0.92rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--color-text);
+}
+
+.box strong {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.box a {
+  font-size: 0.85rem;
+}

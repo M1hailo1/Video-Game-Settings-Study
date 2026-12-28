@@ -2,6 +2,7 @@
   "nav": {
     "settings": "Réglages",
     "playground": "Bac à sable",
+    "glossary": "Glossaire",
     "main": "Menu principal"
   },
   "rail": {
@@ -116,6 +117,144 @@
       "mouse-acceleration": "Clique pour verrouiller la souris · Clic gauche : lancer · Échap la libère",
       "invert-y": "Clique pour verrouiller la souris · Bouge-la pour voler · Échap la libère",
       "vibration": "La Yugo roule toute seule · Les boutons lancent des événements · Une manette connectée vibre"
+    }
+  },
+  "glossary": {
+    "title": "Petit glossaire",
+    "lead": "De courtes explications des mots utilisés dans la théorie. Aucune connaissance préalable n'est nécessaire.",
+    "whole": "Tout le glossaire",
+    "see": "À voir dans la démo :",
+    "groups": {
+      "picture": "L'image à l'écran",
+      "computer": "L'ordinateur",
+      "drawing": "Comment un jeu dessine",
+      "playing": "Jouer et le son"
+    },
+    "terms": {
+      "pixel": {
+        "name": "Pixel",
+        "text": "Le plus petit point de l'image sur un écran. Un écran 1920 × 1080 en compte environ deux millions, et le jeu doit calculer la couleur de chacun de nombreuses fois par seconde."
+      },
+      "resolution": {
+        "name": "Résolution",
+        "text": "Le nombre de pixels qui composent une image, par exemple 1920 en largeur et 1080 en hauteur. Plus de pixels donnent une image plus nette, mais aussi plus de travail à la carte graphique."
+      },
+      "frame": {
+        "name": "Image (frame)",
+        "text": "Une seule image dessinée. Le jeu les dessine l'une après l'autre, comme sur une pellicule de film, et l'œil voit un mouvement."
+      },
+      "fps": {
+        "name": "FPS",
+        "text": "Le nombre d'images par seconde (frames per second). Environ 30 suffisent pour un jeu calme, et à partir de 60 le mouvement paraît fluide."
+      },
+      "refreshRate": {
+        "name": "Fréquence de rafraîchissement (Hz)",
+        "text": "Combien de fois par seconde un écran peut changer d'image. Un écran 60 Hz le fait 60 fois, il ne peut donc pas montrer plus de 60 images entières par seconde."
+      },
+      "latency": {
+        "name": "Latence",
+        "text": "Le temps entre l'appui sur un bouton et le moment où on le voit à l'écran. Elle se mesure en millisecondes (ms). Quand elle est longue, le jeu paraît lourd."
+      },
+      "nit": {
+        "name": "Nit",
+        "text": "L'unité de luminosité d'un écran. Un moniteur ordinaire donne environ 300 nits, et un bon écran HDR plus de 1000 aux endroits les plus lumineux."
+      },
+      "aliasing": {
+        "name": "Crénelage (aliasing)",
+        "text": "Des bords en escalier sur les lignes obliques. Ils apparaissent parce que l'image est faite de petits carrés."
+      },
+      "ghosting": {
+        "name": "Ghosting",
+        "text": "Une traînée pâle derrière ce qui bouge. Elle apparaît quand le jeu mélange à la nouvelle image des morceaux des précédentes qui ne sont plus à leur place."
+      },
+      "noise": {
+        "name": "Bruit",
+        "text": "De minuscules points de couleur ou de luminosité aléatoire, comme sur une photo prise dans le noir."
+      },
+      "gpu": {
+        "name": "Carte graphique (GPU)",
+        "text": "La partie de l'ordinateur qui dessine l'image. Elle fait des milliers de calculs simples à la fois, et peut ainsi suivre des millions de pixels."
+      },
+      "cpu": {
+        "name": "Processeur (CPU)",
+        "text": "Le « cerveau » de l'ordinateur. Dans un jeu, il gère les règles, les ennemis et la physique, et dit à la carte graphique quoi dessiner."
+      },
+      "vram": {
+        "name": "Mémoire vidéo (VRAM)",
+        "text": "La mémoire de la carte graphique. Elle garde les textures et tout ce qu'il faut pour l'image. Quand elle est pleine, le jeu commence à saccader."
+      },
+      "bottleneck": {
+        "name": "Goulot d'étranglement",
+        "text": "La partie la plus lente, qui fait attendre toutes les autres. Tant qu'elle n'est pas soulagée, baisser d'autres réglages n'accélère pas le jeu."
+      },
+      "engine": {
+        "name": "Moteur de jeu",
+        "text": "Un programme tout prêt sur lequel on construit un jeu. Il s'occupe du dessin, du son et de la physique, pour ne pas les réécrire à chaque fois. Les plus connus sont Unreal et Unity."
+      },
+      "render": {
+        "name": "Rendu",
+        "text": "La transformation du monde 3D en une image plate pour l'écran. C'est l'essentiel du travail de la carte graphique."
+      },
+      "texture": {
+        "name": "Texture",
+        "text": "Une image collée sur un objet 3D, comme du papier peint sur un mur. Grâce à elle, une brique ressemble à une brique et non à une boîte grise."
+      },
+      "texel": {
+        "name": "Texel",
+        "text": "Un petit carré coloré d'une texture. La même chose qu'un pixel, mais dans l'image collée sur un objet."
+      },
+      "mipmap": {
+        "name": "Mipmap",
+        "text": "Une copie réduite d'une texture, préparée à l'avance. Pour les objets lointains, le jeu prend une copie plus petite, et l'image ne scintille pas au loin."
+      },
+      "triangle": {
+        "name": "Triangle",
+        "text": "L'élément de base de tout objet 3D. Dans un jeu, une voiture, un arbre ou un visage est fait de milliers de petits triangles."
+      },
+      "shader": {
+        "name": "Shader",
+        "text": "Un petit programme que la carte graphique exécute pour chaque pixel afin de décider de sa couleur. La lumière, les ombres, l'eau et la plupart des effets sont faits ainsi."
+      },
+      "sample": {
+        "name": "Échantillon",
+        "text": "Une mesure à un endroit, par exemple la couleur en un point. La moyenne de plusieurs échantillons donne une image plus juste et plus calme, mais chacun coûte du temps."
+      },
+      "ray": {
+        "name": "Rayon",
+        "text": "Une ligne droite que le jeu envoie dans la scène pour voir ce qu'elle rencontre. Il suit ainsi le chemin de la lumière, ou vérifie si quelque chose cache le soleil."
+      },
+      "motionVector": {
+        "name": "Vecteur de mouvement",
+        "text": "L'indication de la distance et de la direction parcourues par un pixel depuis l'image précédente. Le jeu sait ainsi où chercher dans l'ancienne image."
+      },
+      "shadowMap": {
+        "name": "Carte d'ombres (shadow map)",
+        "text": "Une image de la scène vue depuis le soleil ou une lampe. Ce qui n'est pas visible de là est dans l'ombre. Une carte plus petite donne des ombres plus carrées."
+      },
+      "cubemap": {
+        "name": "Cubemap",
+        "text": "Six images des alentours, une pour chaque face d'un cube. Le jeu les prépare à l'avance, puis y lit les reflets à peu de frais."
+      },
+      "toneMapping": {
+        "name": "Tone mapping",
+        "text": "L'adaptation de la luminosité du monde du jeu à ce qu'un écran peut montrer. Sans lui, le ciel et les lampes ne seraient que des taches blanches."
+      },
+      "controller": {
+        "name": "Manette",
+        "text": "Un appareil avec des sticks et des boutons qu'on tient à deux mains, comme celles des consoles PlayStation et Xbox."
+      },
+      "hud": {
+        "name": "HUD",
+        "text": "Les informations affichées par-dessus le jeu : santé, munitions, carte. Le nom vient des avions (head-up display), où le pilote voit les données sans baisser les yeux."
+      },
+      "crosshair": {
+        "name": "Réticule",
+        "text": "Un petit repère au milieu de l'écran qui montre où le joueur vise."
+      },
+      "decibel": {
+        "name": "Décibel (dB)",
+        "text": "L'unité du volume sonore. Pour la plupart des gens, un son plus fort de 10 dB paraît environ deux fois plus fort."
+      }
     }
   },
   "playground": {

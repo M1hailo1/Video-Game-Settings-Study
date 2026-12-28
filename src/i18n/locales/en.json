@@ -2,6 +2,7 @@
   "nav": {
     "settings": "Settings",
     "playground": "Playground",
+    "glossary": "Glossary",
     "main": "Main"
   },
   "rail": {
@@ -116,6 +117,144 @@
       "mouse-acceleration": "Click to lock the mouse · Left click throws · Esc frees it",
       "invert-y": "Click to lock the mouse · Move it to fly · Esc frees it",
       "vibration": "The Yugo drives itself · The buttons start events · A connected controller vibrates"
+    }
+  },
+  "glossary": {
+    "title": "A small glossary",
+    "lead": "Short explanations of the words used in the theory. You don't need to know anything beforehand.",
+    "whole": "Whole glossary",
+    "see": "See it in the demo:",
+    "groups": {
+      "picture": "The picture on the screen",
+      "computer": "The computer",
+      "drawing": "How a game draws",
+      "playing": "Playing and sound"
+    },
+    "terms": {
+      "pixel": {
+        "name": "Pixel",
+        "text": "The smallest dot of the picture on a screen. A 1920 × 1080 screen has about two million, and the game has to work out the color of each one many times per second."
+      },
+      "resolution": {
+        "name": "Resolution",
+        "text": "The number of pixels a picture is made of, for example 1920 across and 1080 down. More pixels give a sharper picture, but also more work for the graphics card."
+      },
+      "frame": {
+        "name": "Frame",
+        "text": "One drawn picture. A game draws them one after another, like the pictures on a strip of film, and the eye sees movement."
+      },
+      "fps": {
+        "name": "FPS",
+        "text": "Frames per second: how many pictures the game draws each second. About 30 is enough for slow games, and from 60 up movement looks smooth."
+      },
+      "refreshRate": {
+        "name": "Refresh rate (Hz)",
+        "text": "How many times per second a screen can change its picture. A 60 Hz screen does it 60 times, so it can't show more than 60 whole pictures per second."
+      },
+      "latency": {
+        "name": "Input lag",
+        "text": "The time from pressing a button to seeing it on the screen. It's measured in milliseconds (ms). When it's long, the game feels sluggish."
+      },
+      "nit": {
+        "name": "Nit",
+        "text": "The unit for how bright a screen is. An ordinary monitor gives about 300 nits, and a good HDR screen over 1000 in its brightest spots."
+      },
+      "aliasing": {
+        "name": "Aliasing",
+        "text": "Jagged edges that look like stairs on slanted lines. They appear because the picture is made of small squares."
+      },
+      "ghosting": {
+        "name": "Ghosting",
+        "text": "A faint trail behind something that moves. It appears when the game mixes parts of earlier pictures into the new one and they no longer fit."
+      },
+      "noise": {
+        "name": "Noise",
+        "text": "Tiny dots of random color or brightness, like in a photo taken in the dark."
+      },
+      "gpu": {
+        "name": "Graphics card (GPU)",
+        "text": "The part of a computer that draws the picture. It does thousands of simple calculations at once, so it can keep up with millions of pixels."
+      },
+      "cpu": {
+        "name": "Processor (CPU)",
+        "text": "The main \"brain\" of a computer. In a game it runs the rules, the enemies and the physics, and tells the graphics card what to draw."
+      },
+      "vram": {
+        "name": "Video memory (VRAM)",
+        "text": "The memory on the graphics card. It holds the textures and everything else the picture needs. When it's full, the game starts to stutter."
+      },
+      "bottleneck": {
+        "name": "Bottleneck",
+        "text": "The slowest part, which makes all the others wait. Until it gets less work, lowering other settings doesn't speed the game up."
+      },
+      "engine": {
+        "name": "Engine",
+        "text": "A ready-made program that games are built on. It takes care of drawing, sound and physics, so the authors don't write them from scratch. Unreal and Unity are well known."
+      },
+      "render": {
+        "name": "Rendering",
+        "text": "Turning the 3D world into a flat picture for the screen. It's most of what the graphics card does."
+      },
+      "texture": {
+        "name": "Texture",
+        "text": "A picture stuck onto a 3D object, like wallpaper on a wall. It makes a brick look like a brick and not like a gray box."
+      },
+      "texel": {
+        "name": "Texel",
+        "text": "One colored square of a texture. The same as a pixel, only in the picture that is stuck onto an object."
+      },
+      "mipmap": {
+        "name": "Mipmap",
+        "text": "A smaller copy of a texture, made in advance. For distant objects the game uses a smaller copy, so the picture doesn't shimmer far away."
+      },
+      "triangle": {
+        "name": "Triangle",
+        "text": "The building block of every 3D object. A car, a tree or a face in a game is made of thousands of small triangles."
+      },
+      "shader": {
+        "name": "Shader",
+        "text": "A small program that the graphics card runs for every pixel to decide its color. Light, shadows, water and most effects are made with them."
+      },
+      "sample": {
+        "name": "Sample",
+        "text": "One measurement in one place, for example the color at one point. The average of several samples gives a more accurate and calmer picture, but every extra one costs time."
+      },
+      "ray": {
+        "name": "Ray",
+        "text": "A straight line the game sends through the scene to see what it runs into. This is how it follows the path of light, or checks whether something blocks the sun."
+      },
+      "motionVector": {
+        "name": "Motion vector",
+        "text": "A note of how far and in which direction a pixel has moved since the last frame. It tells the game where to look for things in the old picture."
+      },
+      "shadowMap": {
+        "name": "Shadow map",
+        "text": "A picture of the scene seen from the sun or a lamp. Whatever can't be seen from there is in shadow. A smaller map gives blockier shadows."
+      },
+      "cubemap": {
+        "name": "Cubemap",
+        "text": "Six pictures of the surroundings, one for each side of a cube. The game makes them in advance and then reads reflections from them cheaply."
+      },
+      "toneMapping": {
+        "name": "Tone mapping",
+        "text": "Squeezing the brightness of the game world into what a screen can show. Without it the sky and lamps would be plain white patches."
+      },
+      "controller": {
+        "name": "Controller",
+        "text": "A device with sticks and buttons held in both hands, like the ones for PlayStation and Xbox consoles. It's also called a gamepad."
+      },
+      "hud": {
+        "name": "HUD",
+        "text": "Information drawn over the game: health, ammo, a map. The name comes from aircraft (head-up display), where the pilot sees the data without looking down."
+      },
+      "crosshair": {
+        "name": "Crosshair",
+        "text": "A small mark in the middle of the screen that shows where the player is aiming."
+      },
+      "decibel": {
+        "name": "Decibel (dB)",
+        "text": "The unit for how loud a sound is. To most people, a sound that is 10 dB stronger seems about twice as loud."
+      }
     }
   },
   "playground": {
