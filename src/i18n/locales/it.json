@@ -1,0 +1,2700 @@
+{
+  "nav": {
+    "settings": "Impostazioni",
+    "guide": "Guida",
+    "playground": "Area di prova",
+    "glossary": "Glossario",
+    "main": "Principale"
+  },
+  "mainMenu": {
+    "name": "Menu principale",
+    "continue": "Continua",
+    "quit": "Esci",
+    "about": {
+      "continue": "Torna all'ultima impostazione che hai aperto.",
+      "settings": "{{total}} impostazioni, ognuna con la sua scena 3D e la spiegazione.",
+      "playground": "Combina le impostazioni in un'unica scena e misura quanto costa ognuna sulla tua scheda video.",
+      "guide": "Il gioco va a scatti? Guarda cosa abbassare per primo.",
+      "glossary": "Cosa significano fotogramma, shader, mipmap e altre parole della teoria.",
+      "quit": "Chiudi l'app."
+    }
+  },
+  "rail": {
+    "expand": "Espandi la barra laterale",
+    "collapse": "Riduci la barra laterale"
+  },
+  "search": {
+    "title": "Cerca",
+    "placeholder": "Cerca un'impostazione, es. ombre o DLSS",
+    "alias": "Detto anche: {{alias}}",
+    "empty": "Nessuna impostazione trovata. Prova con una parola più corta o con un nome preso da un gioco.",
+    "count_one": "{{count}} impostazione",
+    "count_other": "{{count}} impostazioni",
+    "close": "Chiudi"
+  },
+  "theme": {
+    "light": "Tema chiaro",
+    "dark": "Tema scuro",
+    "toLight": "Passa al tema chiaro",
+    "toDark": "Passa al tema scuro"
+  },
+  "language": {
+    "label": "Lingua",
+    "soon": "In arrivo"
+  },
+  "github": {
+    "short": "Codice sorgente",
+    "label": "Codice sorgente su GitHub"
+  },
+  "home": {
+    "title": "Cosa fa <hl>davvero</hl> quell'opzione?",
+    "lead": "Scegli un'impostazione, cambiala in una scena 3D dal vivo e guarda la differenza con i tuoi occhi.",
+    "menu": {
+      "tabs": "Categorie delle impostazioni",
+      "soon": "Presto",
+      "empty": "Le impostazioni della categoria {{category}} arriveranno più avanti. Quelle di grafica sono già pronte da esplorare.",
+      "emptyAction": "Vai a Grafica",
+      "planned": "In arrivo",
+      "open": "Apri",
+      "prev": "Livello precedente di {{name}}",
+      "next": "Livello successivo di {{name}}",
+      "previewLabel": "Impostazione selezionata",
+      "levels": "Livelli",
+      "keyTabs": "Cambia scheda",
+      "keySelect": "Seleziona",
+      "keyChange": "Cambia livello",
+      "keyOpen": "Apri",
+      "keySearch": "Cerca",
+      "heavy": "Questa demo può impegnare parecchio la scheda video, soprattutto su un computer meno potente."
+    }
+  },
+  "settingPage": {
+    "readMore": "Leggi la teoria qui sotto",
+    "theoryHeading": "La teoria",
+    "theoryPlaceholder": "La spiegazione di questa impostazione è in fase di scrittura.",
+    "related": "Vedi anche"
+  },
+  "glance": {
+    "heading": "In breve",
+    "performance": "Costo in prestazioni",
+    "memory": "Memoria video",
+    "improves": "Migliora",
+    "recommended": "Consigliato",
+    "aliases": "Nei giochi si chiama anche",
+    "levels": ["Molto basso", "Basso", "Medio", "Alto", "Molto alto"]
+  },
+  "units": {
+    "mb": "MB",
+    "gb": "GB"
+  },
+  "viewer": {
+    "options": "Opzioni",
+    "optionsLabel": "Comandi dell'impostazione",
+    "noOptions": "Qui appariranno i comandi di questa impostazione. Per ora prova a muovere la telecamera.",
+    "resetView": "Ripristina vista",
+    "hint": "Trascina per ruotare · Rotellina per lo zoom · Trascina col destro per spostare",
+    "loading": "Caricamento della scena 3D…",
+    "fpsTitle": "Fotogrammi al secondo e tempo per fotogramma",
+    "compare": "Confronta",
+    "off": "Disattivato",
+    "on": "Attivato",
+    "fpsHidden": "FPS nascosti durante il confronto",
+    "fpsHiddenTitle": "I due lati vengono disegnati insieme, quindi il numero di FPS non sarebbe preciso",
+    "dividerLabel": "Divisore del confronto",
+    "retry": "Riprova",
+    "problems": {
+      "unsupported": {
+        "title": "La vista 3D non può partire",
+        "text": "Serve WebGL2, che qui non è disponibile. Controlla che l'accelerazione hardware del browser sia attiva e che il driver della scheda video sia aggiornato. La teoria qui sotto funziona anche senza la vista 3D."
+      },
+      "lost": {
+        "title": "Il collegamento con la scheda video si è interrotto",
+        "text": "Succede quando il driver si riavvia, quando il computer esce dalla sospensione o quando la scena è troppo pesante. Di solito basta riprovare."
+      },
+      "crashed": {
+        "title": "La demo non è partita",
+        "text": "Qualcosa è andato storto durante il caricamento. Il pulsante ricarica la pagina, e la teoria qui sotto funziona anche senza la demo."
+      }
+    },
+    "hints": {
+      "deadzone": "Trascina ovunque per spingere la levetta · Esc la restituisce",
+      "aim-assist": "Clicca sulla scena per prendere i comandi · Esc li restituisce",
+      "field-of-view": "Trascina per guardarti intorno · Doppio clic per guardare avanti",
+      "ui-scale": "Muovi il cursore della distanza per avvicinarti o allontanarti",
+      "hold-toggle": "A: scatto · S: accovacciarsi · D: mira",
+      "difficulty": "Clicca sulla scena per combattere · Esc restituisce i comandi",
+      "hud": "Clicca sulla scena per prendere i comandi · Esc li restituisce",
+      "volumetrics": "Muovi il mouse per puntare la lampada · Trascina per ruotare la telecamera",
+      "draw-distance": "Trascina per guardarti intorno · Rotellina per il binocolo · Doppio clic per ripristinare la vista",
+      "camera-shake": "Trascina per guardarti intorno · Doppio clic per tornare a guardare avanti",
+      "mouse-sensitivity": "Clicca per bloccare il mouse · Clic sinistro spara · Clic destro ingrandisce · Esc lo libera",
+      "mouse-acceleration": "Clicca per bloccare il mouse · Clic sinistro lancia · Esc lo libera",
+      "invert-y": "Clicca per bloccare il mouse · Muovilo per volare · Esc lo libera",
+      "vibration": "La Yugo si guida da sola · I pulsanti avviano gli eventi · Un controller collegato vibra"
+    }
+  },
+  "guide": {
+    "title": "Il gioco va a scatti, cosa abbasso per primo?",
+    "lead": "Non serve mettere tutto al minimo. Poche impostazioni occupano la maggior parte del tempo, le altre quasi niente. Trova il tuo problema e cambia un'impostazione alla volta, dall'alto in basso, finché il gioco non va bene.",
+    "test": {
+      "title": "Prova prima questo",
+      "text": "Porta la scala di rendering al 50% e guarda gli FPS nello stesso punto del gioco. Se salgono di colpo, a frenarti è la scheda grafica. Se cambiano poco o niente, è il processore, e allora servono altre impostazioni. Poi rimetti la scala com'era.",
+      "jumped": "Gli FPS sono saliti",
+      "same": "Quasi uguali"
+    },
+    "question": "Che cosa succede di preciso?",
+    "gain": "Velocità guadagnata",
+    "loss": "Qualità persa",
+    "metersNote": "Sono stime per un tipico gioco recente. L'ordine cambia un po' da gioco a gioco, quindi controlla gli FPS dopo ogni modifica.",
+    "skip": "Queste lasciale stare",
+    "measure": {
+      "title": "Misura sulla tua scheda grafica",
+      "text": "L'area di prova abbassa le impostazioni una alla volta e mostra quanti millisecondi costa ognuna sul tuo computer.",
+      "link": "Apri l'area di prova"
+    },
+    "problems": {
+      "gpu": {
+        "title": "Gli FPS sono sempre bassi",
+        "sign": "È lento ovunque e una risoluzione più bassa aiuta.",
+        "intro": "A frenarti è la scheda grafica: non riesce a colorare tutti i pixel in tempo. Comincia da ciò che costa di più e si nota di meno.",
+        "steps": {
+          "ray-tracing": {
+            "do": "Disattivalo o tieni un solo effetto.",
+            "why": "Di solito è l'opzione più costosa del menu. Più effetti insieme possono dimezzare gli FPS."
+          },
+          "upscaling": {
+            "do": "Attiva il livello Qualità.",
+            "why": "Il gioco disegna meno pixel e l'immagine resta quasi uguale. Spesso porta dal 30 al 50% di FPS in più."
+          },
+          "shadows": {
+            "do": "Da Ultra ad Alto e, se serve, a Medio.",
+            "why": "Ultra aggiunge una nitidezza che vedi solo se ti fermi a cercarla."
+          },
+          "global-illumination": {
+            "do": "Scendi di un livello.",
+            "why": "La differenza tra il livello più alto e quello medio è spesso piccola, ma il guadagno è grande."
+          },
+          "volumetrics": {
+            "do": "Mettila su Basso, ma non disattivarla.",
+            "why": "I fasci di luce restano e risparmi la maggior parte del costo."
+          },
+          "reflections": {
+            "do": "Resta su SSR a livello medio.",
+            "why": "I riflessi in ray tracing costano molto di più. Lontano da strade bagnate e vetri la differenza si vede appena."
+          },
+          "anti-aliasing": {
+            "do": "Al posto di MSAA 8x usa 2x, TAA o SMAA.",
+            "why": "MSAA è costoso ad alta risoluzione. Se usi già l'upscaling, è lui a smussare i bordi."
+          },
+          "ambient-occlusion": {
+            "do": "Prima abbassa la qualità e disattivala solo alla fine.",
+            "why": "Costa poco, e senza sembra che gli oggetti galleggino."
+          },
+          "resolution": {
+            "do": "Solo se il gioco non ha l'upscaling: porta la scala tra il 75 e l'85%.",
+            "why": "È ciò che dà più FPS, ma tutta l'immagine diventa più sfocata. Per questo è in fondo."
+          }
+        },
+        "skip": "Costano poco, quindi disattivarle peggiora solo l'immagine. Abbassa le texture soltanto se la memoria video non basta."
+      },
+      "cpu": {
+        "title": "Gli FPS calano in città e tra la folla",
+        "sign": "Una risoluzione più bassa non cambia quasi niente.",
+        "intro": "A frenarti è il processore: non riesce a preparare in tempo tutto ciò che va disegnato. Aiuta solo ciò che riduce il numero di oggetti nella scena.",
+        "steps": {
+          "draw-distance": {
+            "do": "Scendi di uno o due livelli.",
+            "why": "Meno oggetti da preparare. È ciò che alleggerisce di più il processore."
+          },
+          "shadows": {
+            "do": "Abbassale, soprattutto la distanza delle ombre se il gioco la prevede.",
+            "why": "Per ogni ombra gli oggetti vanno inviati alla scheda grafica un'altra volta."
+          },
+          "ray-tracing": {
+            "do": "Disattivalo.",
+            "why": "Il processore deve aggiornare di continuo i dati di tutto ciò che si muove."
+          },
+          "field-of-view": {
+            "do": "Se supera i 100°, riportalo a 90°.",
+            "why": "In una visuale più stretta ci sono meno oggetti da disegnare."
+          },
+          "frame-rate-limit": {
+            "do": "Limita gli FPS a un valore che il gioco riesce sempre a tenere.",
+            "why": "Non velocizza il gioco, ma 60 stabili sono più piacevoli di un continuo saltare tra 50 e 90."
+          },
+          "frame-generation": {
+            "do": "Attivala se hai già circa 60 FPS reali e uno schermo veloce.",
+            "why": "I fotogrammi in più li crea la scheda grafica, senza il processore. In cambio i comandi rispondono un po' più tardi."
+          }
+        },
+        "skip": "Queste impostazioni pesano sulla scheda grafica. Se a frenarti è il processore, abbassarle non ti dà quasi niente."
+      },
+      "stutter": {
+        "title": "Ogni tanto si blocca un attimo",
+        "sign": "Gli FPS sono buoni, ma il gioco si inceppa quando ti giri o entri in una nuova zona.",
+        "intro": "Di solito la memoria video è piena o i fotogrammi arrivano in modo irregolare. Se succede solo nei primi minuti dopo l'installazione o un nuovo driver, in genere il gioco sta preparando gli shader e passa da solo.",
+        "steps": {
+          "texture-quality": {
+            "do": "Scendi di un livello e riavvia il gioco.",
+            "why": "Quando le texture non entrano nella memoria video, il gioco le sposta di continuo e si ferma."
+          },
+          "ray-tracing": {
+            "do": "Disattivalo.",
+            "why": "Occupa un gigabyte di memoria video o più, e pesa anche sul processore."
+          },
+          "frame-generation": {
+            "do": "Disattivala se la memoria è piena.",
+            "why": "Anche lei occupa qualche centinaio di megabyte."
+          },
+          "vsync": {
+            "do": "Prova Adattivo, oppure G-Sync e FreeSync se li hai.",
+            "why": "Con il V-Sync normale gli FPS possono scendere da 60 direttamente a 30 appena il gioco rallenta un po'."
+          },
+          "frame-rate-limit": {
+            "do": "Impostalo poco sotto la tua media.",
+            "why": "Fotogrammi regolari sembrano più fluidi di un numero più alto che cambia di continuo."
+          }
+        },
+        "skip": "Usano pochissima memoria e non causano blocchi, quindi lasciale come sono."
+      },
+      "response": {
+        "title": "L'immagine si spezza o i comandi sono in ritardo",
+        "sign": "Gli FPS vanno bene, ma il gioco non risponde come dovrebbe.",
+        "intro": "Qui il problema non è la velocità, ma il modo in cui i fotogrammi arrivano allo schermo.",
+        "steps": {
+          "vsync": {
+            "do": "Immagine spezzata: attivalo. Comandi in ritardo: disattivalo.",
+            "why": "Il V-Sync evita che l'immagine si spezzi facendo aspettare il monitor al fotogramma, e quell'attesa la senti come ritardo. G-Sync e FreeSync risolvono entrambi i problemi."
+          },
+          "frame-rate-limit": {
+            "do": "Impostalo qualche fotogramma sotto a ciò che il gioco raggiunge.",
+            "why": "Quando la scheda grafica è sempre al 100%, i fotogrammi restano in coda e i comandi arrivano in ritardo."
+          },
+          "frame-generation": {
+            "do": "Disattivala.",
+            "why": "L'immagine è più fluida, ma il gioco risponde più lentamente che senza."
+          },
+          "display-mode": {
+            "do": "Scegli Senza bordi o Intero al posto di Finestra.",
+            "why": "In una finestra un fotogramma può aspettare un altro aggiornamento, fino a 16,7 ms a 60 Hz."
+          }
+        }
+      }
+    }
+  },
+  "glossary": {
+    "title": "Piccolo glossario",
+    "lead": "Brevi spiegazioni delle parole usate nella teoria. Non serve sapere nulla in anticipo.",
+    "whole": "Tutto il glossario",
+    "see": "Guardalo nella demo:",
+    "groups": {
+      "picture": "L'immagine sullo schermo",
+      "computer": "Il computer",
+      "drawing": "Come disegna un gioco",
+      "playing": "Giocare e il suono"
+    },
+    "terms": {
+      "pixel": {
+        "name": "Pixel",
+        "text": "Il punto più piccolo dell'immagine su uno schermo. Uno schermo 1920 × 1080 ne ha circa due milioni, e il gioco deve calcolare il colore di ognuno molte volte al secondo."
+      },
+      "resolution": {
+        "name": "Risoluzione",
+        "text": "Il numero di pixel che formano un'immagine, per esempio 1920 in larghezza e 1080 in altezza. Più pixel danno un'immagine più nitida, ma anche più lavoro alla scheda video."
+      },
+      "frame": {
+        "name": "Fotogramma",
+        "text": "Una singola immagine disegnata. Il gioco le disegna una dopo l'altra, come su una pellicola, e l'occhio vede il movimento."
+      },
+      "fps": {
+        "name": "FPS",
+        "text": "Fotogrammi al secondo (frames per second). Circa 30 bastano per i giochi tranquilli, e da 60 in su il movimento appare fluido."
+      },
+      "refreshRate": {
+        "name": "Frequenza di aggiornamento (Hz)",
+        "text": "Quante volte al secondo uno schermo può cambiare immagine. Uno a 60 Hz lo fa 60 volte, quindi non può mostrare più di 60 immagini intere al secondo."
+      },
+      "latency": {
+        "name": "Ritardo dei comandi",
+        "text": "Il tempo da quando premi un tasto a quando lo vedi sullo schermo. Si misura in millisecondi (ms). Quando è lungo, il gioco sembra pigro."
+      },
+      "nit": {
+        "name": "Nit",
+        "text": "L'unità della luminosità di uno schermo. Un monitor normale dà circa 300 nit, e un buon schermo HDR oltre 1000 nei punti più luminosi."
+      },
+      "aliasing": {
+        "name": "Aliasing",
+        "text": "Bordi a gradini sulle linee oblique. Compaiono perché l'immagine è fatta di quadratini."
+      },
+      "ghosting": {
+        "name": "Ghosting",
+        "text": "Una scia pallida dietro a ciò che si muove. Compare quando il gioco mescola nella nuova immagine parti di quelle precedenti che non combaciano più."
+      },
+      "noise": {
+        "name": "Rumore",
+        "text": "Puntini di colore o luminosità casuale, come in una foto scattata al buio."
+      },
+      "gpu": {
+        "name": "Scheda video (GPU)",
+        "text": "La parte del computer che disegna l'immagine. Fa migliaia di calcoli semplici insieme, e così riesce a stare dietro a milioni di pixel."
+      },
+      "cpu": {
+        "name": "Processore (CPU)",
+        "text": "Il «cervello» del computer. In un gioco gestisce le regole, i nemici e la fisica, e dice alla scheda video cosa disegnare."
+      },
+      "vram": {
+        "name": "Memoria video (VRAM)",
+        "text": "La memoria della scheda video. Contiene le texture e tutto ciò che serve per l'immagine. Quando è piena, il gioco comincia ad andare a scatti."
+      },
+      "bottleneck": {
+        "name": "Collo di bottiglia",
+        "text": "La parte più lenta, che fa aspettare tutte le altre. Finché non viene alleggerita, abbassare altre impostazioni non velocizza il gioco."
+      },
+      "engine": {
+        "name": "Motore di gioco",
+        "text": "Un programma già pronto su cui si costruiscono i giochi. Si occupa del disegno, del suono e della fisica, così non vanno riscritti da zero. I più noti sono Unreal e Unity."
+      },
+      "render": {
+        "name": "Rendering",
+        "text": "La trasformazione del mondo 3D in un'immagine piatta per lo schermo. È la maggior parte del lavoro della scheda video."
+      },
+      "texture": {
+        "name": "Texture",
+        "text": "Un'immagine incollata su un oggetto 3D, come la carta da parati su un muro. Fa sembrare un mattone un mattone e non una scatola grigia."
+      },
+      "texel": {
+        "name": "Texel",
+        "text": "Un quadratino colorato di una texture. La stessa cosa di un pixel, ma nell'immagine incollata su un oggetto."
+      },
+      "mipmap": {
+        "name": "Mipmap",
+        "text": "Una copia ridotta di una texture, preparata in anticipo. Per gli oggetti lontani il gioco usa una copia più piccola, così l'immagine non sfarfalla in lontananza."
+      },
+      "triangle": {
+        "name": "Triangolo",
+        "text": "Il mattoncino di ogni oggetto 3D. In un gioco un'auto, un albero o un volto sono fatti di migliaia di piccoli triangoli."
+      },
+      "shader": {
+        "name": "Shader",
+        "text": "Un piccolo programma che la scheda video esegue per ogni pixel per deciderne il colore. Luce, ombre, acqua e la maggior parte degli effetti si fanno così."
+      },
+      "sample": {
+        "name": "Campione",
+        "text": "Una misura in un punto, per esempio il colore in quel punto. La media di più campioni dà un'immagine più precisa e più calma, ma ognuno in più costa tempo."
+      },
+      "ray": {
+        "name": "Raggio",
+        "text": "Una linea retta che il gioco manda nella scena per vedere che cosa incontra. Così segue il percorso della luce, o controlla se qualcosa copre il sole."
+      },
+      "motionVector": {
+        "name": "Vettore di moto",
+        "text": "Un dato che dice di quanto e in che direzione si è spostato un pixel dall'ultimo fotogramma. Così il gioco sa dove cercare nella vecchia immagine."
+      },
+      "shadowMap": {
+        "name": "Mappa delle ombre (shadow map)",
+        "text": "Un'immagine della scena vista dal sole o da una lampada. Ciò che da lì non si vede è in ombra. Una mappa più piccola dà ombre più squadrate."
+      },
+      "cubemap": {
+        "name": "Cubemap",
+        "text": "Sei immagini dei dintorni, una per ogni faccia di un cubo. Il gioco le prepara in anticipo e poi vi legge i riflessi a basso costo."
+      },
+      "toneMapping": {
+        "name": "Tone mapping",
+        "text": "L'adattamento della luminosità del mondo di gioco a ciò che uno schermo può mostrare. Senza, il cielo e le lampade sarebbero solo macchie bianche."
+      },
+      "controller": {
+        "name": "Controller",
+        "text": "Un dispositivo con levette e pulsanti che si tiene con due mani, come quelli delle console PlayStation e Xbox. Si chiama anche gamepad."
+      },
+      "hud": {
+        "name": "HUD",
+        "text": "Le informazioni disegnate sopra il gioco: salute, munizioni, mappa. Il nome viene dagli aerei (head-up display), dove il pilota vede i dati senza abbassare lo sguardo."
+      },
+      "crosshair": {
+        "name": "Mirino",
+        "text": "Un piccolo segno al centro dello schermo che mostra dove sta mirando il giocatore."
+      },
+      "decibel": {
+        "name": "Decibel (dB)",
+        "text": "L'unità del volume del suono. Per la maggior parte delle persone un suono più forte di 10 dB sembra circa il doppio."
+      }
+    }
+  },
+  "playground": {
+    "title": "Area di prova",
+    "text": "Combina le impostazioni in un'unica scena, crea il tuo profilo e misura quanto costa ognuna alla tua scheda grafica.",
+    "hint": "Trascina per ruotare · Rotellina per lo zoom · Clicca sul nome di un'impostazione per aprire la sua pagina",
+    "profile": "Profilo",
+    "save": "Salva come mio profilo",
+    "saved": "Salvato come mio profilo",
+    "lower": "Più basso",
+    "higher": "Più alto",
+    "mirror": "Planari",
+    "costs": "Quanto costa ogni cosa",
+    "measure": "Misura sulla mia scheda grafica",
+    "measuring": "Le impostazioni vengono abbassate una alla volta, quindi l'immagine sfarfalla. Ci vuole circa mezzo minuto.",
+    "stop": "Interrompi",
+    "costHint": "Ogni impostazione attiva viene abbassata al minimo per un momento, per misurare quanto prima è pronto il fotogramma.",
+    "costTotal": "Fotogramma intero: {{time}} ms di lavoro della scheda grafica. Ecco quanto risparmieresti abbassando al minimo solo quell'impostazione:",
+    "guide": "Cosa abbasso per primo?",
+    "costNote": "I tempi non si sommano esattamente, perché le impostazioni condividono parte del lavoro. Misura di nuovo quando cambi il profilo.",
+    "free": "quasi niente",
+    "scene": "Scena",
+    "daytime": "Momento della giornata",
+    "daytimeHint": "Il tramonto è ideale per ombre, nebbia e riflessi dell'obiettivo, la notte per bloom, grana e luminosità.",
+    "camera": "Telecamera",
+    "free3d": "Libera",
+    "flight": "Volo",
+    "cameraHint": "Attiva il volo per vedere la sfocatura di movimento e gli alberi che compaiono in lontananza.",
+    "against": "Lato sinistro del confronto",
+    "againstHint": "Clicca su «Confronta» sopra la scena. Il tuo profilo è a destra.",
+    "work": "Lavoro grafico per fotogramma",
+    "drawnSize": "Risoluzione disegnata",
+    "triangles": "Triangoli per fotogramma",
+    "textures": "Texture in memoria",
+    "presets": {
+      "cinematic": "Cinematografico",
+      "competitive": "Competitivo",
+      "mine": "Il mio profilo",
+      "custom": "La tua combinazione"
+    },
+    "presetHints": {
+      "low": "Per schede grafiche modeste: niente ombre negli angoli, niente nebbia, e la foresta finisce dopo una sessantina di metri.",
+      "medium": "Un buon equilibrio tra aspetto e velocità per i computer meno recenti.",
+      "high": "Quasi tutto ciò che si nota facilmente, senza i livelli più costosi.",
+      "ultra": "Tutto al massimo. Confrontalo con «Alto» e controlla se vedi davvero la differenza.",
+      "cinematic": "Come ripreso con una cinepresa: profondità di campo, grana, vignettatura e movimento morbido.",
+      "competitive": "Immagine pulita e molti FPS: niente effetti, un campo visivo ampio e un'immagine più chiara.",
+      "mine": "Il profilo che hai salvato su questo computer.",
+      "custom": "Hai modificato un profilo già pronto. Salvalo se ti piace."
+    },
+    "daytimes": {
+      "sunset": "Tramonto",
+      "night": "Notte"
+    }
+  },
+  "notFound": {
+    "title": "404: pagina non trovata",
+    "text": "Questa pagina non esiste (ancora).",
+    "back": "Torna a tutte le impostazioni"
+  },
+  "demos": {
+    "resolution": {
+      "scale": "Scala di rendering",
+      "below": "La scena viene disegnata con meno pixel e poi allargata fino a riempire lo schermo. Più veloce, ma più sfocata.",
+      "native": "Un pixel disegnato per ogni pixel del tuo schermo.",
+      "above": "La scena viene disegnata con più pixel di quanti ne ha lo schermo e poi rimpicciolita (supersampling). Bordi più lisci, ma molto più lenta.",
+      "filter": "Filtro di ingrandimento",
+      "smooth": "Morbido",
+      "sharp": "Netto",
+      "filterHint": "Come si allarga l'immagine piccola: Morbido mescola i pixel vicini, Netto rende solo più grande ogni pixel.",
+      "filterOff": "Si usa solo quando la scala di rendering è sotto il 100%.",
+      "internal": "Risoluzione interna",
+      "pixels": "Pixel da disegnare",
+      "pixelsValue": "{{percent}}% della nativa"
+    },
+    "displayMode": {
+      "mode": "Modalità schermo",
+      "modeHints": {
+        "windowed": "Una normale finestra con la barra del titolo. Windows ne compone l'immagine insieme al resto del desktop, e questo aggiunge un piccolo ritardo.",
+        "borderless": "Una finestra senza cornice, grande quanto lo schermo. Sembra a schermo intero, ma altre finestre possono comunque passarle davanti.",
+        "fullscreen": "Il gioco prende il controllo di tutto il monitor (schermo intero esclusivo). È la via più breve verso lo schermo, ma uscire dal gioco richiede tempo."
+      },
+      "resolution": "Risoluzione del gioco",
+      "resolutionHints": {
+        "windowed": "In finestra la risoluzione è anche la dimensione della finestra. 1920×1080 non ci sta insieme alla barra del titolo e a quella delle applicazioni, quindi la finestra si rimpicciolisce.",
+        "borderless": "La finestra resta grande quanto lo schermo e il gioco allarga la sua immagine. Molti giochi bloccano qui la risoluzione del desktop.",
+        "fullscreen": "Il monitor passa alla nuova risoluzione e la allarga su tutto lo schermo."
+      },
+      "try": "Provalo",
+      "send": "Invia un messaggio",
+      "status": {
+        "switching": "Il monitor sta cambiando gestione, quindi lo schermo resta nero per un attimo…",
+        "held": "Il messaggio è arrivato, ma lo schermo intero esclusivo non lo mostra. Lo vedrai uscendo dal gioco con Alt + Tab.",
+        "noticed": "Il messaggio è apparso nell'angolo, sopra tutto il resto.",
+        "windowed": {
+          "game": "Il gioco è davanti. Il browser è dietro, e la barra delle applicazioni è sempre visibile.",
+          "desktop": "Il browser è passato subito in primo piano. Il gioco continua a girare dietro."
+        },
+        "borderless": {
+          "game": "Il gioco copre tutto lo schermo, anche la barra delle applicazioni.",
+          "desktop": "Il browser è passato subito in primo piano. Il gioco continua a girare dietro."
+        },
+        "fullscreen": {
+          "game": "Il gioco ha il monitor tutto per sé.",
+          "desktop": "Il gioco è ridotto a icona e in pausa. Per tornarci serve altrettanto tempo."
+        }
+      },
+      "drawnAt": "Disegnato a",
+      "owner": "Immagine da",
+      "owners": {
+        "windowed": "Windows",
+        "borderless": "gioco o Windows",
+        "fullscreen": "gioco"
+      },
+      "delay": "Ritardo in più",
+      "delays": {
+        "windowed": "fino a 1 refresh",
+        "borderless": "quasi mai",
+        "fullscreen": "nessuno"
+      },
+      "instant": "immediato",
+      "slow": "da 1 a 3 s",
+      "real": "Mostra la demo a tutto schermo",
+      "realExit": "Esci da schermo intero",
+      "realHint": "Questo è reale e funziona come la finestra senza bordi: un browser non può prendere il controllo del monitor. Esc ti riporta indietro.",
+      "screen": {
+        "game": "Desert Drive",
+        "tab": "Wiki di Desert Drive",
+        "heading": "Come battere l'ultimo boss",
+        "message": "Ti colleghi?",
+        "chat": ["Giochi stasera?", "Sono già in partita", "Aspettami, 5 minuti", "Va bene!"]
+      }
+    },
+    "brightness": {
+      "preset": "Luminosità e gamma",
+      "presetHint": "In cantina ci sono tre guardie. Quante ne vedi?",
+      "yours": "Tuo",
+      "gamma": "Gamma",
+      "gammaHint": "Cambia i toni intermedi. Il nero resta nero e il bianco resta bianco.",
+      "brightness": "Luminosità",
+      "brightnessHint": "Aggiunge la stessa quantità a ogni tono, quindi il nero diventa grigio o il bianco si brucia.",
+      "contrast": "Contrasto",
+      "contrastHint": "Allontana tra loro i toni scuri e quelli chiari.",
+      "curveLabel": "Grafico di come cambia ogni tono",
+      "curveHint": "In basso: il tono disegnato dal gioco. In altezza: quello che riceve il monitor. Le barre mostrano quanta parte della scena ha ciascun tono.",
+      "room": "La tua stanza",
+      "rooms": {
+        "dark": "Buia",
+        "lit": "Illuminata",
+        "sunny": "Al sole"
+      },
+      "roomHint": "La luce riflessa dallo schermo copre i toni più scuri. Per questo la stessa regolazione è troppo scura di giorno.",
+      "calibrate": "Schermata di calibrazione",
+      "calibrationText": "Muovi il cursore del gamma a destra finché il logo centrale è appena visibile.",
+      "logos": {
+        "hidden": "Deve essere invisibile",
+        "barely": "Deve essere appena visibile",
+        "clear": "Deve essere ben visibile"
+      },
+      "done": "Fatto",
+      "black": "Pixel persi nel nero",
+      "white": "Pixel persi nel bianco"
+    },
+    "hdr": {
+      "hdrHint": "Osserva le nuvole intorno al sole e i colori delle insegne al neon.",
+      "peak": "Luminosità massima dello schermo (nit)",
+      "peakHint": "Il massimo che il tuo schermo può raggiungere. Meno può fare, più il gioco deve comprimere le parti luminose.",
+      "paperWhite": "Bianco dell'interfaccia (bianco carta)",
+      "paperWhiteHint": "Quanto sono luminosi la salute, le munizioni e il mirino. Se lo sono troppo, il sole non risalta più.",
+      "view": "Vista",
+      "image": "Immagine",
+      "map": "Mappa di luminanza",
+      "viewHint": "La mappa mostra quanti nit dovrebbe avere ogni parte. Il grigio rientra nell'SDR. Passa il mouse sulla scena per i numeri esatti.",
+      "nits": "{{value}} nit",
+      "brightest": "Punto più luminoso della scena",
+      "limit": "Il massimo dello schermo",
+      "lost": "Troppo luminoso per lo schermo",
+      "yourScreen": "Il tuo schermo reale",
+      "screenHdr": "HDR attivo",
+      "screenSdr": "SDR",
+      "simulation": "È una simulazione che funziona su qualsiasi schermo: qui il bianco rappresenta 2000 nit, quindi il bianco SDR appare grigio chiaro.",
+      "wanted": "Il gioco vuole",
+      "tooBright": "Troppo luminoso per questo schermo"
+    },
+    "anti-aliasing": {
+      "method": "Metodo",
+      "methods": {
+        "off": "Disattivato",
+        "fxaa": "FXAA",
+        "smaa": "SMAA",
+        "taa": "TAA"
+      },
+      "hints": {
+        "off": "Ogni pixel è tutto dentro o tutto fuori da un bordo, quindi i bordi diagonali diventano scalette.",
+        "fxaa": "Fast Approximate AA: una sfocatura veloce lungo i bordi trovati nell'immagine finita. Costa pochissimo, ma ammorbidisce un po' tutto.",
+        "smaa": "Subpixel Morphological AA: lavora anch'esso sull'immagine finita, ma riconosce la forma dei bordi, quindi resta più nitido dell'FXAA.",
+        "msaa": "Multisample AA: la GPU controlla più punti dentro ogni pixel sui bordi degli oggetti. Bordi puliti, ma non può fare nulla per la rete, che è una texture ritagliata.",
+        "taa": "Temporal AA: la telecamera si sposta di una frazione di pixel a ogni fotogramma e i fotogrammi si fondono nel tempo. Molto liscio da fermo, ma lascia scie sulle cose in movimento."
+      },
+      "samples": "Campioni MSAA",
+      "samplesHint": "Più campioni per pixel significano bordi più lisci, ma anche più memoria e più lavoro.",
+      "samplesOff": "Si usa solo con l'MSAA.",
+      "zoom": "Ingrandimento pixel",
+      "zoomOff": "No",
+      "zoomHint": "Disegna la scena con pixel più grandi, così i bordi si vedono meglio. Non fa parte dell'anti-aliasing.",
+      "motion": "Mulino",
+      "spin": "In moto",
+      "pause": "Fermo",
+      "motionHint": "Senza anti-aliasing le linee sottili in movimento sfarfallano («formicolio»). Qui si vedono anche le scie del TAA."
+    },
+    "upscaling": {
+      "quality": "Qualità",
+      "ultra": "Ultra prestazioni",
+      "qualityHint": "Il gioco disegna il {{value}} della larghezza e dell'altezza, e il resto viene ricostruito.",
+      "offHint": "Ogni pixel dello schermo viene disegnato.",
+      "method": "Metodo",
+      "methods": {
+        "stretch": "Allargata",
+        "spatial": "FSR 1",
+        "temporal": "Temporale"
+      },
+      "methodHints": {
+        "stretch": "L'immagine piccola viene solo allargata, come con una scala di rendering bassa.",
+        "spatial": "Trova i bordi in un solo fotogramma e li ridisegna lisci. Non può recuperare i dettagli che non sono stati disegnati.",
+        "temporal": "Come FSR 2 e DLSS: raccoglie pixel da molti fotogrammi e segue il movimento delle cose. Questa è la nostra versione semplificata, senza IA."
+      },
+      "sharpness": "Nitidezza",
+      "sharpnessHint": "Compensa la morbidezza lasciata dall'upscaling. Non vale per l'immagine allargata.",
+      "view": "Vista",
+      "views": {
+        "image": "Immagine finita",
+        "drawn": "Pixel disegnati",
+        "motion": "Vettori di moto"
+      },
+      "viewHints": {
+        "image": "Quello che vede chi gioca.",
+        "spatial": "Quello che vede chi gioca. I vettori di moto esistono solo con il metodo temporale.",
+        "drawn": "Solo i pixel che la scheda video ha davvero calcolato in questo fotogramma, ingranditi fino a riempire lo schermo.",
+        "motion": "Il colore indica la direzione in cui si muove ogni pixel, e il nero sta fermo. Ruota la telecamera."
+      },
+      "wheel": "Ruota panoramica",
+      "wheelSpins": "In moto",
+      "wheelStands": "Ferma",
+      "wheelHint": "Fermala e guarda quanto in fretta l'immagine diventa pulita.",
+      "demanding": "Gioco pesante",
+      "demandingHint": "Questa scena è troppo facile per la maggior parte delle schede. Attivalo per dare a ogni pixel tanto lavoro quanto in un grande gioco (circa 40 FPS senza upscaling), poi cambia la qualità e guarda gli FPS.",
+      "loupeHint": "Mostra i pixel sotto il mouse ingranditi 6 volte: quelli disegnati e quelli finiti.",
+      "loupeDrawn": "Disegnati",
+      "loupeShown": "Finiti",
+      "native": "Senza upscaling",
+      "drawnSize": "Disegnata",
+      "shownSize": "Mostrata",
+      "share": "Quota di pixel disegnati",
+      "sceneTime": "GPU: disegno della scena",
+      "upscaleTime": "GPU: upscaling",
+      "timeHint": "I tempi si misurano quando il gioco pesante è attivo. Un trattino significa che non c'è nulla da misurare o che il browser non fornisce i tempi della GPU."
+    },
+    "frame-generation": {
+      "offHint": "Ogni immagine sullo schermo è disegnata dal gioco.",
+      "multiplierHint_one": "Un'immagine inventata ogni due disegnate.",
+      "multiplierHint_other": "{{count}} immagini inventate ogni due disegnate.",
+      "base": "Fotogrammi disegnati",
+      "baseHint": "Quanti fotogrammi riesce a disegnare il gioco stesso. Meno sono, più bisogna indovinare tra l'uno e l'altro. Lo schermo non può mostrare più immagini della sua frequenza di aggiornamento.",
+      "speed": "Velocità",
+      "speeds": {
+        "normal": "Normale",
+        "slow": "Lenta",
+        "paused": "Pausa"
+      },
+      "speedHints": {
+        "normal": "Ruota la telecamera con la generazione disattivata e poi attivata: il movimento è più fluido, ma la risposta non è più rapida.",
+        "slow": "20 volte più lento, così puoi vedere ogni immagine da sola.",
+        "paused": "Scorri le immagini una per una con i pulsanti sulla scena. Osserva le ruote, l'ombra e i bordi dell'auto."
+      },
+      "hud": "Interfaccia di gioco",
+      "hudAfter": "Aggiunta dopo",
+      "hudBefore": "Disegnata prima",
+      "hudAfterHint": "Il tachimetro e l'orologio vanno sopra l'immagine finita, quindi restano puliti.",
+      "hudBeforeHint": "Il tachimetro e l'orologio fanno parte dell'immagine, quindi vengono trascinati insieme alla strada che c'è dietro.",
+      "view": "Vista",
+      "views": {
+        "image": "Immagine",
+        "motion": "Vettori di moto",
+        "error": "Errori"
+      },
+      "viewHints": {
+        "off": "Le altre viste esistono solo con la generazione di fotogrammi.",
+        "image": "Quello che vede chi gioca.",
+        "motion": "Il colore indica la direzione in cui si muove ogni pixel. Nei punti bianchi di un fotogramma generato mancano i dati, quindi bisogna indovinare.",
+        "error": "L'immagine generata a confronto con quella che il gioco avrebbe davvero disegnato in quell'istante. Più è luminoso, più è sbagliato. I fotogrammi reali non hanno errori."
+      },
+      "real": "Reale",
+      "generated": "Generato",
+      "gpu": "Disegno",
+      "screen": "Schermo",
+      "lineKey": "Linea inclinata: dal tuo comando all'immagine che lo mostra",
+      "previous": "Precedente",
+      "next": "Successivo",
+      "drawn": "Disegnati",
+      "shown": "Mostrati",
+      "lagOff": "Ritardo senza generazione",
+      "lagNow": "Ritardo attuale",
+      "lagReal": "Ritardo a {{fps}} FPS reali",
+      "statsHint": "Il ritardo è calcolato dalla linea del tempo: da quando un fotogramma legge il tuo comando a quando è sullo schermo. In un gioco vero si aggiungono il mouse, il processore e lo schermo."
+    },
+    "texture-quality": {
+      "levelHints": {
+        "low": "Ogni texture è 8 volte più stretta e più corta che su Ultra. I caratteri piccoli e le venature del legno spariscono.",
+        "medium": "Un quarto della larghezza e dell'altezza di Ultra. Bene da lontano, sfocato da vicino.",
+        "high": "Metà della larghezza e dell'altezza di Ultra. Da qui sembra quasi uguale a Ultra; avvicinati per vedere la differenza.",
+        "ultra": "La dimensione piena. I dettagli in più si vedono solo avvicinandosi a una superficie."
+      },
+      "card": "Memoria video della scheda",
+      "cardHint": "Una scheda simulata. Il browser non può leggere quanta memoria ha la tua, quindi quella vera non cambia.",
+      "full": "Quando non ci sta",
+      "stream": "Texture sfocate",
+      "keep": "Scatti",
+      "streamHint": "Il gioco carica prima le versioni piccole e poi le sostituisce con quelle più nitide quando arrivano. Muovi la telecamera per vederlo.",
+      "keepHint": "Il gioco vuole tutte le texture a grandezza piena, quindi si ferma mentre vengono copiate dalla memoria di sistema. Muovi la telecamera e guarda i blocchi.",
+      "fitsHint": "Ci sta tutto, quindi non c'è nulla a cui rinunciare. Scegli una scheda più piccola o un livello più alto.",
+      "spot": "Telecamera",
+      "spots": {
+        "left": "Attrezzi",
+        "middle": "Mappa",
+        "right": "Cassa",
+        "moving": "In movimento"
+      },
+      "spotHint": "Le texture che escono dalla vista vengono buttate via quando la memoria è piena, e ricaricate quando tornano.",
+      "compression": "Compressione delle texture",
+      "on": "Attivata",
+      "off": "Disattivata",
+      "compressedHint": "BC1, un vero formato usato nei giochi: 8 volte meno memoria. Ingrandisci le scritte per trovare piccoli blocchi di colore sbagliato.",
+      "uncompressedHint": "Ogni texel mantiene il suo colore esatto, ma le stesse texture occupano 8 volte più memoria. Ci sta ancora solo Basso su una scheda da 12 GB o più: confronta lì i colori.",
+      "unsupportedHint": "La tua scheda video o il tuo browser non supporta questo formato, quindi le texture non sono compresse.",
+      "view": "Vista",
+      "imageView": "Immagine",
+      "densityView": "Densità dei texel",
+      "imageHint": "L'officina come la mostrerebbe il gioco.",
+      "densityHint": "Confronta i texel con i pixel del tuo schermo. Avvicinati e allontanati e guarda i colori cambiare.",
+      "fit": {
+        "few": "Troppo pochi texel: appare sfocato",
+        "enough": "Circa un texel per pixel o poco più",
+        "extra": "Più texel di quanti lo schermo ne possa mostrare"
+      },
+      "largest": "Texture più grande",
+      "sceneMemory_one": "{{count}} texture in questa scena",
+      "sceneMemory_other": "{{count}} texture in questa scena",
+      "statsHint": "Questa è la dimensione esatta delle texture della demo. La barra sotto la scena mostra l'esempio di un grande gioco completo.",
+      "memoryTitle": "Memoria video, esempio di un gioco completo",
+      "other": "Tutto il resto",
+      "textures": "Texture",
+      "over": "Non ci sta",
+      "frozen": "Bloccato per",
+      "loadingTextures": "Texture in caricamento:",
+      "preparing": "Disegno delle texture…",
+      "map": {
+        "title": "ARRAKIS",
+        "subtitle": "il pianeta deserto chiamato Dune",
+        "warning": "Attenti ai vermi!",
+        "north": "N",
+        "east": "E",
+        "places": [
+          "Arrakeen",
+          "Carthag",
+          "Sietch Tabr",
+          "Sietch di Tuek",
+          "Passo del Vento",
+          "Bacino Imperiale",
+          "La Grande Piana",
+          "Muro Scudo"
+        ]
+      }
+    },
+    "texture-filtering": {
+      "filter": "Filtro",
+      "filters": {
+        "point": "Punto",
+        "bilinear": "Bilineare",
+        "trilinear": "Trilineare",
+        "anisotropic": "Anisotropo"
+      },
+      "hints": {
+        "point": "Ogni pixel prende il colore del solo texel più vicino, senza mipmap. A blocchi da vicino, un caos tremolante in lontananza.",
+        "bilinear": "Mescola i 4 texel più vicini di una mipmap. Morbido, ma si vedono linee nette dove la GPU passa alla mipmap successiva, più sfocata.",
+        "trilinear": "Mescola anche tra due mipmap, così i salti diventano una sfumatura graduale. La strada lontana resta sfocata.",
+        "anisotropic": "Prende campioni in più lungo la direzione in cui la superficie si allontana da te, così la strada lontana resta nitida."
+      },
+      "level": "Anisotropia",
+      "levelHint": "Quanti campioni può prendere un pixel lungo la direzione allungata. 16x è il massimo abituale.",
+      "levelOff": "Si usa solo con il filtro anisotropico.",
+      "levelCapped": "La tua GPU supporta al massimo {{max}}x, quindi qui l'immagine è uguale a {{max}}x.",
+      "texture": "Texture",
+      "textures": {
+        "road": "Strada",
+        "checker": "Scacchi",
+        "bricks": "Mattoni"
+      },
+      "mips": "Colori delle mipmap",
+      "mipsOff": "Disattivati",
+      "mipsOn": "Attivati",
+      "mipsHint": "Colora ogni livello di mipmap in modo diverso, così vedi quale legge la GPU in ogni punto.",
+      "mipsPoint": "Punto non usa le mipmap, quindi tutto resta al livello 0.",
+      "legend": "Livelli di mipmap, dal più nitido al più piccolo",
+      "motion": "Guida",
+      "drive": "In marcia",
+      "stop": "Fermi",
+      "motionHint": "Senza mipmap, i dettagli fini in lontananza formicolano e sfarfallano mentre ti muovi."
+    },
+    "shadows": {
+      "preset": "Qualità",
+      "presetHint": "Imposta la dimensione della mappa e il filtro qui sotto, come l'opzione delle ombre nel menu di un gioco.",
+      "custom": "Personalizzato",
+      "customHint": "La tua dimensione della mappa e il tuo filtro non corrispondono a nessun livello.",
+      "mapSize": "Dimensione della mappa delle ombre",
+      "mapSizeHint": "La scena viene disegnata dal sole in una texture di profondità larga questi pixel. Più pixel danno bordi più netti, ma ogni passo usa 4 volte più memoria.",
+      "filter": "Filtro",
+      "filters": {
+        "hard": "Netto",
+        "pcf": "PCF",
+        "soft": "Morbido"
+      },
+      "hints": {
+        "hard": "Una lettura per pixel: o in piena luce o in piena ombra, quindi si vedono i texel quadrati della mappa.",
+        "pcf": "Percentage-closer filtering: si fa la media di più letture intorno al pixel, e questo ammorbidisce le scalette.",
+        "soft": "Lo stesso PCF, ma con letture sparse su un'area più ampia. I bordi diventano morbidi come sotto un sole vero e nascondono la bassa risoluzione. Nei giochi di solito significa anche più letture."
+      },
+      "distance": "Distanza delle ombre",
+      "distanceHint": "Fin dove si disegnano le ombre a partire dal centro. La stessa mappa stesa su un'area più grande diventa più sfocata, e oltre il limite gli oggetti non hanno ombra.",
+      "sun": "Sole",
+      "moving": "In moto",
+      "stopped": "Fermo",
+      "sunHint": "Quando il sole si muove, i bordi delle ombre a bassa risoluzione formicolano e sfarfallano.",
+      "map": "Mappa delle ombre",
+      "memory": "Memoria",
+      "memoryValue": "{{mb}} MB",
+      "texel": "Un texel copre",
+      "texelValue": "{{cm}} cm"
+    },
+    "ambientOcclusion": {
+      "method": "Metodo",
+      "methodHints": {
+        "off": "La luce diffusa arriva in ogni angolo allo stesso modo, quindi i mobili sembrano fluttuare un po' sopra il pavimento.",
+        "ssao": "Il più vecchio. Controlla punti casuali intorno a ogni pixel e conta quanti sono dietro qualcosa. Lascia facilmente aloni scuri su ciò che sta molto dietro a un oggetto.",
+        "hbao": "Da ogni pixel avanza in più direzioni e cerca l'orizzonte: quanto si alzano le cose intorno.",
+        "gtao": "Trova l'orizzonte da entrambi i lati e calcola con esattezza quanta luce passa in mezzo. È il più vicino alla realtà."
+      },
+      "view": "Mostra",
+      "final": "Immagine finale",
+      "only": "Solo occlusione",
+      "viewHint": "«Solo occlusione» mostra ciò che aggiunge l'effetto: il bianco è luce piena, più scuro è meno luce.",
+      "quality": "Qualità",
+      "levels": {
+        "low": "Basso",
+        "medium": "Medio",
+        "high": "Alto"
+      },
+      "qualityHint": "{{samples}} letture di profondità per pixel. I tre metodi ne ricevono lo stesso numero, quindi il confronto è equo.",
+      "radius": "Raggio",
+      "strength": "Intensità",
+      "slidersHint": "Il raggio è fin dove l'effetto cerca ostacoli intorno a un punto. Con entrambi i cursori molto a destra compaiono bordi sporchi e aloni scuri intorno agli oggetti.",
+      "blur": "Sfocatura",
+      "on": "Attivata",
+      "offLabel": "Disattivata",
+      "blurOnHint": "Il rumore viene mediato con i pixel vicini della stessa superficie.",
+      "blurOffHint": "Questo è ciò che l'effetto calcola davvero: un'immagine granulosa che i giochi nascondono sempre.",
+      "resolution": "Risoluzione dell'effetto",
+      "full": "Piena",
+      "half": "Metà",
+      "resolutionHint": "A metà risoluzione l'effetto si calcola per un quarto dei pixel e poi si allarga. Gli oggetti sottili perdono parte della loro ombra.",
+      "reads": "Letture di profondità per pixel calcolato",
+      "readsPerPixel": "Media per pixel dello schermo",
+      "boxes": {
+        "books": "LIBRI",
+        "winter": "INVERNO",
+        "games": "GIOCHI",
+        "secret": "NON APRIRE"
+      }
+    },
+    "reflections": {
+      "method": "Metodo",
+      "methodHints": {
+        "off": "La strada è bagnata, ma non riflette nulla. Le pozzanghere sembrano macchie scure.",
+        "cubemap": "Un'immagine dei dintorni, scattata una volta da un solo punto. Non costa quasi nulla, ma l'eroe non c'è e tutto è un po' fuori posto.",
+        "ssr": "Copia il riflesso dall'immagine che è già sullo schermo. È nitido e preciso, finché la cosa riflessa si trova nell'immagine.",
+        "rt": "Da ogni punto della strada parte un raggio che attraversa davvero la scena. Trova l'eroe anche quando tu non lo vedi."
+      },
+      "view": "Telecamera",
+      "views": {
+        "street": "Lungo la strada",
+        "puddle": "Nella pozzanghera"
+      },
+      "viewHint": "L'eroe è appeso a testa in giù, quindi il suo riflesso è dritto. Guarda nella pozzanghera con l'SSR e lui sparisce.",
+      "missing": "Mostra ciò che l'SSR non vede",
+      "missingHint": "Le parti colorate non hanno dati. Il gioco le riempie con la cubemap.",
+      "missingOnlySsr": "Scegli SSR per vedere quali parti del riflesso gli mancano.",
+      "outside": "È fuori dall'immagine",
+      "hidden": "È nascosto dietro qualcosa",
+      "puddles": "Pozzanghere",
+      "sizes": {
+        "trailer": "Come nel trailer del 2017",
+        "game": "Come nel gioco del 2018"
+      },
+      "puddlesHint": "Marvel's Spider-Man uscì con pozzanghere più piccole che nel trailer, e i giocatori lo chiamarono «puddlegate». Lo studio rispose che era cambiata solo la dimensione, non la qualità.",
+      "wetness": "Bagnato",
+      "roughness": "Ruvidità",
+      "slidersHint": "Più la superficie è ruvida, più il riflesso è sfocato, e ancora di più quanto più l'oggetto è lontano.",
+      "steps": "Passi per raggio (SSR)",
+      "stepsHint": "Quante volte l'SSR controlla la profondità lungo il raggio. Con pochi passi salta le cose sottili e i bordi risultano seghettati.",
+      "resolution": "Risoluzione dei riflessi",
+      "full": "Piena",
+      "half": "Metà",
+      "resolutionHint": "A metà risoluzione i raggi sono quattro volte meno. I bordi nel riflesso diventano più morbidi.",
+      "signs": {
+        "pizza": "PIZZA",
+        "paper": "IL QUOTIDIANO",
+        "headline": ["CHI HA RUBATO", "LE POZZANGHERE?"]
+      }
+    },
+    "globalIllumination": {
+      "method": "Metodo",
+      "methodHints": {
+        "off": "È illuminato solo ciò che il sole o la lampada colpisce direttamente. Tutto il resto riceve la stessa luce grigia, come nei giochi più vecchi.",
+        "baked": "La luce rimbalzata è stata calcolata in anticipo e salvata come immagine. È bella e quasi gratis, ma non cambia mai.",
+        "probes": "Punti nell'aria misurano la luce intorno a loro. Seguono ogni cambiamento, ma sono distanti tra loro, quindi i piccoli dettagli si perdono.",
+        "rt": "Da ogni pixel partono raggi per scoprire da dove viene la sua luce. Il metodo più preciso e più costoso."
+      },
+      "sun": "Altezza del sole",
+      "open": "Buco nel soffitto",
+      "wall": "Colore della parete",
+      "walls": {
+        "red": "Rosso",
+        "green": "Verde",
+        "blue": "Blu",
+        "white": "Bianco"
+      },
+      "changeHint": "Osserva il busto bianco vicino alla parete: ne prende il colore. Poi cambia qualcosa con la luce precalcolata selezionata.",
+      "bake": "Ricalcola",
+      "baking": "Calcolo… {{percent}}%",
+      "bakedNow": "Calcolata",
+      "bakeHint": "Sposta il sole, chiudi il buco o cambia il colore della parete e guarda cosa succede.",
+      "staleHint": "La scena è cambiata, ma la luce rimbalzata è ancora quella vecchia. In un gioco vero questo pulsante ce l'ha solo lo studio.",
+      "view": "Mostra",
+      "final": "Immagine finale",
+      "only": "Solo rimbalzata",
+      "viewHint": "«Solo rimbalzata» nasconde la luce diretta e i colori delle superfici, così vedi ciò che aggiunge l'impostazione.",
+      "bounces": "Numero di rimbalzi",
+      "bouncesHint": "Quante volte la luce può rimbalzare prima di arrivare alla telecamera. Il primo rimbalzo aggiunge di più.",
+      "probes": "Mostra le sonde",
+      "probesHint": "Ogni pallina è una sonda, colorata con la luce che memorizza per quella direzione.",
+      "probesOnly": "Scegli Sonde per vederle nella scena.",
+      "rays": "Raggi per fotogramma",
+      "rayCounts": {
+        "off": "0",
+        "baked": "0",
+        "probes": "{{rays}} per sonda",
+        "rt": "{{rays}} per pixel"
+      },
+      "stored": "La luce è salvata in",
+      "storedIn": {
+        "off": "–",
+        "baked": "una lightmap",
+        "probes": "sonde ({{count}})",
+        "rt": "pixel dello schermo"
+      },
+      "signs": {
+        "name": "MONUMENTO A VUK",
+        "line": "M1",
+        "poster": ["METRO DI BELGRADO", "GRANDE APERTURA", "2033"],
+        "warning": "RADIAZIONI"
+      }
+    },
+    "drawDistance": {
+      "level": "Qualità",
+      "levelHint": "Un livello cambia entrambi i cursori qui sotto. Osserva il bordo della foresta mentre la mongolfiera vola.",
+      "customHint": "La tua combinazione di distanza e dettaglio.",
+      "custom": "Personalizzato",
+      "distance": "Distanza visiva",
+      "detail": "Livello di dettaglio",
+      "slidersHint": "La distanza decide fin dove si disegnano gli oggetti. Il dettaglio decide fin dove si usano i modelli più rifiniti.",
+      "smoothing": "Nascondere le comparse",
+      "ways": {
+        "none": "Niente",
+        "blend": "Fusione",
+        "fog": "Con nebbia"
+      },
+      "wayHints": {
+        "none": "Gli oggetti compaiono di colpo e i modelli cambiano all'improvviso.",
+        "blend": "Per un attimo due versioni si dividono i pixel, così una si trasforma lentamente nell'altra.",
+        "fog": "Fusione, e in più la nebbia nasconde il punto in cui finiscono gli alberi."
+      },
+      "view": "Mostra",
+      "views": {
+        "picture": "Immagine",
+        "levels": "Livelli",
+        "mesh": "Mesh"
+      },
+      "viewHints": {
+        "picture": "Quello che vede chi gioca.",
+        "levels": "Il verde è il modello più rifinito (LOD 0), il rosso il più semplice (LOD 3). A quel punto un albero è solo un'immagine.",
+        "mesh": "I triangoli di cui è fatto tutto. Usa il binocolo sugli alberi lontani."
+      },
+      "flight": "Volo",
+      "speeds": {
+        "stop": "Pausa",
+        "slow": "Lento",
+        "fast": "Veloce"
+      },
+      "flightHint": "Più ti muovi in fretta, più noti le comparse improvvise.",
+      "numbers": {
+        "drawn": "Oggetti disegnati",
+        "triangles": "Triangoli",
+        "without": "Senza semplificare",
+        "saved": "Risparmiato"
+      },
+      "map": "La valle dall'alto, con gli oggetti disegnati colorati in base al livello di dettaglio"
+    },
+    "volumetrics": {
+      "level": "Qualità",
+      "levelHints": {
+        "off": "L'aria è perfettamente limpida. La lampada illumina una parete, ma il suo fascio non si vede.",
+        "plain": "Il vecchio modo economico: più una cosa è lontana, più prende il colore della nebbia. La nebbia non sa dove sono le luci.",
+        "low": "La luce si controlla in pochi punti e a un quarto della risoluzione. I fasci ci sono, ma sfocati.",
+        "high": "Quattro volte più punti e il doppio della risoluzione. Fasci e ombre nella nebbia sono più nitidi.",
+        "custom": "La tua combinazione di passi e risoluzione."
+      },
+      "custom": "Personalizzato",
+      "lamp": "Lampada",
+      "uv": "UV",
+      "white": "Normale",
+      "uvHint": "La creatura notturna non sopporta la luce UV. Tienila nel fascio e scapperà dietro i pilastri. Prova anche il muro sopra gli archi.",
+      "whiteHint": "La luce normale non le dà fastidio, quindi arriva quasi fino alla recinzione. Ora il messaggio sul muro non si vede.",
+      "view": "Mostra",
+      "final": "Immagine finale",
+      "only": "Solo nebbia",
+      "viewHint": "«Solo nebbia» nasconde la strada e lascia la luce catturata dalla nebbia.",
+      "density": "Densità della nebbia",
+      "forward": "Diffusione in avanti",
+      "slidersHint": "Con una forte diffusione in avanti, un fascio brilla solo quando guardi verso la sua luce. Guarda i fari, poi gira la telecamera.",
+      "steps": "Passi per raggio",
+      "stepsHint": "In quanti punti tra la telecamera e la parete si controlla la luce.",
+      "resolution": "Risoluzione della nebbia",
+      "scales": {
+        "1": "Piena",
+        "2": "1/2",
+        "4": "1/4"
+      },
+      "resolutionHint": "La nebbia è morbida, quindi si può calcolare in un'immagine più piccola e poi ingrandire.",
+      "cleanup": "Nascondere le strisce",
+      "cleanups": {
+        "none": "Niente",
+        "noise": "Rumore",
+        "blur": "Rumore + sfocatura"
+      },
+      "cleanupHints": {
+        "none": "Ogni pixel controlla le stesse distanze, quindi si vedono delle strisce. Sono più evidenti con 8 passi.",
+        "noise": "Ogni pixel parte da un punto leggermente diverso. Le strisce diventano grana.",
+        "blur": "La grana viene mediata con i pixel vicini a una distanza simile."
+      },
+      "points": "Punti per fotogramma",
+      "millions": "{{count}} mln",
+      "lights": "Luci in ogni punto",
+      "signs": {
+        "board": ["AL SICURO FINO", "ALL'ALBA"],
+        "ink": "Buonanotte. Buona fortuna."
+      }
+    },
+    "bloom": {
+      "preset": "Qualità",
+      "presetHint": "Imposta l'intensità, la soglia e il raggio qui sotto, come l'opzione del bloom nel menu di un gioco.",
+      "custom": "Personalizzato",
+      "customHint": "La tua intensità, la tua soglia e il tuo raggio non corrispondono a nessun livello.",
+      "intensity": "Intensità",
+      "intensityHint": "Con quanta forza l'alone sfocato viene sommato all'immagine.",
+      "threshold": "Soglia",
+      "thresholdHint": "Quanto deve essere luminoso un pixel per brillare. 1 è il bianco più luminoso che uno schermo può mostrare, quindi da 1 in su brillano solo le sorgenti di luce. A 0,3 brillano anche le finestre e la strada illuminata, e tutta l'immagine sembra velata.",
+      "radius": "Raggio",
+      "radii": {
+        "small": "Piccolo",
+        "medium": "Medio",
+        "large": "Grande"
+      },
+      "radiusHint": "L'alone viene sfocato in 5 dimensioni, ognuna metà della precedente. Un raggio maggiore dà più peso a quelle grandi e sfocate, quindi l'alone arriva più lontano.",
+      "view": "Vista",
+      "final": "Immagine finale",
+      "glowOnly": "Solo alone",
+      "viewHint": "Mostra solo le parti luminose sfocate, lo strato che il bloom aggiunge sopra l'immagine.",
+      "glowSize": "Texture dell'alone",
+      "passes": "Passaggi in più per fotogramma",
+      "memory": "Memoria in più"
+    },
+    "motionBlur": {
+      "preset": "Qualità",
+      "presetHint": "Imposta l'intensità e il numero di campioni qui sotto, come l'opzione della sfocatura di movimento nel menu di un gioco.",
+      "custom": "Personalizzato",
+      "customHint": "La tua intensità e il tuo numero di campioni non corrispondono a nessun livello.",
+      "strength": "Intensità",
+      "strengthHint": "Quanta parte del movimento di ogni fotogramma viene sfocata. Al 100% si sfoca tutto il percorso fatto dall'oggetto dall'ultimo fotogramma, come con un otturatore sempre aperto. Valori più bassi sfocano meno e conservano più dettagli.",
+      "samples": "Campioni",
+      "samplesHint": "Quante volte ogni pixel legge l'immagine lungo il suo movimento. Con pochi campioni gli oggetti veloci si spezzano in copie fantasma invece di lasciare una scia morbida.",
+      "view": "Vista",
+      "final": "Immagine finale",
+      "velocity": "Vettori di moto",
+      "viewHint": "Mostra il buffer di velocità: quanto si è spostato ogni pixel dall'ultimo fotogramma. Il colore è la direzione, la luminosità è la velocità. Nero significa che non si è mosso.",
+      "frameRate": "Frequenza dei fotogrammi",
+      "uncapped": "Senza limite",
+      "frameRateHint": "A 30 FPS tra un fotogramma e l'altro le cose saltano il doppio, quindi il movimento sembra a scatti e la sfocatura diventa lunga il doppio. Per questo i giochi per console bloccati a 30 FPS usano la sfocatura di movimento.",
+      "camera": "Telecamera",
+      "follow": "Segue l'auto",
+      "trackside": "Bordo pista",
+      "followHint": "La telecamera si muove con l'auto: l'auto resta nitida (tranne le ruote che girano) mentre il mondo intorno si sfoca.",
+      "tracksideHint": "La telecamera sta ferma: il mondo resta nitido e si sfoca solo l'auto che passa.",
+      "velocityBuffer": "Buffer di velocità",
+      "reads": "Letture di texture per pixel",
+      "memory": "Memoria in più"
+    },
+    "dof": {
+      "preset": "Qualità",
+      "presetHint": "Basso sfoca una copia più piccola dell'immagine e la mescola. Alto costruisce ogni pixel fuori fuoco da molti campioni, così le luci intense diventano dischi di bokeh dai bordi netti.",
+      "shape": "Tipo di sfocatura",
+      "shapes": {
+        "gaussian": "Gaussiana",
+        "circle": "Cerchio",
+        "hexagon": "Esagono"
+      },
+      "shapeHints": {
+        "gaussian": "Economica: l'immagine si sfoca una volta a metà risoluzione e si mescola in base alla distanza. Le luci diventano macchie morbide, e le cose sfocate in primo piano hanno bordi netti.",
+        "circle": "Bokeh: ogni pixel raccoglie 192 campioni in un disco, così ogni luce intensa diventa un disco grande quanto la sua sfocatura. Come un obiettivo con l'apertura rotonda.",
+        "hexagon": "Come Cerchio, ma con i campioni disposti in un esagono. Gli obiettivi veri con sei lamelle del diaframma danno proprio questa forma."
+      },
+      "aperture": "Apertura",
+      "apertureHint": "Quanto si apre l'obiettivo, con i nomi usati sulle fotocamere: un numero f più piccolo è un'apertura più ampia, una sfocatura più forte e una zona nitida più sottile. f/16 tiene quasi tutto nitido.",
+      "focus": "Distanza di messa a fuoco",
+      "focusHint": "Oppure clicca su qualsiasi cosa nella scena per metterla a fuoco.",
+      "view": "Vista",
+      "final": "Immagine finale",
+      "focusMap": "Mappa del fuoco",
+      "viewHint": "Mostra quanto è sfocato ogni pixel: l'arancione è davanti al fuoco, il blu dietro, lo scuro è nitido.",
+      "focusDistance": "Messa a fuoco",
+      "backgroundBlur": "Raggio di sfocatura dello sfondo",
+      "reads": "Letture di texture per pixel"
+    },
+    "lensFlare": {
+      "effect": "Lens flare",
+      "effectHint": "Luce che rimbalza dentro l'obiettivo prima di arrivare all'immagine. Ruota la telecamera e guarda i cerchi scivolare sullo schermo.",
+      "style": "Stile",
+      "styles": {
+        "classic": "Classico",
+        "cinematic": "Da cinema"
+      },
+      "styleHints": {
+        "classic": "Come un normale obiettivo fotografico: raggi, un anello e cerchi colorati su una linea che passa per il centro dello schermo.",
+        "cinematic": "Come un obiettivo anamorfico da cinema: una lunga striscia blu orizzontale, il celebre aspetto dei film di fantascienza."
+      },
+      "method": "Metodo",
+      "methods": {
+        "sprites": "Sprite",
+        "image": "Dall'immagine"
+      },
+      "methodHints": {
+        "sprites": "Immagini già pronte disegnate per tre luci scelte a mano: il sole e i fari. Svaniscono quando qualcosa copre la luce.",
+        "image": "Ogni pixel più luminoso del bianco crea il proprio riflesso. Nessuno deve segnare le luci, ma l'aspetto è più difficile da controllare."
+      },
+      "strength": "Intensità",
+      "strengths": {
+        "subtle": "Leggera",
+        "medium": "Media",
+        "strong": "Forte"
+      },
+      "view": "Vista",
+      "final": "Immagine finale",
+      "onlyFlare": "Solo il riflesso",
+      "sun": "Sole",
+      "still": "Fermo",
+      "moving": "In moto",
+      "sunHint": "Il sole in moto passa dietro un pino, e il riflesso svanisce mentre l'albero lo copre.",
+      "sources": "Sorgenti del riflesso",
+      "everyPixel": "pixel luminosi",
+      "sprites": "Sprite disegnati",
+      "passes": "Passaggi in più per fotogramma"
+    },
+    "loupe": {
+      "label": "Lente",
+      "hint": "Mostra i pixel sotto il mouse ingranditi 6 volte, senza e con l'effetto.",
+      "without": "Senza",
+      "with": "Con"
+    },
+    "chromaticAberration": {
+      "effect": "Aberrazione cromatica",
+      "effectHint": "Separa leggermente la parte rossa e quella blu dell'immagine. Guarda i bordi delle cose chiare vicino ai lati dello schermo.",
+      "strength": "Intensità",
+      "strengths": {
+        "subtle": "Leggera",
+        "medium": "Media",
+        "strong": "Forte"
+      },
+      "strengthHint": "Quanto si allontanano il rosso e il blu negli angoli: lo 0,3, lo 0,7 o l'1,5% della larghezza dell'immagine. La maggior parte dei giochi offre solo Attivato e Disattivato e sceglie per te.",
+      "shape": "Dove",
+      "lens": "Come una lente",
+      "everywhere": "Tutto lo schermo",
+      "lensHint": "Niente al centro, massima negli angoli, come in una lente vera. Il centro, dove guardi di più, resta nitido.",
+      "everywhereHint": "Lo stesso spostamento laterale ovunque, quindi anche il testo in mezzo allo schermo prende bordi colorati. I giochi lo usano per colpi subiti, droghe o schermi rotti, non di continuo.",
+      "quality": "Qualità",
+      "qualities": {
+        "3": "3 colori",
+        "16": "Arcobaleno"
+      },
+      "qualityHint": "3 colori sposta il rosso e il blu una volta ciascuno, quindi un effetto forte sembra fatto di copie separate. Arcobaleno fa la media di 16 letture e fonde i colori in una scia morbida, come il vetro vero.",
+      "corner": "Spostamento negli angoli",
+      "center": "Spostamento al centro",
+      "here": "Spostamento sotto la lente",
+      "reads": "Letture di texture per pixel"
+    },
+    "filmGrain": {
+      "level": "Grana della pellicola",
+      "levelHint": "Quanto ogni pixel può schiarirsi o scurirsi a caso. Si vede meglio sulle pareti scure.",
+      "size": "Dimensione della grana",
+      "sizeHint": "In pixel dell'immagine. Una grana più grande si vede meglio, ma è più grezza e copre i piccoli dettagli, come il menu sulla parete.",
+      "motion": "Movimento",
+      "motions": {
+        "frozen": "Ferma",
+        "film": "24 / s",
+        "frame": "Sempre"
+      },
+      "motionHints": {
+        "frozen": "Sempre lo stesso motivo. Ruota la telecamera: la scena si muove, ma i puntini restano incollati allo schermo come sporco.",
+        "film": "Un motivo nuovo 24 volte al secondo, tanto spesso quanto un film cambia fotogramma.",
+        "frame": "Un motivo nuovo a ogni fotogramma. Con molti FPS l'occhio ne fonde diversi in uno, quindi la stessa grana sembra più debole."
+      },
+      "color": "Colore",
+      "mono": "Grigia",
+      "colored": "Colorata",
+      "colorHint": "La grana grigia cambia solo la luminosità, come la pellicola in bianco e nero. Quella colorata è casuale per rosso, verde e blu separatamente, come una foto scattata al buio col telefono.",
+      "change": "Variazione tipica per pixel",
+      "patterns": "Motivi nuovi al secondo",
+      "asFps": "come gli FPS"
+    },
+    "vignette": {
+      "effect": "Vignettatura",
+      "effectHint": "Scurisce l'immagine verso gli angoli. Disattivala e attivala e nota dove vanno i tuoi occhi.",
+      "strength": "Intensità",
+      "strengths": {
+        "subtle": "Leggera",
+        "medium": "Media",
+        "strong": "Forte"
+      },
+      "strengthHint": "Quanta luce perdono gli angoli: il 40, il 75 o il 97%. Al centro non cambia nulla.",
+      "edge": "Bordo",
+      "edges": {
+        "soft": "Morbido",
+        "hard": "Netto"
+      },
+      "edgeHint": "Morbido comincia vicino al centro e si nota appena. Netto comincia vicino agli angoli, come guardando attraverso un tubo.",
+      "shape": "Forma",
+      "oval": "Ovale",
+      "round": "Cerchio",
+      "shapeHint": "L'ovale segue la forma dello schermo. Il cerchio è ciò che dà un obiettivo vero, quindi uno schermo largo si scurisce più ai lati che in alto e in basso.",
+      "tint": "Colore",
+      "tints": {
+        "black": "Nero",
+        "red": "Rosso"
+      },
+      "tintHint": "Il rosso è lo stesso effetto, usato da molti giochi per avvisarti che hai poca salute.",
+      "corner": "Luce rimasta negli angoli",
+      "side": "Luce rimasta ai lati",
+      "here": "Luce rimasta sotto la lente"
+    },
+    "sharpening": {
+      "level": "Nitidezza",
+      "levelHint": "Con quanta forza si aumentano le differenze tra pixel vicini.",
+      "method": "Metodo",
+      "methods": {
+        "simple": "Semplice",
+        "adaptive": "Adattivo"
+      },
+      "methodHints": {
+        "simple": "Rende tutto più nitido allo stesso modo, quindi i bordi forti prendono contorni chiari e scuri (aloni). Si vede meglio su Alto, intorno alle lettere.",
+        "adaptive": "Come il CAS nei giochi: rafforza molto i dettagli deboli e lascia stare i bordi che hanno già un forte contrasto, quindi niente aloni."
+      },
+      "source": "Immagine di partenza",
+      "sourceHint": "La risoluzione a cui si disegna la scena prima di allargarla sullo schermo, come con l'upscaling. Al 100% non c'è quasi nulla da riparare.",
+      "view": "Vista",
+      "final": "Immagine finale",
+      "change": "Solo la modifica",
+      "viewHint": "Mostra solo ciò che la nitidezza aggiunge o toglie, raddoppiato. Grigio significa che non è cambiato nulla.",
+      "size": "Scena disegnata a",
+      "reads": "Letture di texture per pixel"
+    },
+    "spatial": {
+      "mode": "Modalità audio",
+      "modes": {
+        "mono": "Mono",
+        "stereo": "Panning stereo",
+        "hrtf": "Spaziale (HRTF)"
+      },
+      "modeHints": {
+        "mono": "Entrambe le orecchie ricevono lo stesso identico suono. Senti quanto è lontano il drone, ma non dove.",
+        "stereo": "Quello che fa la maggior parte dei giochi senza audio spaziale: il suono diventa solo più forte in un orecchio. Sinistra e destra funzionano, ma un suono davanti e uno dietro di te sono uguali, e sopra di te è semplicemente il centro.",
+        "hrtf": "Ogni orecchio riceve il suono filtrato come lo cambierebbero la tua testa e le tue orecchie da quella direzione. In cuffia si distinguono davanti, dietro e sopra. Chiudi gli occhi e prova a indicare il drone."
+      },
+      "sound": "Suono",
+      "sounds": {
+        "drone": "Drone",
+        "footsteps": "Passi",
+        "clock": "Orologio"
+      },
+      "soundHint": "I suoni con molte frequenze, come i passi e i ticchettii, sono più facili da localizzare di un tono uniforme.",
+      "path": "Percorso del drone",
+      "paths": {
+        "around": "Intorno alla testa",
+        "overhead": "Sopra la testa",
+        "hold": "Fermo"
+      },
+      "pathHints": {
+        "around": "Un cerchio all'altezza delle orecchie. Il panning stereo qui se la cava piuttosto bene.",
+        "overhead": "Da davanti, sopra, dietro e sotto. Con il panning stereo il suono cambia appena; con l'HRTF lo senti passare.",
+        "hold": "Clicca in un punto qualsiasi della stanza per mandarci il drone."
+      },
+      "falloff": "Attenuazione con la distanza",
+      "falloffHint": "I suoni si indeboliscono allontanandosi. Disattivata, il volume è uguale a qualsiasi distanza, quindi cambia solo la direzione.",
+      "playback": "Riproduzione",
+      "play": "Riproduci",
+      "pause": "Pausa",
+      "volume": "Volume",
+      "volumeHint": "Solo quanto forte senti la demo. Gli indicatori delle orecchie mostrano il suono prima di questo punto, quindi non cambiano.",
+      "ears": {
+        "left": "Orecchio sinistro",
+        "right": "Orecchio destro"
+      },
+      "direction": "Direzione",
+      "elevation": "Angolo di altezza",
+      "distance": "Distanza",
+      "ahead": "davanti",
+      "behind": "dietro",
+      "left": "{{degrees}}° a sinistra",
+      "right": "{{degrees}}° a destra",
+      "start": "Avvia l'audio",
+      "headphones": "Usa le cuffie per l'audio spaziale"
+    },
+    "dynamicRange": {
+      "preset": "Gamma dinamica",
+      "presets": {
+        "wide": "Ampia",
+        "medium": "Media",
+        "night": "Notte"
+      },
+      "presetHints": {
+        "wide": "Non si comprime nulla: le esplosioni sono circa 30 dB più forti dei sussurri, come al cinema. Ideale in una stanza silenziosa con buoni altoparlanti o cuffie, ma i sussurri si sentono a fatica.",
+        "medium": "I suoni forti si abbassano un po' e poi si rialza tutto. I sussurri si sentono meglio e le esplosioni colpiscono ancora. Spesso si chiama «TV» o «Standard».",
+        "night": "Compressione forte: sussurri ed esplosioni finiscono quasi allo stesso volume, così puoi giocare piano senza perdere i dialoghi e senza svegliare nessuno. Le esplosioni perdono il loro impatto."
+      },
+      "graph": "Livello del suono",
+      "before": "Prima",
+      "after": "Quello che senti",
+      "graphWaiting": "Avvia l'audio per vedere il grafico.",
+      "gap": "Esplosione rispetto a sussurro",
+      "reduction": "Il compressore abbassa di",
+      "gapHint": "Quanto l'esplosione più forte supera i sussurri, misurato su ciò che senti. Si aggiorna dopo l'esplosione e il sussurro successivi.",
+      "volume": "Volume",
+      "volumeHint": "Solo quanto forte senti la demo. Il grafico mostra il suono prima di questo punto, quindi non cambia.",
+      "playback": "Riproduzione",
+      "play": "Riproduci",
+      "pause": "Pausa",
+      "start": "Avvia l'audio",
+      "startNote": "Prima abbassa un po' il volume: le esplosioni sono forti",
+      "lines": [
+        "Hai sentito?",
+        "State giù. Aspettate il mio segnale.",
+        "Si stanno avvicinando.",
+        "Al tre, ci muoviamo."
+      ]
+    },
+    "volumeMix": {
+      "preset": "Mix predefinito",
+      "presets": {
+        "balanced": "Equilibrato",
+        "music": "Musica",
+        "dialogue": "Dialoghi"
+      },
+      "presetHints": {
+        "balanced": "Dialoghi in primo piano, effetti un po' più bassi e musica ancora di più, più o meno come partono quasi tutti i giochi. Segui la conversazione e senti anche il mondo intorno.",
+        "music": "Musica al massimo, dialoghi ed effetti più bassi. Piacevole mentre esplori, ma ora l'abitante del villaggio si capisce a fatica.",
+        "dialogue": "Musica ed effetti molto abbassati, così ogni parola è chiara. Va bene per i giochi ricchi di storia, per una stanza rumorosa o se fai fatica a seguire il parlato.",
+        "custom": "Il tuo mix. I preset dei giochi sono solo punti di partenza per questi stessi cursori."
+      },
+      "channels": {
+        "master": "Generale",
+        "music": "Musica",
+        "effects": "Effetti",
+        "dialogue": "Dialoghi"
+      },
+      "sliderHint": "I cursori seguono il volume percepito, non la forza del segnale: il 50% è circa 12 dB in meno, che suona più o meno la metà. Generale abbassa tutto insieme, dopo gli altri cursori.",
+      "playback": "Riproduzione",
+      "play": "Riproduci",
+      "pause": "Pausa",
+      "start": "Avvia l'audio",
+      "startNote": "Poi muovi i cursori e guarda gli anelli sopra le sorgenti",
+      "lines": [
+        "Salve, forestiero! Hai scelto una serata rumorosa per farci visita.",
+        "Il fabbro lavora fino all'ultima luce, ogni santo giorno.",
+        "Ma mi senti, con questa musica?",
+        "Prova con i cursori, allora. Forse il gioco ti lascia alzarmi la voce."
+      ]
+    },
+    "speakerSetup": {
+      "gameLabel": "Nel gioco",
+      "gearLabel": "Quello che hai davvero",
+      "game": {
+        "headphones": "Cuffie",
+        "stereo": "Stereo",
+        "surround5": "5.1",
+        "surround7": "7.1"
+      },
+      "gear": {
+        "headphones": "Cuffie",
+        "stereo": "Stereo",
+        "surround5": "5.1",
+        "surround7": "7.1"
+      },
+      "advice": {
+        "match": "Corrispondono: ogni canale inviato dal gioco ha un posto dove andare. L'elicottero ti gira intorno e la voce arriva dal centro, proprio come voleva il gioco.",
+        "lost": "Il gioco invia canali per cui non hai altoparlanti (barrati qui sotto), quindi qui il loro suono si perde. Segui la voce alla radio e l'elicottero: quello che c'era in quei canali è sparito. Spesso Windows o un sintoamplificatore li mescola negli altoparlanti che hai, e così si salva il suono ma non la direzione.",
+        "unused": "Alcuni dei tuoi altoparlanti restano muti (attenuati qui sotto), perché il gioco non invia loro nulla. Hai quelle direzioni ma non le senti. Imposta il gioco in base ai tuoi altoparlanti.",
+        "binauralOnSpeakers": "Modalità cuffie sugli altoparlanti: il gioco filtra il suono come se entrasse direttamente in ogni orecchio. Dagli altoparlanti ogni orecchio sente anche l'altro lato e la stanza, quindi il trucco crolla: l'elicottero dietro di te suona strano invece di suonare dietro. Usala solo con le cuffie.",
+        "stereoOnHeadphones": "Lo stereo in cuffia funziona, ma conosce solo sinistra e destra: l'elicottero suona uguale davanti e dietro di te. Scegli Cuffie nel gioco (o attiva l'audio spaziale) per distinguere il davanti dal dietro.",
+        "surroundOnHeadphones": "Le cuffie hanno solo un lato sinistro e uno destro, quindi qui si perdono il centro (la voce alla radio), il subwoofer e i canali posteriori. Di solito Windows li mescola, ma allora tutto ciò che sta dietro sembra davanti. Meglio scegliere Cuffie nel gioco."
+      },
+      "channelsLabel": "Canali e altoparlanti",
+      "channels": {
+        "L": "Anteriore sinistro",
+        "R": "Anteriore destro",
+        "C": "Centrale",
+        "LFE": "Subwoofer (LFE)",
+        "SL": "Laterale sinistro",
+        "SR": "Laterale destro",
+        "BL": "Posteriore sinistro",
+        "BR": "Posteriore destro"
+      },
+      "status": {
+        "playing": "suona",
+        "lost": "perso",
+        "unused": "muto"
+      },
+      "volume": "Volume",
+      "playback": "Riproduzione",
+      "play": "Riproduci",
+      "pause": "Pausa",
+      "start": "Avvia l'audio",
+      "startNote": "Meglio in cuffia: la demo ricrea intorno a te ogni altoparlante del tuo impianto",
+      "lines": [
+        "L'elicottero ci gira intorno. State bassi.",
+        "Ora è dietro di noi. Non voltatevi.",
+        "Eccolo di nuovo, alla vostra sinistra!"
+      ]
+    },
+    "fieldOfView": {
+      "preset": "Livelli",
+      "horizontal": "Campo visivo orizzontale",
+      "rangeHints": {
+        "narrow": "Come guardare da una finestra. I bersagli lontani sono grandi, ma vedi poco di ciò che hai accanto e correre sembra lento.",
+        "medium": "Quello che cerca la maggior parte degli sparatutto per PC: buona visuale ai lati senza deformare troppo.",
+        "wide": "Vedi molto di più ai lati e correre sembra veloce, ma i bersagli lontani sono piccoli e i bordi sono allungati."
+      },
+      "weapon": "Campo visivo dell'arma",
+      "weaponFixed": "Fisso ({{fov}}°)",
+      "weaponCamera": "Segue la visuale",
+      "weaponHints": {
+        "fixed": "L'arma ha un proprio campo visivo, quindi appare uguale per quanto ampia sia la visuale. Molti sparatutto fanno così.",
+        "camera": "L'arma è disegnata con il campo visivo della telecamera. È grande a 60° e diventa piccola e allungata a 120°."
+      },
+      "movement": "Movimento",
+      "run": "Correre",
+      "stand": "Stare fermi",
+      "movementHints": {
+        "run": "La velocità di corsa è sempre la stessa. Cambia il campo visivo e nota quanto sembra più veloce o più lenta.",
+        "stand": "Stando fermi la deformazione si vede meglio: gira finché una lampada rotonda è al bordo dello schermo."
+      },
+      "vertical": "Campo visivo verticale",
+      "visible": "Bersagli vicini in vista",
+      "size": "Dimensione di ciò che è davanti",
+      "stretch": "Allungamento al bordo",
+      "statsHint": "La dimensione è rispetto a 90°. L'allungamento è quante volte una palla appare più larga che alta ai bordi sinistro e destro. L'angolo verticale dipende dalla forma di questa finestra.",
+      "map": "Vista dall'alto"
+    },
+    "deadzone": {
+      "preset": "Livelli",
+      "size": "Dimensione della zona morta",
+      "sizeHints": {
+        "drift": "Troppo piccola per questa levetta: riposa fuori dalla zona, quindi la telecamera gira anche se nessuno la tocca.",
+        "still": "La levetta riposa dentro la zona, quindi la telecamera sta ferma. Più grande è la zona, più devi spingere prima che succeda qualcosa."
+      },
+      "wear": "Stato della levetta",
+      "wears": {
+        "new": "Nuova",
+        "used": "Usata",
+        "worn": "Consumata"
+      },
+      "wearHint": "Più la levetta è consumata, più lontano dal centro si ferma quando la lasci.",
+      "realStick": "Si sta leggendo la levetta destra del tuo controller, con la sua usura.",
+      "shape": "Forma della zona",
+      "shapes": {
+        "radial": "Rotonda",
+        "axial": "Per asse"
+      },
+      "shapeHints": {
+        "radial": "Misura la distanza dal centro, quindi ogni direzione si comporta allo stesso modo.",
+        "axial": "Ogni asse ha la propria zona. I movimenti leggermente obliqui si agganciano a una linea retta."
+      },
+      "edge": "Oltre il bordo",
+      "smooth": "Da zero",
+      "jump": "Con un salto",
+      "edgeHints": {
+        "smooth": "Il resto della corsa della levetta viene riscalato, quindi il movimento parte piano da zero.",
+        "jump": "Il gioco usa l'inclinazione così com'è. La telecamera salta subito a una velocità più alta e si perde la mira lenta."
+      },
+      "graph": "In orizzontale: quanto è inclinata la levetta. In verticale: quanto riceve il gioco. Tratteggio: senza zona morta.",
+      "control": "Chi muove la levetta",
+      "bot": "Simulazione",
+      "you": "Tu",
+      "controlHints": {
+        "bot": "Un pollice simulato ripete gli stessi movimenti. Trascina nella scena o muovi la levetta destra di un controller vero per prendere il comando.",
+        "you": "Trascina nella scena, usa le frecce o WASD, oppure la levetta destra di un controller."
+      },
+      "tilt": "Inclinazione della levetta",
+      "output": "Il gioco riceve",
+      "drift": "Deriva della visuale a riposo",
+      "keyStick": "Levetta",
+      "keyGame": "Ciò che riceve il gioco",
+      "keyZone": "Zona morta"
+    },
+    "aimAssist": {
+      "preset": "Intensità",
+      "presetHints": {
+        "off": "Nessun aiuto: il mirino va esattamente dove lo manda la levetta.",
+        "low": "Un tocco leggero: un po' di freno e di attrazione vicino ai bersagli.",
+        "standard": "Più o meno quello che la maggior parte dei giochi usa di base.",
+        "high": "Un aiuto forte, come quello di alcuni giochi alla difficoltà più bassa.",
+        "custom": "La tua combinazione delle tre parti qui sotto."
+      },
+      "parts": {
+        "slowdown": "Freno",
+        "magnetism": "Magnetismo",
+        "snap": "Aggancio alla mira"
+      },
+      "partHints": {
+        "slowdown": "Frena il mirino quando sta per scivolare via da un bersaglio.",
+        "magnetism": "Segue un bersaglio in movimento e tira dolcemente verso il suo centro, ma solo mentre muovi la levetta.",
+        "snap": "Premendo mira vicino a un bersaglio, ti gira verso di esso."
+      },
+      "aiming": "Chi mira",
+      "bot": "Giocatore simulato",
+      "you": "Tu",
+      "aimingHints": {
+        "bot": "Un giocatore finto con il controller, dal pollice un po' tremolante e dai riflessi umani. Muove la levetta allo stesso modo con ogni livello, quindi i numeri si confrontano in modo equo.",
+        "you": "WASD o frecce (o la levetta destra di un controller) per puntare, Maiusc o clic destro per mirare, Spazio o clic sinistro per sparare, Esc per restituire i comandi. I tasti spingono la levetta gradualmente, come un pollice."
+      },
+      "zones": "Zone di assistenza",
+      "show": "Mostra",
+      "hide": "Nascondi",
+      "zonesHint": "L'anello intorno a ogni bersaglio è dove agisce l'assistenza, e si illumina quando il mirino si avvicina al centro. Con la distanza si rimpicciolisce più lentamente del bersaglio, quindi quelli lontani ricevono in proporzione più aiuto.",
+      "hits": "Colpi a segno",
+      "onTarget": "Tempo sul bersaglio",
+      "acquire": "Tempo per arrivare al bersaglio",
+      "shots": "Colpi",
+      "elapsed": "Misurato su",
+      "statsHint": "I numeri ripartono da zero ogni volta che cambi un'opzione o chi mira.",
+      "takeOver": "Prendi la mira tu",
+      "giveBack": "Stai mirando tu · Esc restituisce i comandi"
+    },
+    "vsync": {
+      "hints": {
+        "off": "Ogni fotogramma viene mostrato appena è pronto, anche se il monitor è a metà del precedente.",
+        "onFast": "I fotogrammi aspettano il monitor, quindi l'immagine è sempre intera. Il gioco resta fermo a {{hz}} FPS.",
+        "onSlow": "Il gioco non arriva a {{hz}} FPS, quindi ogni fotogramma perde il suo refresh e ne aspetta uno successivo. {{fps}} FPS diventano {{shown}}.",
+        "adaptiveFast": "Il gioco sta al passo con il monitor, quindi funziona proprio come Attivato.",
+        "adaptiveSlow": "Il gioco è più lento del monitor, quindi i fotogrammi in ritardo si mostrano subito. Gli FPS non calano, ma torna il tearing."
+      },
+      "fps": "Il gioco potrebbe andare a",
+      "fpsHint": "Quanti fotogrammi al secondo può fare la scheda video senza aspettare nessuno.",
+      "refresh": "Monitor",
+      "refreshHint": "Il monitor disegna un'immagine intera ogni {{time}} ms.",
+      "speed": "Tempo",
+      "speeds": {
+        "normal": "Normale",
+        "slow": "Moviola",
+        "paused": "Pausa"
+      },
+      "speedHints": {
+        "normal": "Guarda i pali: lì un taglio nell'immagine si vede meglio.",
+        "slow": "50 volte più lento. La linea bianca è il punto in cui il monitor sta disegnando ora, le frecce rosse segnano i tagli.",
+        "paused": "Il tempo si è fermato. Puoi comunque ruotare la telecamera e ingrandire."
+      },
+      "shown": "Fotogrammi nuovi a schermo",
+      "tears": "Tagli al secondo",
+      "lag": "Input lag medio",
+      "statsHint": "Il ritardo conta solo il disegno del fotogramma e l'attesa del monitor. I giochi veri ci aggiungono il loro.",
+      "gpu": "Grafica",
+      "monitor": "Monitor",
+      "timeline": "Gli ultimi 100 ms. Ogni colore è un fotogramma, le linee tratteggiate sono i refresh del monitor.",
+      "tearKey": "Rosso: un taglio, il fotogramma è cambiato a metà di un refresh.",
+      "waitKey": "Sbiadito: il fotogramma pronto aspetta il refresh successivo."
+    },
+    "frameRateLimit": {
+      "limit": "Limite di FPS",
+      "custom": "Limite esatto",
+      "hints": {
+        "none": "La scheda fa quanti più fotogrammi può e lavora sempre a piena potenza. Prova 60.",
+        "useless": "La scheda non arriva mai a {{limit}} FPS, quindi questo limite non cambia nulla. Provane uno più basso.",
+        "steady": "La scheda riesce sempre a fare {{limit}} FPS, quindi ogni fotogramma dura uguale, e nel frattempo riposa.",
+        "partly": "La scheda arriva a {{limit}} FPS solo nei tratti più facili. In quelli più difficili gli FPS scendono sotto il limite."
+      },
+      "card": "Scheda video",
+      "cards": {
+        "weak": "Debole",
+        "medium": "Media",
+        "strong": "Potente"
+      },
+      "cardHint": "In campo aperto può fare circa {{fps}} FPS e consuma fino a {{watts}} W.",
+      "scene": "Strada",
+      "scenes": {
+        "calm": "Solo campi",
+        "changing": "Campi e bosco"
+      },
+      "sceneHints": {
+        "calm": "Ogni inquadratura richiede più o meno lo stesso lavoro.",
+        "changing": "Il bosco richiede quasi il doppio del lavoro dei campi, quindi lì gli FPS calano."
+      },
+      "average": "FPS medi",
+      "low": "L'1% più lento",
+      "usage": "Carico della scheda video",
+      "power": "Consumo",
+      "temperature": "Temperatura",
+      "statsHint": "Medie su un giro di 8 secondi di una scheda simulata. Le schede vere sono diverse, ma si comportano allo stesso modo.",
+      "graphTitle": "Tempo per fotogramma",
+      "graph": "Gli ultimi 4 secondi. Una linea più bassa significa fotogrammi più rapidi, una piatta un movimento fluido. Tratteggio arancione: il limite."
+    },
+    "difficulty": {
+      "levelHints": {
+        "easy": "Attacca un nemico alla volta e ti avvisa con largo anticipo. Puoi incassare molti colpi.",
+        "normal": "Possono attaccare due nemici insieme e c'è meno tempo per reagire.",
+        "hard": "Tre insieme, avvisi brevi e il doppio della salute rispetto a Facile. Il coltello arriva quasi appena lo vedi.",
+        "adaptive": "Il gioco osserva come te la cavi: ogni colpo che subisci lo rende più facile, ogni nemico che batti lo rende più difficile.",
+        "custom": "La tua combinazione. La tabella qui sotto mostra quanto è difficile."
+      },
+      "graphLabel": "Come è cambiato il livello di difficoltà nell'ultimo minuto",
+      "rules": "Cosa cambia il livello",
+      "names": {
+        "health": "Salute dei nemici",
+        "damage": "Danno subito per colpo",
+        "attackers": "Attaccano insieme",
+        "warning": "Avviso prima del colpo",
+        "pause": "Pausa tra gli attacchi"
+      },
+      "hits_one": "{{count}} colpo",
+      "hits_other": "{{count}} colpi",
+      "ofEnemies": "{{value}} su 4",
+      "seconds": "{{value}} s",
+      "rulesHint": "Muovi un solo cursore e guarda quanto cambia la tabella qui sotto.",
+      "rulesAdaptive": "Qui è il gioco a muoverli da solo, durante il combattimento.",
+      "player": "Chi combatte",
+      "players": {
+        "beginner": "Principiante",
+        "average": "Medio",
+        "expert": "Esperto",
+        "you": "Tu"
+      },
+      "playerHints": {
+        "beginner": "Un giocatore simulato che nota un coltello alzato dopo circa mezzo secondo e spesso sbaglia il tempo della parata.",
+        "average": "Un giocatore simulato con discreti riflessi che a volte attacca nel momento sbagliato.",
+        "expert": "Un giocatore simulato che nota quasi ogni avviso e para con precisione.",
+        "you": "WASD o frecce per muoverti, clic o Spazio per colpire, clic destro o Maiusc per parare. Funziona anche un gamepad. Un nemico parato subisce danni doppi."
+      },
+      "hidden": "Regole nascoste",
+      "show": "Mostra",
+      "hide": "Nascondi",
+      "hiddenHint": "Il gioco non te lo dice mai: i nemici non ti assalgono tutti insieme, fanno a turno.",
+      "legend": {
+        "attack": "Attacca, il cerchio si riempie fino al colpo",
+        "queue": "Pronto, aspetta il suo turno",
+        "rest": "Fa una pausa",
+        "open": "Parato e scoperto, subisce danni doppi"
+      },
+      "chances": "Combattimenti vinti",
+      "yours": "Le tue regole",
+      "chancesHint": "Ogni numero viene da 200 combattimenti giocati in sottofondo con le stesse regole.",
+      "length": "Con la scelta attuale, un combattimento dura circa {{value}} s.",
+      "score": "Vinti: {{won}} · Persi: {{lost}}",
+      "fightStats": "Questo combattimento: colpi subiti {{hits}}, parate {{parries}}",
+      "won": "Vittoria",
+      "lost": "Sconfitta",
+      "health": "Salute",
+      "keys": "WASD muoviti · clic colpisci · clic destro para · Esc indietro",
+      "takeOver": "Clicca per combattere tu"
+    },
+    "hud": {
+      "modeHints": {
+        "off": "Niente di niente. Il massimo dell'immersione, ma scoprirai di aver finito le munizioni solo quando l'arma resta muta.",
+        "world": "I dati fanno parte del gioco stesso, come in Dead Space: la salute brilla sulla schiena della tuta e le munizioni fluttuano sopra l'arma.",
+        "dynamic": "Un elemento compare solo quando cambia o diventa importante, poi svanisce.",
+        "full": "Tutto, sempre. Nulla ti coglie di sorpresa, ma c'è molto da guardare."
+      },
+      "elements": "Elementi",
+      "names": {
+        "health": "Salute",
+        "ammo": "Munizioni",
+        "map": "Mappa",
+        "crosshair": "Mirino",
+        "goal": "Obiettivo",
+        "damage": "Danni e salute dei nemici"
+      },
+      "places": {
+        "health": "sulla schiena",
+        "ammo": "sopra l'arma",
+        "map": "vicino alla mano sinistra",
+        "crosshair": "tre punti laser",
+        "goal": "linea sul pavimento",
+        "damage": "ferite luminose"
+      },
+      "opacity": "Opacità",
+      "opacityHint": "Un HUD più trasparente nasconde meno il gioco, ma si legge peggio su uno sfondo chiaro.",
+      "opacityOff": "Funziona solo con un HUD disegnato sullo schermo.",
+      "player": "Chi gioca",
+      "players": {
+        "bot": "Simulato",
+        "you": "Tu"
+      },
+      "playerHints": {
+        "bot": "Attraversa la nave da solo, così puoi confrontare i livelli con calma. Clicca sulla scena per prendere i comandi.",
+        "you": "WASD per muoverti, mouse per mirare e sparare, R per ricaricare, Q per curarti. Esc restituisce i comandi."
+      },
+      "covered": "L'HUD copre",
+      "shown": "Elementi sullo schermo",
+      "quiz": "Test di attenzione",
+      "quizHint": "Per sei volte vedi un secondo di combattimento. Poi dici quanta salute e quante munizioni avevi. I livelli arrivano in ordine casuale.",
+      "quizStart": "Inizia il test",
+      "quizStop": "Ferma il test",
+      "round": "{{now}} di {{all}}",
+      "ready": "Preparati…",
+      "ask": {
+        "health": "Quanta salute avevi?",
+        "ammo": "Quanti colpi restavano?"
+      },
+      "takeOver": "Prendi i comandi",
+      "keys": "WASD · mouse · R ricarica · Q cura · Esc",
+      "game": {
+        "health": "SALUTE",
+        "weapon": "TAGLIERINA AL PLASMA",
+        "reloading": "RICARICA…",
+        "goals": [
+          "Raggiungi la sala macchine",
+          "Riavvia il generatore",
+          "Trova la strada per la navetta"
+        ],
+        "doors": ["MACCHINE", "GENERATORE", "NAVETTA"],
+        "graffiti": ["IL TUO HUD È", "DIETRO DI TE"]
+      }
+    },
+    "subtitles": {
+      "presetHint": "Prova a seguire chi dice cosa senza alcun suono.",
+      "size": "Dimensione del testo",
+      "sizeHint": "Su uno schermo a 1080p. Per una TV si consigliano almeno circa 26 px.",
+      "background": "Sfondo",
+      "backgrounds": {
+        "none": "Nessuno",
+        "outline": "Contorno",
+        "box": "Riquadro"
+      },
+      "names": "Nome di chi parla",
+      "nameOptions": {
+        "none": "Nessuno",
+        "plain": "Nome",
+        "color": "A colori"
+      },
+      "sounds": "Descrizione dei suoni",
+      "soundsHint": "Descrive anche i suoni importanti che nessuno pronuncia.",
+      "arrow": "Freccia di direzione",
+      "arrowHint": "Indica chi si sente ma non è sullo schermo. Gira la telecamera in quella direzione.",
+      "contrast": "Contrasto con lo sfondo",
+      "speed": "Velocità di lettura",
+      "perSecond": "{{value}} caratteri/s",
+      "contrastHint": "Misurato sulla parte più chiara dell'immagine dietro le lettere. Sotto 4,5 : 1 si legge a fatica.",
+      "people": {
+        "mila": "Mila",
+        "stefan": "Stefan",
+        "andrej": "Andrej"
+      },
+      "lines": [
+        "Il fuoco si sta spegnendo. Abbiamo altra legna?",
+        "Solo questi due ceppi. Non dureranno fino al mattino.",
+        "[un lupo ulula in lontananza]",
+        "Hai sentito?",
+        "Spegnete il fuoco! Qualcuno sta attraversando il fiume!",
+        "[la neve scricchiola sotto dei passi]",
+        "Silenzio. Nessuno si muova finché non passano."
+      ]
+    },
+    "uiScale": {
+      "scale": "Dimensione",
+      "scaleHint": "Un testo più grande si legge meglio, ma l'interfaccia copre una parte maggiore del gioco.",
+      "device": "Stai giocando su",
+      "devices": {
+        "phone": "Telefono",
+        "monitor": "Monitor",
+        "tv": "TV"
+      },
+      "deviceHints": {
+        "phone": "6,5 pollici, tra le mani.",
+        "monitor": "27 pollici, sulla scrivania.",
+        "tv": "55 pollici, dall'altra parte del salotto."
+      },
+      "distance": "Distanza dallo schermo",
+      "distanceHint": "Lo stesso testo sembra la metà dal doppio della distanza.",
+      "letters": "Dimensione delle lettere per l'occhio",
+      "minutes": "{{value}}′",
+      "covered": "L'interfaccia copre",
+      "verdict": "Testo più piccolo",
+      "verdicts": {
+        "unreadable": "Quasi illeggibile",
+        "hard": "Faticoso",
+        "fine": "Leggibile",
+        "easy": "Facile da leggere"
+      },
+      "suggest": "Imposta al {{value}}%",
+      "suggestHint": "La dimensione con cui le lettere più piccole arrivano a 20′ (minuti d'arco, 1/60 di grado). È comoda per la maggior parte delle persone.",
+      "game": {
+        "quest": "Missione",
+        "questName": "La carovana perduta",
+        "steps": ["Trova le tracce vicino al vecchio ponte", "Chiedi del mercante al locandiere"],
+        "inventory": "Inventario",
+        "items": [
+          "Spada d'acciaio",
+          "Pozione curativa",
+          "Vecchia mappa",
+          "Corda",
+          "Torcia",
+          "Pane"
+        ],
+        "itemName": "Spada d'acciaio",
+        "stats": ["Danno: 42", "Resistenza: 87%", "Peso: 3,5 kg"],
+        "about": "Forgiata nelle miniere del nord. Infligge più danni ai nemici senza armatura.",
+        "hint": "Premi E per parlare"
+      }
+    },
+    "holdToggle": {
+      "preset": "Tutte le azioni",
+      "mixed": "Ogni azione per conto suo",
+      "actions": {
+        "sprint": "Scatto",
+        "crouch": "Accovacciarsi",
+        "aim": "Mira"
+      },
+      "modes": {
+        "hold": "Tieni premuto",
+        "toggle": "Alterna"
+      },
+      "modeHints": {
+        "hold": "L'azione dura solo finché tieni il dito sul tasto.",
+        "toggle": "Una pressione la attiva, un'altra la disattiva.",
+        "mixed": "Molti giochi ti lasciano scegliere per ogni azione."
+      },
+      "tasks": {
+        "walk": "Si cammina verso il prossimo ostacolo…",
+        "sprint": "Vento forte! Scatta per superarlo.",
+        "crouch": "Tunnel basso! Accovacciati per passare.",
+        "aim": "Mira al bersaglio finché non cade.",
+        "forgot": "L'azione è ancora attiva. Disattivala per andare più veloce.",
+        "done": "Ce l'hai fatta!"
+      },
+      "bot": "Il gioco va da solo. Premi A, S o D per prendere i comandi.",
+      "player": "Stai giocando tu.",
+      "giveBack": "Lascialo giocare da solo",
+      "thisRun": "Questo giro",
+      "lastRun": "Il giro prima",
+      "held": "Dita sui tasti",
+      "presses": "Pressioni",
+      "time": "Durata del giro",
+      "seconds": "{{value}} s",
+      "statsHint": "Confronta un giro intero con Tieni premuto e uno con Alterna."
+    },
+    "colorblind": {
+      "mode": "Modalità daltonici",
+      "modeHints": {
+        "normalOff": "Vedi tutti i colori, quindi non ti serve aiuto. Scegli altri occhi qui sotto per vedere il problema.",
+        "normalOn": "Con la vista normale questa modalità cambia solo l'aspetto del gioco. Scegli altri occhi qui sotto.",
+        "off": "Il gioco non fa nulla. Cerca i colori che si sono confusi, poi attiva la modalità per questi occhi.",
+        "match": "Questa modalità è fatta per gli occhi che hai scelto.",
+        "related": "Questa modalità è per l'altro tipo di daltonismo rosso-verde. È simile, ma non è quella esatta.",
+        "wrong": "Questa modalità è per un altro tipo di daltonismo, quindi può rendere alcuni colori ancora più difficili da distinguere."
+      },
+      "method": "Come aiuta il gioco",
+      "methods": {
+        "filter": "Filtro",
+        "colors": "Colori nuovi"
+      },
+      "methodHints": {
+        "filter": "Sposta tutti i colori dell'immagine, compresi l'erba e il cielo. Facile da aggiungere a qualsiasi gioco.",
+        "colors": "Sostituisce solo i colori che hanno un significato: squadre, zone e bottino. Il mondo resta uguale."
+      },
+      "shapes": "Forme e icone",
+      "shapesHint": "Cerchio: compagno, croce: nemico. Più: cura, triangolo: pericolo. Più stelle: bottino più raro. Aiuta tutti, qualunque siano i loro occhi.",
+      "vision": "Con quali occhi guardi",
+      "normal": "Vista normale",
+      "visionHints": {
+        "normal": "Funzionano tutti e tre i tipi di coni dell'occhio.",
+        "protanopia": "Mancano i coni per la luce rossa. Il rosso sembra scuro e si confonde con il verde e il marrone.",
+        "deuteranopia": "Mancano i coni per la luce verde. Rosso, verde e arancione diventano tutti gialli e marroni simili.",
+        "tritanopia": "Mancano i coni per la luce blu. Il blu sembra verde. Molto rara."
+      },
+      "strength": "Intensità",
+      "strengthHint": "La maggior parte delle persone daltoniche ha una forma più lieve, in cui i coni funzionano ma non del tutto.",
+      "pairs": {
+        "teams": "Compagno e nemico",
+        "zones": "Cura e pericolo",
+        "uncommonLegendary": "Non comune e leggendario",
+        "rareEpic": "Raro ed epico",
+        "uncommonRare": "Non comune e raro"
+      },
+      "verdicts": {
+        "same": "quasi uguali",
+        "close": "simili",
+        "clear": "ben distinti"
+      },
+      "pairsHint": "I colori importanti come li vedono gli occhi scelti. Il numero indica quanto sembrano diversi: sotto 10 sono quasi uguali.",
+      "without": "Senza aiuto",
+      "with": "Con aiuto"
+    },
+    "rayTracing": {
+      "level": "Ray tracing",
+      "levelHints": {
+        "0": "Nessun raggio. Una mappa delle ombre, un'immagine della stanza scattata in anticipo come riflesso e la stessa luce debole ovunque.",
+        "1": "Raggi solo per le ombre. Sono nette vicino a un oggetto e più morbide lontano. I riflessi sono ancora un'immagine scattata in anticipo.",
+        "2": "Raggi per le ombre e i riflessi. Lo specchio, le sfere e il pavimento ora mostrano quello che c'è davvero nella stanza.",
+        "3": "Raggi per tutta la luce. Rimbalza sulle pareti, quindi il rosso e il verde si diffondono su tutto ciò che è vicino."
+      },
+      "samples": "Campioni per pixel",
+      "samplesHint": "Più campioni significano meno grana, ma molti più raggi. Si vede meglio con la riduzione del rumore disattivata.",
+      "denoiser": "Riduzione del rumore",
+      "denoiserHints": {
+        "on": "Fonde i fotogrammi precedenti e i pixel vicini in un'immagine pulita.",
+        "off": "Questo è ciò che i raggi danno davvero: ogni pixel ha il suo errore casuale."
+      },
+      "light": "Dimensione della lampada",
+      "lights": {
+        "small": "Piccola",
+        "large": "Grande"
+      },
+      "lightHint": "Una lampada più grande dà ombre più morbide, ma solo con il ray tracing. Una mappa delle ombre la tratta come un singolo punto.",
+      "ball": "Palla gialla",
+      "moving": "In movimento",
+      "still": "Ferma",
+      "ballHints": {
+        "moving": "Cercala nello specchio e nota come la sua ombra la segue con un leggero ritardo.",
+        "still": "Quando nulla si muove, la riduzione del rumore ha il tempo di raccogliere sempre più fotogrammi, quindi l'immagine diventa più pulita."
+      },
+      "perPixel": "Raggi per pixel (media)",
+      "perFrame": "Raggi per fotogramma",
+      "size": "Dimensione dell'immagine"
+    },
+    "cameraShake": {
+      "level": "Intensità",
+      "levelHints": {
+        "off": "La telecamera è ferma. La gabbia nella mano continua a oscillare, perché il personaggio cammina davvero.",
+        "low": "Senti i colpi e i passi, ma l'immagine resta leggibile.",
+        "full": "L'effetto completo. Dopo qualche minuto dà fastidio ad alcune persone.",
+        "custom": "La tua combinazione di scosse e dondolio."
+      },
+      "custom": "Personalizzato",
+      "shake": "Scosse da impatto",
+      "bob": "Dondolio camminando",
+      "slidersHint": "Molti giochi li separano, perché il dondolio non smette mai, mentre la scossa è breve.",
+      "blast": "Dinamite",
+      "blasts": {
+        "near": "Vicino",
+        "far": "Lontano"
+      },
+      "blastHint": "Più l'esplosione è lontana, più la scossa è debole.",
+      "pace": "Movimento",
+      "paces": {
+        "stand": "Fermo",
+        "walk": "Passo",
+        "run": "Corsa"
+      },
+      "paceHints": {
+        "stand": "Senza passi non c'è dondolio, quindi vedi solo la scossa.",
+        "walk": "A ogni passo la testa scende e si inclina verso il piede d'appoggio.",
+        "run": "I passi sono più rapidi e più lunghi, quindi il dondolio è forte il doppio."
+      },
+      "collapse": "Crollo della miniera",
+      "collapseOn": "Da solo",
+      "collapseOff": "Solo pulsanti",
+      "collapseHint": "Disattivalo per osservare il dondolio in pace.",
+      "kind": "Tipo di scossa",
+      "kinds": {
+        "move": "Movimento",
+        "turn": "Rotazione",
+        "both": "Entrambi"
+      },
+      "kindHints": {
+        "move": "La telecamera salta di lato, in alto e in basso. Le cose vicine si muovono molto, quelle lontane appena.",
+        "turn": "La telecamera ruota. Si muove tutta l'immagine, quindi anche una piccola rotazione sembra forte.",
+        "both": "È quello che fa la maggior parte dei giochi."
+      },
+      "noise": "Forma della scossa",
+      "noises": {
+        "jumpy": "Casuale",
+        "smooth": "Rumore continuo"
+      },
+      "noiseHints": {
+        "jumpy": "La telecamera salta in un punto nuovo 30 volte al secondo. L'immagine sfarfalla.",
+        "smooth": "La telecamera scivola da un punto all'altro, come se qualcuno la tenesse davvero in mano."
+      },
+      "center": "Centro dello schermo",
+      "centers": {
+        "none": "Niente",
+        "aim": "Mirino",
+        "dot": "Punto"
+      },
+      "centerHints": {
+        "none": "Nessun segno al centro.",
+        "aim": "L'anello arancione è il punto a cui miravi. Guarda quanto si allontana dal mirino.",
+        "dot": "Un punto fermo su cui riposare gli occhi. Ad alcune persone riduce la nausea."
+      },
+      "numbers": {
+        "trauma": "Forza dell'impatto",
+        "moved": "Telecamera spostata di",
+        "turned": "Telecamera ruotata di",
+        "miss": "Errore a 20 m"
+      },
+      "graphHits": "Impatti",
+      "graphSteps": "Passi",
+      "signs": {
+        "danger": ["Pericolo!", "Esplosivi"],
+        "exit": ["Uscita"],
+        "days": ["Giorni senza incidenti:", "0"]
+      }
+    },
+    "mouseSensitivity": {
+      "level": "Sensibilità",
+      "levelHints": {
+        "low": "I bersagli piccoli sono facili, ma per voltarti devi sollevare il mouse.",
+        "medium": "Un compromesso che va bene quasi a tutti.",
+        "high": "Basta un piccolo movimento per voltarti, ma è facile superare i bersagli piccoli.",
+        "custom": "La tua combinazione di sensibilità e DPI."
+      },
+      "custom": "Personalizzato",
+      "sens": "Sensibilità nel gioco",
+      "dpi": "DPI del mouse",
+      "dpiHint": "800 DPI × 1 dà lo stesso risultato di 400 DPI × 2. Conta solo il loro prodotto, l'eDPI. I centimetri sono esatti se il tuo mouse è impostato a 800 DPI.",
+      "numbers": {
+        "cm": "Per un giro completo",
+        "edpi": "eDPI",
+        "step": "Passo più piccolo"
+      },
+      "test": "Test di mira",
+      "testStart": "Inizia il test",
+      "testHint": "{{count}} bersagli: quelli piccoli vogliono precisione, i giri ampi vogliono velocità. Fallo con due sensibilità e confronta.",
+      "columns": {
+        "cm": "cm",
+        "fine": "Piccoli (s)",
+        "wide": "Giro (s)",
+        "accuracy": "A segno",
+        "over": "Superati"
+      },
+      "zoom": "Con lo zoom",
+      "zooms": {
+        "same": "Uguale",
+        "matched": "Adattata"
+      },
+      "zoomSens": "Sensibilità dello zoom",
+      "zoomHints": {
+        "same": "Lo stesso movimento ti gira allo stesso modo, ma lo zoom ingrandisce l'immagine, quindi tutto sembra circa tre volte più veloce.",
+        "matched": "L'immagine intorno al mirino si muove alla stessa velocità con e senza zoom.",
+        "custom": "Il tuo valore per il clic destro."
+      },
+      "takeOver": "Clicca per mirare",
+      "failed": "Il mouse non è stato bloccato, riprova",
+      "playing": "Clic sinistro spara · Clic destro ingrandisce · Esc libera il mouse",
+      "first": "Colpisci il bersaglio indicato per iniziare il test",
+      "round": "Bersaglio {{round}} di {{count}}",
+      "pads": "{{count}} tappetini",
+      "signs": {
+        "mice": "Acchiappa il topo!",
+        "balloons": "Palloncini",
+        "bottles": "Bottiglie",
+        "plates": "Piatti"
+      }
+    },
+    "mouseAcceleration": {
+      "level": "Accelerazione",
+      "levelHints": {
+        "off": "Conta solo la distanza. Lo stesso movimento dà sempre la stessa rotazione.",
+        "on": "Conta anche la velocità della mano. Sulla stessa distanza, un movimento lento ti gira di meno e uno veloce di più."
+      },
+      "tempo": "Ritmo del movimento",
+      "tempos": {
+        "mix": "Misto",
+        "slow": "Lento",
+        "medium": "Medio",
+        "fast": "Veloce"
+      },
+      "tempoHint": "La mano ha imparato un solo movimento, {{count}} cm verso destra. Cambia solo la sua velocità.",
+      "turns": "Rotazione con gli stessi {{count}} cm",
+      "columns": {
+        "tempo": "Ritmo",
+        "setting": "Accelerazione",
+        "slow": "Lento",
+        "fast": "Veloce",
+        "miss": "Errore"
+      },
+      "test": "Test della memoria muscolare",
+      "testStart": "Inizia il test",
+      "testHint": "Prima {{learn}} lanci con la luce accesa, così la mano impara la rotazione fino al bersaglio. Poi {{blind}} al buio, alcuni lenti, altri veloci. Più significa che hai girato troppo, meno che hai girato poco. Provalo con e senza accelerazione.",
+      "takeOver": "Clicca per lanciare le stelle",
+      "failed": "Il mouse non è stato bloccato, riprova",
+      "playing": "Clic sinistro lancia · Esc libera il mouse",
+      "learning": "Allenamento {{round}} di {{count}}: girati verso il bersaglio e clicca",
+      "blind": {
+        "slow": "Al buio {{round}} di {{count}}: la stessa rotazione, LENTA",
+        "fast": "Al buio {{round}} di {{count}}: la stessa rotazione, VELOCE"
+      },
+      "curve": "Rotazione per centimetro",
+      "axis": "Velocità della mano (cm/s)",
+      "fromAbove": "I lanci dall'alto",
+      "scroll": ["Lento è", "fluido,", "fluido", "è veloce"]
+    },
+    "invertY": {
+      "level": "Asse Y invertito",
+      "levelHints": {
+        "off": "Allontani il mouse e il muso sale, come se muovessi un mirino sullo schermo.",
+        "on": "Allontani il mouse e il muso scende, come se impugnassi una vera cloche."
+      },
+      "view": "Vista",
+      "views": {
+        "cockpit": "Dalla cabina",
+        "behind": "Dall'esterno"
+      },
+      "viewHints": {
+        "cockpit": "Guarda il guanto sulla cloche. Quando tira indietro, il muso sale.",
+        "behind": "Quando la telecamera segue l'aereo, alcune persone preferiscono l'altra opzione."
+      },
+      "columns": {
+        "hand": "Mano",
+        "setting": "Asse Y",
+        "hits": "Anelli",
+        "wrong": "Partenze errate"
+      },
+      "ways": {
+        "away": "Lontano",
+        "toward": "Verso di te"
+      },
+      "up": "muso su",
+      "down": "muso giù",
+      "test": "Qual è la tua?",
+      "testStart": "Inizia il test",
+      "testHint": "Vola attraverso {{count}} anelli. Il test conta anche quante volte la tua mano è partita dalla parte sbagliata. Prova entrambe le opzioni, senza allenarti.",
+      "takeOver": "Clicca per pilotare l'aereo",
+      "failed": "Il mouse non è stato bloccato, riprova",
+      "playing": "Muovi il mouse per volare · Esc libera il mouse",
+      "ring": "Anello {{round}} di {{count}}",
+      "parts": {
+        "hand": "Mano",
+        "stick": "Cloche",
+        "nose": "Muso"
+      },
+      "follows": "La cloche segue la mano",
+      "opposes": "La cloche va contro la mano"
+    },
+    "vibration": {
+      "level": "Vibrazione",
+      "levelHints": {
+        "off": "Il controller sta fermo. Solo gli occhi e le orecchie ti dicono com'è la strada e quando prendi un colpo.",
+        "low": "Senti bene i colpi, e appena il ronzio leggero.",
+        "high": "Forza piena. Senti anche la strada e il motore.",
+        "custom": "La tua intensità."
+      },
+      "strength": "Intensità",
+      "kind": "Tipo di feedback aptico",
+      "kinds": {
+        "motors": "Motori normali",
+        "precise": "Preciso"
+      },
+      "kindHints": {
+        "motors": "Il peso deve mettersi in moto e fermarsi, quindi i piccoli colpi si fondono in un ronzio.",
+        "precise": "Il magnete parte e si ferma quasi all'istante, quindi senti ogni colpo separatamente."
+      },
+      "road": "Superficie",
+      "roads": {
+        "stage": "Tappa intera",
+        "asphalt": "Asfalto",
+        "gravel": "Ghiaia",
+        "curb": "Cordolo"
+      },
+      "roadHints": {
+        "stage": "Le superfici si alternano, con un salto e un barile lungo il percorso.",
+        "asphalt": "Senti solo il motore. Una buona superficie per provare gli eventi.",
+        "gravel": "I sassolini muovono il motore piccolo e le buche quello grande.",
+        "curb": "Nove colpi al secondo. È qui che i due tipi di feedback differiscono di più."
+      },
+      "events": "Eventi",
+      "eventNames": {
+        "gear": "Marcia",
+        "jump": "Salto",
+        "crash": "Urto"
+      },
+      "eventsHint": "Il cambio di marcia è il più breve. Guarda quanto ne resta con i motori normali.",
+      "pad": "Il tuo controller",
+      "connected": "Collegato, e vibra insieme alla demo.",
+      "notConnected": "Non collegato. Se ne hai uno, collegalo e premi un suo tasto.",
+      "line": {
+        "motors": "Linea bianca: lo stesso con il feedback preciso",
+        "precise": "Linea bianca: lo stesso con i motori normali"
+      },
+      "graph": {
+        "low": "Motore grande, a sinistra",
+        "high": "Motore piccolo, a destra",
+        "surfaces": {
+          "asphalt": "Asfalto",
+          "gravel": "Ghiaia",
+          "curb": "Cordolo",
+          "air": "Aria"
+        },
+        "events": {
+          "gear": "Marcia",
+          "jump": "Atterraggio",
+          "crash": "Urto"
+        }
+      }
+    }
+  },
+  "categories": {
+    "display": "Schermo",
+    "graphics": "Grafica",
+    "effects": "Effetti",
+    "audio": "Audio",
+    "controls": "Comandi",
+    "gameplay": "Gioco",
+    "accessibility": "Accessibilità"
+  },
+  "settings": {
+    "resolution": {
+      "name": "Risoluzione e scala di rendering",
+      "summary": "Quanti pixel disegna il gioco, e perché meno pixel significano più fotogrammi.",
+      "levels": ["25%", "50%", "75%", "100%"],
+      "glance": {
+        "improves": "Nitidezza e dettagli",
+        "recommended": "Nativa (100%) se raggiungi gli FPS che vuoi. Altrimenti dal 70 all'85%, o un upscaler (DLSS, FSR, XeSS), prima di abbassare altre impostazioni.",
+        "aliases": "Scala della risoluzione, Scala di rendering, Risoluzione di rendering, Percentuale dello schermo, Risoluzione 3D, Render Scale, Resolution Scale"
+      }
+    },
+    "display-mode": {
+      "name": "Modalità schermo",
+      "summary": "Schermo intero, senza bordi o finestra, e perché può cambiare l'input lag.",
+      "levels": ["Finestra", "Senza bordi", "Intero"],
+      "glance": {
+        "improves": "Quanto in fretta puoi uscire dal gioco, e un po' l'input lag",
+        "recommended": "Senza bordi per quasi tutti. Schermo intero per i giochi competitivi e quelli più vecchi. Finestra quando devi vedere anche altro.",
+        "aliases": "Modalità di visualizzazione, Modalità finestra, Schermo intero, Schermo intero esclusivo, Finestra senza bordi, Schermo intero in finestra, Fullscreen, Borderless"
+      }
+    },
+    "vsync": {
+      "name": "V-Sync",
+      "summary": "Eliminare il tearing aspettando il monitor, al prezzo di un po' di input lag.",
+      "levels": ["Disattivato", "Attivato", "Adattivo"],
+      "glance": {
+        "improves": "Immagine intera, senza tagli quando la visuale si muove",
+        "recommended": "Attivato nei giochi più lenti se gli FPS restano sopra la frequenza di aggiornamento, Disattivato in quelli competitivi. Se il monitor ha G-Sync o FreeSync, usa prima quello.",
+        "aliases": "V-Sync, VSync, Sincronizzazione verticale, Sincronia verticale, Sincronizzazione verticale adattiva, Enhanced Sync, Fast Sync"
+      }
+    },
+    "frame-rate-limit": {
+      "name": "Limite di FPS",
+      "summary": "Limitare gli FPS per avere fotogrammi più regolari, meno calore e ventole più silenziose.",
+      "levels": ["30", "60", "144", "Illimitato"],
+      "glance": {
+        "improves": "Movimento regolare, meno calore, meno rumore e più durata della batteria",
+        "recommended": "Qualche FPS sotto la frequenza di aggiornamento su un monitor G-Sync o FreeSync. Altrimenti un numero che la tua scheda regge anche nelle parti pesanti.",
+        "aliases": "Limite fotogrammi, FPS massimi, Frequenza fotogrammi massima, Limitatore di FPS, Limite di FPS in background, Frame Rate Limit, FPS Cap"
+      }
+    },
+    "brightness": {
+      "name": "Luminosità e gamma",
+      "summary": "Perché al primo avvio i giochi ti chiedono di rendere un logo «appena visibile».",
+      "levels": ["Scuro", "Predefinito", "Chiaro"],
+      "glance": {
+        "improves": "Quanto vedi nelle parti scure dell'immagine",
+        "recommended": "Segui la calibrazione del gioco con la luce in cui giochi di solito. Se è troppo scuro, alza il gamma e non la luminosità.",
+        "aliases": "Luminosità, Gamma, Contrasto, Correzione gamma, Calibrazione dello schermo, Brightness"
+      }
+    },
+    "hdr": {
+      "name": "HDR",
+      "summary": "Luci più intense e colori più ricchi, se il tuo schermo può davvero mostrarli.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "Luci intense, dettagli nelle parti chiare e saturazione dei colori",
+        "recommended": "Attivato, se hai un OLED, un Mini LED o una TV con un buon HDR. Con i monitor DisplayHDR 400 confrontalo prima con l'SDR, che spesso è migliore.",
+        "aliases": "High Dynamic Range, Ampia gamma dinamica, HDR10, HDR10+, Dolby Vision, Luminosità massima, Bianco carta"
+      }
+    },
+    "anti-aliasing": {
+      "name": "Anti-aliasing",
+      "summary": "Ammorbidire i bordi a «scaletta» che compaiono sulle linee diagonali.",
+      "levels": ["Disattivato", "2x", "4x", "8x"],
+      "glance": {
+        "improves": "Bordi lisci, senza scalette né sfarfallio",
+        "recommended": "TAA (o DLAA / FSR native AA) nella maggior parte dei giochi moderni. SMAA se il TAA ti sembra troppo sfocato, MSAA solo nei giochi più vecchi o più semplici.",
+        "aliases": "AA, Antialiasing, Anti-alias, Smussamento dei bordi, FXAA, SMAA, TAA, MSAA, DLAA"
+      }
+    },
+    "upscaling": {
+      "name": "Upscaling (DLSS / FSR / XeSS)",
+      "summary": "Disegnare meno pixel e ricostruire il resto, per un grande aumento di FPS.",
+      "levels": ["Disattivato", "Qualità", "Bilanciato", "Prestazioni"],
+      "glance": {
+        "improves": "Gli FPS, disegnando molti meno pixel. L'immagine è un po' più morbida, a volte con scie",
+        "recommended": "Qualità, se ti servono più FPS: DLSS sulle schede RTX, altrimenti l'FSR o l'XeSS più recente che offre il gioco. Prestazioni solo in 4K.",
+        "aliases": "DLSS, FSR, XeSS, PSSR, TSR, Super risoluzione, Super Resolution, Ridimensionamento, DLAA"
+      }
+    },
+    "frame-generation": {
+      "name": "Generazione di fotogrammi",
+      "summary": "Inventare fotogrammi tra quelli reali: movimento più fluido, ma non una risposta più rapida.",
+      "levels": ["Disattivato", "2x", "3x", "4x"],
+      "glance": {
+        "improves": "La fluidità del movimento. L'input lag peggiora un po' e possono esserci errori intorno alle cose in movimento",
+        "recommended": "Attivata nei giochi più lenti se hai già almeno 60 FPS reali e uno schermo da 120 Hz o più. Disattivata nei giochi competitivi.",
+        "aliases": "DLSS Frame Generation, Multi Frame Generation, FSR Frame Generation, Fluid Motion Frames (AFMF), XeSS-FG, Smooth Motion, Generazione di frame"
+      }
+    },
+    "texture-quality": {
+      "name": "Qualità delle texture",
+      "summary": "La risoluzione delle immagini sulle superfici, e perché dipende dalla memoria video e non dalla velocità della GPU.",
+      "levels": ["Basso", "Medio", "Alto", "Ultra"],
+      "glance": {
+        "improves": "Superfici, cartelli e scritte piccole nitide da vicino",
+        "recommended": "Il livello più alto che entra nella tua memoria video. Se il gioco va a scatti o le texture si caricano in ritardo, scendi di un livello.",
+        "aliases": "Risoluzione delle texture, Dettaglio delle texture, Memoria per le texture, Streaming delle texture, Texture Quality"
+      }
+    },
+    "texture-filtering": {
+      "name": "Filtro delle texture",
+      "summary": "Mantenere nitide le superfici quando le guardi molto di taglio.",
+      "levels": ["Bilineare", "Trilineare", "4x", "16x"],
+      "glance": {
+        "improves": "Terreno e pareti nitidi quando si vedono di taglio",
+        "recommended": "Anisotropico 16x. Non costa quasi nulla su qualsiasi scheda video degli ultimi dieci anni.",
+        "aliases": "Filtro anisotropico, Filtraggio anisotropo, AF, Filtraggio texture, Anisotropic Filtering"
+      }
+    },
+    "shadows": {
+      "name": "Qualità delle ombre",
+      "summary": "La risoluzione e la morbidezza delle ombre, e il loro costo sorprendente.",
+      "levels": ["Basso", "Medio", "Alto", "Ultra"],
+      "glance": {
+        "improves": "Profondità, realismo e quanto gli oggetti sembrano solidi",
+        "recommended": "Medio o Alto. Ultra si nota raramente ed è una delle impostazioni più costose nella maggior parte dei giochi.",
+        "aliases": "Ombre, Risoluzione delle ombre, Dettaglio delle ombre, Distanza delle ombre, Shadow Quality"
+      }
+    },
+    "ambient-occlusion": {
+      "name": "Occlusione ambientale",
+      "summary": "Ombre morbide negli angoli e nelle fessure, che fanno sembrare gli oggetti appoggiati davvero.",
+      "levels": ["Disattivato", "SSAO", "HBAO", "GTAO"],
+      "glance": {
+        "improves": "La profondità: angoli, fessure e punti in cui gli oggetti si toccano",
+        "recommended": "Attivata, nella versione migliore che la tua scheda regge senza problemi. Prova prima ad abbassarne la qualità, non a spegnerla.",
+        "aliases": "AO, Ambient Occlusion, SSAO, HBAO+, GTAO, CACAO, RTAO, Ombre di contatto, Contact Shadows"
+      }
+    },
+    "reflections": {
+      "name": "Riflessi",
+      "summary": "Come specchi, acqua e pavimenti lucidi riflettono il mondo, e dove falliscono i trucchi economici.",
+      "levels": ["Disattivato", "Cubemap", "SSR", "Ray tracing"],
+      "glance": {
+        "improves": "Pozzanghere, acqua, vetro, pavimenti lucidi e metallo",
+        "recommended": "SSR a livello medio o alto. Ray tracing solo se hai fotogrammi da spendere.",
+        "aliases": "SSR, Riflessi in screen space, Screen Space Reflections, Cubemap, Qualità dei riflessi, Riflessi in ray tracing"
+      }
+    },
+    "global-illumination": {
+      "name": "Illuminazione globale",
+      "summary": "La luce che rimbalza sulle superfici e schiarisce e colora tutto ciò che c'è intorno.",
+      "levels": ["Disattivato", "Precalcolata", "Sonde", "Ray tracing"],
+      "glance": {
+        "improves": "Interni, grotte e tutto ciò che è in ombra, soprattutto quando la luce cambia",
+        "recommended": "Il livello più basso con cui gli interni in ombra sembrano ancora naturali. Ray tracing solo se hai fotogrammi da spendere.",
+        "aliases": "GI, Illuminazione indiretta, Lumen, RTXGI, SSGI, Illuminazione globale in ray tracing, Indirect Lighting"
+      }
+    },
+    "ray-tracing": {
+      "name": "Ray tracing",
+      "summary": "Simulare i veri raggi di luce per un'illuminazione realistica, a un costo enorme.",
+      "levels": ["Disattivato", "Basso", "Alto", "Path tracing"],
+      "glance": {
+        "improves": "Ombre e riflessi realistici e luce che rimbalza tra le superfici",
+        "recommended": "Disattivato nei giochi competitivi. In quelli più lenti per giocatore singolo, attivalo insieme all'upscaling se la tua scheda mantiene buoni FPS.",
+        "aliases": "RTX, DXR, Riflessi in ray tracing, Ombre in ray tracing, Illuminazione globale in ray tracing, RT Overdrive, Path Tracing, Tracciamento dei raggi, Ray tracing hardware"
+      }
+    },
+    "draw-distance": {
+      "name": "Distanza visiva e dettaglio",
+      "summary": "Quanto lontano compaiono le cose, e quanto si semplificano in lontananza.",
+      "levels": ["Basso", "Medio", "Alto", "Ultra"],
+      "glance": {
+        "improves": "Fin dove vedi alberi, case e oggetti, e quanto compaiono all'improvviso",
+        "recommended": "Alto se il processore tiene il passo. Se il gioco va a scatti in città o in spazi aperti, abbassala tra le prime.",
+        "aliases": "Distanza di visualizzazione, Distanza di rendering, Livello di dettaglio, LOD, Dettaglio degli oggetti, Dettaglio del mondo, Draw Distance"
+      }
+    },
+    "volumetrics": {
+      "name": "Nebbia e luce volumetrica",
+      "summary": "Fasci di luce e nebbia visibili, come i raggi di sole in una stanza polverosa.",
+      "levels": ["Disattivato", "Nebbia semplice", "Basso", "Alto"],
+      "glance": {
+        "improves": "Fasci di luce, nebbia, fumo e polvere nell'aria",
+        "recommended": "Basso o medio. I fasci ci sono anche al livello più basso, e quello più alto costa molto per una piccola differenza.",
+        "aliases": "Illuminazione volumetrica, Nebbia volumetrica, Effetti volumetrici, Volumetric Lighting, Raggi di luce, God Rays, Light Shafts, Qualità della nebbia"
+      }
+    },
+    "bloom": {
+      "name": "Bloom",
+      "summary": "L'alone che si allarga intorno alle luci intense, a imitazione di un vero obiettivo.",
+      "levels": ["Disattivato", "Basso", "Alto"],
+      "glance": {
+        "improves": "Quanto brillano le luci intense",
+        "recommended": "Attivato, come il gioco è stato pensato. Disattivalo solo se l'alone ti dà fastidio: non libera quasi nessuna prestazione.",
+        "aliases": "Bloom, Bagliore, Intensità del bloom, Alone luminoso, Post-elaborazione"
+      }
+    },
+    "motion-blur": {
+      "name": "Sfocatura di movimento",
+      "summary": "Sfocare i movimenti rapidi come nei film: amata da alcuni, disattivata da molti.",
+      "levels": ["Disattivato", "Basso", "Alto"],
+      "glance": {
+        "improves": "Movimento che sembra fluido con pochi FPS",
+        "recommended": "Attivata a 30 FPS. Bassa o disattivata da 120 FPS in su, nei giochi competitivi o se ti dà la nausea.",
+        "aliases": "Motion Blur, Effetto movimento, Sfocatura della telecamera, Sfocatura per oggetto, Effetto mosso"
+      }
+    },
+    "depth-of-field": {
+      "name": "Profondità di campo",
+      "summary": "Sfocare ciò che è fuori fuoco, come un vero obiettivo.",
+      "levels": ["Disattivato", "Basso", "Alto"],
+      "glance": {
+        "improves": "Una messa a fuoco da cinema su ciò che conta",
+        "recommended": "Attivata nei filmati e in modalità foto. Disattivata nei giochi competitivi, dove può nascondere i nemici lontani.",
+        "aliases": "Depth of Field, DOF, Bokeh, Sfocatura dello sfondo"
+      }
+    },
+    "lens-flare": {
+      "name": "Lens flare",
+      "summary": "Le strisce e gli anelli che compaiono quando guardi verso una luce intensa.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "Quanto sembrano abbaglianti le luci intense",
+        "recommended": "Come preferisci nei giochi più lenti. Disattivato in quelli competitivi, perché può nascondere i nemici vicino a una luce.",
+        "aliases": "Lens Flare, Riflesso lente, Riflessi dell'obiettivo, Bagliori dell'obiettivo, Riflessi anamorfici, Effetti lente"
+      }
+    },
+    "chromatic-aberration": {
+      "name": "Aberrazione cromatica",
+      "summary": "Frange di colore vicino ai bordi dello schermo, che copiano apposta un obiettivo economico.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "L'aspetto di un'immagine filmata, non la sua chiarezza",
+        "recommended": "Disattivata se vuoi un'immagine nitida, soprattutto nei giochi competitivi. Attivata se ti piace l'aspetto da film: non costa quasi nulla.",
+        "aliases": "Chromatic Aberration, Frange di colore, Effetti lente, Post-elaborazione"
+      }
+    },
+    "film-grain": {
+      "name": "Grana della pellicola",
+      "summary": "Rumore in movimento sopra l'immagine per un aspetto da cinema.",
+      "levels": ["Disattivato", "Basso", "Alto"],
+      "glance": {
+        "improves": "L'aspetto di una vera pellicola, non la chiarezza",
+        "recommended": "Quello che ti piace di più. Disattivata per un'immagine pulita, nei giochi competitivi e quando fai streaming.",
+        "aliases": "Film Grain, Grana, Effetto pellicola, Grana cinematografica, Rumore"
+      }
+    },
+    "vignette": {
+      "name": "Vignettatura",
+      "summary": "Angoli dello schermo scuriti che attirano lo sguardo verso il centro.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "L'attenzione sul centro dello schermo",
+        "recommended": "Disattivata nei giochi competitivi e in quelli molto bui, altrimenti come preferisci. Non costa nulla.",
+        "aliases": "Vignette, Vignetta, Effetti lente, Post-elaborazione"
+      }
+    },
+    "sharpening": {
+      "name": "Nitidezza",
+      "summary": "Bordi più definiti dopo che l'anti-aliasing o l'upscaling hanno ammorbidito l'immagine.",
+      "levels": ["Disattivato", "Basso", "Alto"],
+      "glance": {
+        "improves": "L'impressione di nitidezza, non i dettagli reali",
+        "recommended": "Basso o medio con l'upscaling o il TAA. Disattivata a risoluzione nativa, o se vedi contorni intorno agli oggetti.",
+        "aliases": "Aumento della nitidezza, Contrasto dei bordi, FidelityFX CAS, Sharpening, Sharpness"
+      }
+    },
+    "volume-mix": {
+      "name": "Mix dei volumi",
+      "summary": "I cursori generale, musica, effetti e dialoghi, e come bilanciarli.",
+      "levels": ["Equilibrato", "Musica", "Dialoghi"],
+      "glance": {
+        "improves": "Sentire ciò che ti interessa: i dialoghi, la musica o il mondo",
+        "recommended": "Dialoghi al 100%, effetti intorno al 70-80% e musica intorno al 50-60%. Poi usa Generale o il volume del sistema per il livello complessivo.",
+        "aliases": "Volume generale, Volume principale, Volume della musica, Volume degli effetti, Volume dei dialoghi, Volume delle voci, Ambiente, Suoni dell'interfaccia, Master Volume, SFX"
+      }
+    },
+    "speaker-setup": {
+      "name": "Configurazione altoparlanti",
+      "summary": "Cuffie, stereo o surround: adattare l'audio a quello che usi davvero.",
+      "levels": ["Cuffie", "Stereo", "5.1", "7.1"],
+      "glance": {
+        "improves": "Suoni che arrivano dalla direzione giusta, e sentire tutto ciò che invia il gioco",
+        "recommended": "Scegli esattamente quello che hai: Cuffie per qualsiasi cuffia, Stereo per due altoparlanti o una TV, 5.1 o 7.1 solo se hai davvero tanti altoparlanti. Se manca una voce, controlla che Windows abbia la stessa configurazione.",
+        "aliases": "Altoparlanti, Casse, Uscita audio, Modalità di uscita, Cuffie / Stereo / 5.1 / 7.1, Audio surround, Configurazione dei canali, Speaker Setup"
+      }
+    },
+    "spatial-audio": {
+      "name": "Audio spaziale",
+      "summary": "Sentire da dove arrivano i suoni, anche sopra e dietro di te, con normali cuffie.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "Capire da dove arrivano i suoni, anche da dietro e dall'alto",
+        "recommended": "Attivato quando usi le cuffie, soprattutto negli sparatutto, dove i passi ti dicono dove sono i nemici. Con gli altoparlanti usa invece l'opzione altoparlanti o surround del gioco.",
+        "aliases": "Audio 3D, Suono 3D, HRTF, Binaurale, Modalità cuffie, Windows Sonic, Dolby Atmos for Headphones, Spatial Audio"
+      }
+    },
+    "dynamic-range": {
+      "name": "Gamma dinamica",
+      "summary": "Perché le esplosioni assordano e i sussurri non si sentono, e cosa fa la «modalità notte».",
+      "levels": ["Ampia", "Media", "Notte"],
+      "glance": {
+        "improves": "Sentire i dialoghi bassi senza che i suoni forti diventino eccessivi",
+        "recommended": "Ampia (spesso chiamata Home cinema) con buoni altoparlanti in una stanza silenziosa. Media o TV con gli altoparlanti della TV. Notte quando giochi tardi o devi tenere basso il volume.",
+        "aliases": "Gamma audio, Intervallo dinamico, Modalità notte, Home cinema / TV / Cuffie, Compressione della gamma dinamica, DRC, Equalizzazione del volume, Dynamic Range"
+      }
+    },
+    "mouse-sensitivity": {
+      "name": "Sensibilità del mouse",
+      "summary": "Quanto gira la visuale quando muovi il mouse, e cosa c'entrano i DPI.",
+      "levels": ["Basso", "Medio", "Alto"],
+      "glance": {
+        "improves": "Quanto facilmente colpisci i bersagli piccoli e quanto in fretta ti volti",
+        "recommended": "Tra 25 e 50 cm per un giro completo. Una volta trovato il tuo valore, non cambiarlo spesso.",
+        "aliases": "Sensibilità della visuale, Sensibilità della mira, Sensibilità ADS, Sensibilità dello zoom, cm/360, Mouse Sensitivity"
+      }
+    },
+    "mouse-acceleration": {
+      "name": "Accelerazione del mouse",
+      "summary": "Perché la memoria muscolare si rovina se i gesti veloci girano più di quelli lenti.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "Quanto la tua mano ripete con sicurezza la stessa rotazione",
+        "recommended": "Disattivata per gli sparatutto. Se la usi da anni e ti trovi bene, non devi cambiarla.",
+        "aliases": "Accelerazione del puntatore, Aumenta precisione puntatore, Smussamento del mouse, Raw Input, Input diretto, Mouse Acceleration"
+      }
+    },
+    "invert-y": {
+      "name": "Inverti asse Y",
+      "summary": "Spingere in avanti per guardare in basso: l'abitudine da simulatore di volo a cui alcuni non rinunciano.",
+      "levels": ["Disattivato", "Attivato"],
+      "glance": {
+        "improves": "Se la visuale va dove se lo aspetta la tua mano",
+        "recommended": "Quello a cui sei abituato. Invertito è naturale per volare, normale è più comune negli sparatutto.",
+        "aliases": "Inverti asse verticale, Inverti visuale, Inverti mouse, Inverti mira, Inverti comandi di volo, Invert Y-Axis"
+      }
+    },
+    "deadzone": {
+      "name": "Zona morta della levetta",
+      "summary": "Ignorare i movimenti minimi della levetta perché la visuale non si sposti da sola.",
+      "levels": ["Piccola", "Media", "Grande"],
+      "glance": {
+        "improves": "Una visuale che sta ferma quando lasci la levetta",
+        "recommended": "Il valore più piccolo con cui la visuale non si muove da sola: di solito dal 5 al 10% su un controller nuovo e dal 10 al 20% su uno più vecchio.",
+        "aliases": "Dead Zone, Deadzone, Zona morta interna, Zona morta stick sinistro / destro, Zona morta della visuale, Zona morta del movimento, Zona morta assiale / radiale"
+      }
+    },
+    "aim-assist": {
+      "name": "Assistenza alla mira",
+      "summary": "Come i giochi aiutano in silenzio chi usa il controller a colpire i bersagli.",
+      "levels": ["Disattivato", "Basso", "Standard", "Alto"],
+      "glance": {
+        "improves": "Colpire bersagli in movimento con il controller",
+        "recommended": "Standard quando giochi con il controller: i giochi bilanciano gli scontri su quello. Abbassala o disattivala per allenare la tua mira. Nella maggior parte dei giochi con il mouse non fa nulla.",
+        "aliases": "Mira assistita, Aiuto alla mira, Mira automatica, Rallentamento della mira, Magnetismo, Aggancio del bersaglio, Aim Assist, Auto Aim"
+      }
+    },
+    "vibration": {
+      "name": "Vibrazione",
+      "summary": "Vibrazione e feedback aptico: sentire il gioco tra le mani.",
+      "levels": ["Disattivato", "Basso", "Alto"],
+      "glance": {
+        "improves": "Sentire colpi, superfici e motori tra le mani",
+        "recommended": "Attivata nei giochi di corse e per giocatore singolo. Disattivata se disturba la mira o ti stanca le mani.",
+        "aliases": "Vibration, Rumble, Vibrazione del controller, Feedback aptico, Intensità della vibrazione, Force Feedback"
+      }
+    },
+    "field-of-view": {
+      "name": "Campo visivo",
+      "summary": "Quanto mondo entra nello schermo, e perché una visuale stretta può dare la nausea.",
+      "levels": ["70°", "90°", "110°"],
+      "glance": {
+        "improves": "Quanto vedi intorno a te, la sensazione di velocità, il benessere durante il movimento",
+        "recommended": "Da 90 a 100° su un monitor da scrivania, da 70 a 80° su una TV in fondo alla stanza. Allargalo se hai la nausea o giochi a sparatutto veloci, stringilo se i nemici lontani sembrano troppo piccoli.",
+        "aliases": "FOV, Angolo di visuale, Campo visivo orizzontale, Campo visivo verticale, FOV della telecamera, FOV dell'arma, FOV in mira, Field of View"
+      }
+    },
+    "camera-shake": {
+      "name": "Scosse e dondolio della visuale",
+      "summary": "Scosse e oscillazioni che danno impatto ma possono far girare la testa.",
+      "levels": ["Disattivato", "Basso", "Completo"],
+      "glance": {
+        "improves": "L'impatto: le esplosioni sembrano più forti e la camminata più credibile",
+        "recommended": "Basso. Se hai la nausea o giochi in modo competitivo, disattiva entrambi.",
+        "aliases": "Vibrazione della telecamera, Tremolio dello schermo, Oscillazione della testa, Movimento della telecamera, Camera Shake, Head Bob"
+      }
+    },
+    "hud": {
+      "name": "HUD",
+      "summary": "Barre della salute, minimappa e indicatori sopra il gioco, e quando meno è meglio.",
+      "levels": ["Disattivato", "Nel mondo", "Dinamico", "Completo"],
+      "glance": {
+        "improves": "La visione d'insieme o l'immersione, a seconda della direzione che scegli",
+        "recommended": "Dinamico per i giochi per giocatore singolo. Completo in quelli competitivi, togliendo tutto ciò che non guardi mai.",
+        "aliases": "HUD, Interfaccia, Indicatori a schermo, Modalità immersiva, HUD dinamico, Opacità dell'HUD, HUD minimo"
+      }
+    },
+    "difficulty": {
+      "name": "Difficoltà",
+      "summary": "Cosa cambia davvero dietro Facile, Normale e Difficile.",
+      "levels": ["Facile", "Normale", "Difficile", "Adattiva"],
+      "glance": {
+        "improves": "Quanto sono duri e lunghi i combattimenti, e quanto margine di errore hai",
+        "recommended": "Normale, a meno che non ti interessi soprattutto la storia. Cambiala quando il gioco smette di divertirti, non c'è nulla di cui vergognarsi.",
+        "aliases": "Livello di difficoltà, Modalità di gioco, Modalità storia, Sfida, Difficoltà dinamica"
+      }
+    },
+    "subtitles": {
+      "name": "Sottotitoli",
+      "summary": "Dimensione, sfondo e nome di chi parla: cosa rende davvero leggibili i sottotitoli.",
+      "levels": ["Disattivato", "Attivato", "Grande"],
+      "glance": {
+        "improves": "Seguire la storia e i suoni importanti senza sentirli",
+        "recommended": "Attivati, con testo grande, sfondo scuro e nome di chi parla. Aggiungi la descrizione dei suoni se giochi senza audio o senti poco.",
+        "aliases": "Sottotitoli per non udenti, Closed Captions, CC, Dimensione dei sottotitoli, Sfondo dei sottotitoli, Nomi dei personaggi"
+      }
+    },
+    "colorblind-mode": {
+      "name": "Modalità daltonici",
+      "summary": "Filtri e cambi di colore che rendono facili da distinguere i colori importanti.",
+      "levels": ["Disattivato", "Protanopia", "Deuteranopia", "Tritanopia"],
+      "glance": {
+        "improves": "Distinguere squadre, avvisi e oggetti quando alcuni colori ti sembrano uguali",
+        "recommended": "La modalità per il tuo tipo di daltonismo, con forme e icone attive se il gioco le ha. I colori personalizzati sono meglio di un filtro.",
+        "aliases": "Modalità per daltonici, Filtro per daltonici, Daltonismo, Deficit della visione dei colori, Correzione del colore, Colore dei nemici, Colori delle squadre, Colorblind Mode"
+      }
+    },
+    "ui-scale": {
+      "name": "Dimensione interfaccia e testo",
+      "summary": "Ingrandire menu e testo, soprattutto su una TV in fondo alla stanza.",
+      "levels": ["Piccolo", "Normale", "Grande"],
+      "glance": {
+        "improves": "Leggere menu, oggetti e missioni senza sporgersi in avanti",
+        "recommended": "Grande quanto serve per leggere tutto appoggiandoti allo schienale. Su una TV di solito il 150% o più, su un monitor spesso basta il 100%.",
+        "aliases": "Scala dell'interfaccia, Scala dell'HUD, Dimensione del testo, Dimensione dei caratteri, Dimensione dei menu, UI Scale"
+      }
+    },
+    "hold-toggle": {
+      "name": "Tieni premuto o alterna",
+      "summary": "Se mirare, scattare e accovacciarsi richiedono un tasto tenuto premuto o una sola pressione.",
+      "levels": ["Tieni premuto", "Alterna"],
+      "glance": {
+        "improves": "Il comfort nelle partite lunghe e il gioco con mani stanche, doloranti o meno mobili",
+        "recommended": "Alterna per lo scatto e per accovacciarsi, perché durano a lungo. Tieni premuto per la mira se devi smettere in fretta, o alterna se tenere premuto ti dà fastidio.",
+        "aliases": "Alterna mira, Alterna scatto, Alterna accovacciamento, Tieni premuto per mirare, Tieni premuto per accovacciarti, Toggle Aim, Hold to Aim"
+      }
+    }
+  }
+}
