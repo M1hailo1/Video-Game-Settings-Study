@@ -67,7 +67,10 @@
     "aliases": "Heißt in Spielen auch",
     "levels": ["Sehr niedrig", "Niedrig", "Mittel", "Hoch", "Sehr hoch"]
   },
-  "units": { "mb": "MB", "gb": "GB" },
+  "units": {
+    "mb": "MB",
+    "gb": "GB"
+  },
   "viewer": {
     "options": "Optionen",
     "optionsLabel": "Regler der Einstellung",
@@ -300,7 +303,7 @@
       "views": {
         "image": "Fertiges Bild",
         "drawn": "Gezeichnete Pixel",
-        "motion": "Bewegungs\u00advektoren"
+        "motion": "Bewegungs­vektoren"
       },
       "viewHints": {
         "image": "Was der Spieler sieht.",
@@ -350,7 +353,7 @@
       "view": "Ansicht",
       "views": {
         "image": "Bild",
-        "motion": "Bewegungs\u00advektoren",
+        "motion": "Bewegungs­vektoren",
         "error": "Fehler"
       },
       "viewHints": {
@@ -650,7 +653,7 @@
       "smoothing": "Aufploppen verstecken",
       "ways": {
         "none": "Nichts",
-        "blend": "Überblen\u00adden",
+        "blend": "Überblen­den",
         "fog": "Mit Nebel"
       },
       "wayHints": {
@@ -1042,7 +1045,7 @@
     "volumeMix": {
       "preset": "Mischung",
       "presets": {
-        "balanced": "Ausge\u00adwogen",
+        "balanced": "Ausge­wogen",
         "music": "Musik",
         "dialogue": "Dialoge"
       },
@@ -1653,7 +1656,7 @@
       "collapseHint": "Schalte ihn aus, um in Ruhe das Wippen zu beobachten.",
       "kind": "Art des Wackelns",
       "kinds": {
-        "move": "Verschie\u00adbung",
+        "move": "Verschie­bung",
         "turn": "Drehung",
         "both": "Beides"
       },

@@ -67,7 +67,10 @@
     "aliases": "Aussi appelé dans les jeux",
     "levels": ["Très faible", "Faible", "Moyen", "Élevé", "Très élevé"]
   },
-  "units": { "mb": "Mo", "gb": "Go" },
+  "units": {
+    "mb": "Mo",
+    "gb": "Go"
+  },
   "viewer": {
     "options": "Options",
     "optionsLabel": "Commandes du réglage",
@@ -954,7 +957,7 @@
       "mode": "Mode sonore",
       "modes": {
         "mono": "Mono",
-        "stereo": "Panora\u00admique stéréo",
+        "stereo": "Panora­mique stéréo",
         "hrtf": "Spatial (HRTF)"
       },
       "modeHints": {
@@ -2055,7 +2058,7 @@
       }
     },
     "draw-distance": {
-      "name": "Distance d'affichage et niveau de détail",
+      "name": "Distance d'affichage et détail",
       "summary": "Jusqu'où les choses apparaissent, et à quel point elles se simplifient au loin.",
       "levels": ["Faible", "Moyen", "Élevé", "Ultra"],
       "glance": {
@@ -2265,7 +2268,7 @@
       }
     },
     "camera-shake": {
-      "name": "Tremblement et balancement de la caméra",
+      "name": "Tremblement et balancement",
       "summary": "Des secousses et un balancement qui ajoutent de l'impact, mais peuvent donner le tournis.",
       "levels": ["Désactivé", "Faible", "Complet"],
       "glance": {

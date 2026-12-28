@@ -67,7 +67,10 @@
     "aliases": "Also called in games",
     "levels": ["Very low", "Low", "Medium", "High", "Very high"]
   },
-  "units": { "mb": "MB", "gb": "GB" },
+  "units": {
+    "mb": "MB",
+    "gb": "GB"
+  },
   "viewer": {
     "options": "Options",
     "optionsLabel": "Setting controls",
