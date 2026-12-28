@@ -21,18 +21,6 @@
   border-bottom: 1px solid var(--color-border);
 }
 
-.back {
-  flex-shrink: 0;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--color-text-muted);
-  text-decoration: none;
-}
-
-.back:hover {
-  color: var(--color-accent);
-}
-
 .title {
   flex-shrink: 0;
   font-size: 1.15rem;
@@ -56,23 +44,26 @@
 
 .more {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 8px;
-  padding: 4px 12px 4px 8px;
-  border: 1px solid var(--color-accent);
-  border-radius: var(--radius-sm);
-  background: var(--color-accent-soft);
-  color: var(--color-accent);
+  height: 40px;
+  padding: 0 18px 0 12px;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+  font-size: 0.95rem;
   font-weight: 600;
   cursor: pointer;
 }
 
 .more:hover {
-  filter: brightness(1.15);
+  filter: brightness(1.1);
 }
 
 .moreArrow {
-  display: inline-block;
+  display: flex;
   animation: nudge 1.6s ease-in-out infinite;
 }
 

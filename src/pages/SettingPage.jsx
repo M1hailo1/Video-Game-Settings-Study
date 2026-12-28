@@ -1,7 +1,9 @@
 import { lazy, Suspense } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Link, useParams } from 'react-router'
+import { useParams } from 'react-router'
+import BackLink from '../components/BackLink.jsx'
 import GlanceCard from '../components/GlanceCard.jsx'
+import { DownIcon } from '../components/layout/icons.jsx'
 import RelatedSettings from '../components/RelatedSettings.jsx'
 import { demos, PreviewDemo } from '../demos/index.js'
 import { getSettingById } from '../settings/registry.js'
@@ -32,9 +34,7 @@ function SettingPage() {
     <div className={styles.page}>
       <div className={styles.screen}>
         <header className={styles.topBar}>
-          <Link to="/" className={styles.back}>
-            <span aria-hidden="true">←</span> {t('nav.settings')}
-          </Link>
+          <BackLink />
           <h1 className={styles.title}>{name}</h1>
           <p className={styles.summary}>{t(`settings.${setting.id}.summary`)}</p>
         </header>
@@ -48,7 +48,7 @@ function SettingPage() {
         <div className={styles.bottomBar}>
           <button type="button" className={styles.more} onClick={scrollToTheory}>
             <span className={styles.moreArrow} aria-hidden="true">
-              ↓
+              <DownIcon />
             </span>
             {t('settingPage.readMore')}
           </button>

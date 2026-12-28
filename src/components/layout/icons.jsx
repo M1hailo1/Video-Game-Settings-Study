@@ -27,6 +27,22 @@ export function SettingsIcon() {
   )
 }
 
+export function BackIcon() {
+  return (
+    <Icon>
+      <path d="M19 12H5M11 6l-6 6 6 6" />
+    </Icon>
+  )
+}
+
+export function DownIcon() {
+  return (
+    <Icon>
+      <path d="M12 5v14M6 13l6 6 6-6" />
+    </Icon>
+  )
+}
+
 export function SearchIcon() {
   return (
     <Icon>
