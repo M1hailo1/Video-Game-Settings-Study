@@ -409,7 +409,56 @@
   },
   "playground": {
     "title": "Bac à sable",
-    "text": "Bientôt, tu pourras combiner tous les réglages dans une seule scène et créer ton propre préréglage graphique. Reviens quand quelques réglages seront prêts !"
+    "text": "Combine les réglages dans une seule scène, crée ton profil et mesure ce que chacun coûte à ta carte graphique.",
+    "hint": "Glisse pour tourner · Molette pour zoomer · Clique sur le nom d'un réglage pour ouvrir sa page",
+    "profile": "Profil",
+    "save": "Enregistrer comme mon profil",
+    "saved": "Enregistré comme mon profil",
+    "lower": "Plus bas",
+    "higher": "Plus haut",
+    "mirror": "Planaires",
+    "costs": "Ce que chacun coûte",
+    "measure": "Mesurer sur ma carte graphique",
+    "measuring": "Les réglages sont baissés un par un, l'image clignote donc. Cela prend environ une demi-minute.",
+    "stop": "Arrêter",
+    "costHint": "Chaque réglage activé est baissé au minimum un instant, pour mesurer combien de temps l'image gagne.",
+    "costTotal": "Image entière : {{time}} ms de travail pour la carte graphique. Voici ce que tu gagnerais en baissant ce seul réglage au minimum :",
+    "guide": "Que baisser en premier ?",
+    "costNote": "Les temps ne s'additionnent pas exactement, car les réglages partagent une partie du travail. Mesure à nouveau après avoir changé le profil.",
+    "free": "presque rien",
+    "scene": "Scène",
+    "daytime": "Moment de la journée",
+    "daytimeHint": "Le coucher du soleil met en valeur les ombres, le brouillard et les reflets d'objectif, la nuit le bloom, le grain et la luminosité.",
+    "camera": "Caméra",
+    "free3d": "Libre",
+    "flight": "Survol",
+    "cameraHint": "Active le survol pour voir le flou de mouvement et les arbres qui surgissent au loin.",
+    "against": "Côté gauche de la comparaison",
+    "againstHint": "Clique sur « Comparer » au-dessus de la scène. Ton profil est à droite.",
+    "work": "Travail graphique par image",
+    "drawnSize": "Résolution dessinée",
+    "triangles": "Triangles par image",
+    "textures": "Textures en mémoire",
+    "presets": {
+      "cinematic": "Cinéma",
+      "competitive": "Compétitif",
+      "mine": "Mon profil",
+      "custom": "Ton mélange"
+    },
+    "presetHints": {
+      "low": "Pour les cartes graphiques modestes : pas d'ombres dans les coins, pas de brouillard, et la forêt s'arrête après une soixantaine de mètres.",
+      "medium": "Un bon équilibre entre beauté et vitesse pour les ordinateurs plus anciens.",
+      "high": "Presque tout ce qui se remarque facilement, sans les niveaux les plus chers.",
+      "ultra": "Tout au maximum. Compare avec « Élevé » et vérifie si tu vois vraiment la différence.",
+      "cinematic": "Comme filmé avec une caméra : profondeur de champ, grain, vignettage et mouvements doux.",
+      "competitive": "Une image nette et beaucoup de FPS : aucun effet, un champ de vision large et une image plus claire.",
+      "mine": "Le profil enregistré sur cet ordinateur.",
+      "custom": "Tu as modifié un profil tout prêt. Enregistre-le s'il te plaît."
+    },
+    "daytimes": {
+      "sunset": "Coucher du soleil",
+      "night": "Nuit"
+    }
   },
   "notFound": {
     "title": "404 : page introuvable",

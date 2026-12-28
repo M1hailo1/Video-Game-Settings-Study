@@ -8,6 +8,6 @@ export default defineConfig({
   base: './',
   build: {
     // three.js alone is ~700 kB, it's lazy loaded so the home page doesn't pay for it
-    chunkSizeWarningLimit: 1200,
+    chunkSizeWarningLimit: 1400,
   },
 })

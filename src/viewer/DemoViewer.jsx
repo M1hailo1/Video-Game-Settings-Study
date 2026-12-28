@@ -15,6 +15,7 @@ const DEFAULT_TARGET = [0, 0, 0]
 // it's a separate canvas because things like MSAA or pixel ratio can't differ inside one canvas.
 // overlay is shown centred over the scene, e.g. a button the demo needs pressed first.
 // inset is placed by the demo itself, under the divider, and never catches clicks.
+// orbit changes the limits of the camera controls.
 // controls={false} leaves the camera to the demo, e.g. a first-person view
 function DemoViewer({
   children,
@@ -26,6 +27,7 @@ function DemoViewer({
   overlay,
   inset,
   controls = true,
+  orbit,
 }) {
   const { t } = useTranslation()
   const controlsRef = useRef(null)
@@ -68,6 +70,7 @@ function DemoViewer({
                   minDistance={2}
                   maxDistance={20}
                   maxPolarAngle={Math.PI / 2 - 0.05}
+                  {...orbit}
                 />
               )}
               <FpsMeter outputRef={fpsRef} />

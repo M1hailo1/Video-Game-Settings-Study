@@ -410,7 +410,56 @@
   },
   "playground": {
     "title": "Poligon",
-    "text": "Uskoro ćeš moći da kombinuješ sva podešavanja u jednoj sceni i napraviš sopstveni grafički profil. Svrati ponovo kada nekoliko podešavanja bude spremno!"
+    "text": "Spoji podešavanja u jednoj sceni, napravi svoj profil i izmeri koliko koje troši na tvojoj grafičkoj.",
+    "hint": "Prevuci za rotaciju · Točkić za zum · Klik na ime podešavanja otvara njegovu stranicu",
+    "profile": "Profil",
+    "save": "Sačuvaj kao moj profil",
+    "saved": "Sačuvano kao moj profil",
+    "lower": "Niže",
+    "higher": "Više",
+    "mirror": "Planarne",
+    "costs": "Šta koliko troši",
+    "measure": "Izmeri na mojoj grafičkoj",
+    "measuring": "Podešavanja se spuštaju jedno po jedno, pa slika treperi. Traje oko pola minuta.",
+    "stop": "Prekini",
+    "costHint": "Svako uključeno podešavanje se na trenutak spusti na najniže, pa se izmeri koliko je frejm brže gotov.",
+    "costTotal": "Ceo frejm: {{time}} ms rada grafičke. Toliko bi uštedeo kad bi samo to podešavanje spustio na najniže:",
+    "guide": "Šta prvo da smanjim?",
+    "costNote": "Vremena se ne sabiraju tačno, jer podešavanja dele deo posla. Pokreni merenje ponovo kad promeniš profil.",
+    "free": "skoro ništa",
+    "scene": "Scena",
+    "daytime": "Doba dana",
+    "daytimeHint": "Zalazak je dobar za senke, maglu i odsjaj sočiva, a noć za bloom, zrno i osvetljenost.",
+    "camera": "Kamera",
+    "free3d": "Slobodna",
+    "flight": "Let",
+    "cameraHint": "Uključi let da vidiš zamućenje pokreta i kako drveće iskače u daljini.",
+    "against": "Leva strana poređenja",
+    "againstHint": "Klikni „Uporedi” iznad scene. Desno je tvoj profil.",
+    "work": "Rad grafičke po frejmu",
+    "drawnSize": "Iscrtana rezolucija",
+    "triangles": "Trouglova po frejmu",
+    "textures": "Teksture u memoriji",
+    "presets": {
+      "cinematic": "Filmski",
+      "competitive": "Takmičarski",
+      "mine": "Moj profil",
+      "custom": "Tvoja kombinacija"
+    },
+    "presetHints": {
+      "low": "Za slabe grafičke: bez senki u uglovima, bez magle, a šuma nestaje već posle šezdesetak metara.",
+      "medium": "Dobar odnos izgleda i brzine za starije računare.",
+      "high": "Skoro sve što se lako primeti, bez najskupljih nivoa.",
+      "ultra": "Sve na najviše. Uporedi sa „Visoko” i proveri da li uopšte vidiš razliku.",
+      "cinematic": "Kao snimljeno kamerom: dubinska oštrina, zrno, vinjeta i mekan pokret.",
+      "competitive": "Čista slika i visok FPS: bez efekata, široko vidno polje i svetlija slika.",
+      "mine": "Profil koji si sačuvao na ovom računaru.",
+      "custom": "Promenio si gotov profil. Sačuvaj ga ako ti se dopada."
+    },
+    "daytimes": {
+      "sunset": "Zalazak",
+      "night": "Noć"
+    }
   },
   "notFound": {
     "title": "404: Stranica nije pronađena",

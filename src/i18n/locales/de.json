@@ -409,7 +409,56 @@
   },
   "playground": {
     "title": "Spielwiese",
-    "text": "Bald kannst du hier alle Einstellungen in einer einzigen Szene kombinieren und dein eigenes Grafikprofil bauen. Schau wieder vorbei, sobald ein paar Einstellungen fertig sind!"
+    "text": "Kombiniere Einstellungen in einer Szene, bau dein eigenes Profil und miss, was jede davon deine Grafikkarte kostet.",
+    "hint": "Ziehen zum Drehen · Mausrad zum Zoomen · Klick auf den Namen öffnet die Seite der Einstellung",
+    "profile": "Profil",
+    "save": "Als mein Profil speichern",
+    "saved": "Als mein Profil gespeichert",
+    "lower": "Niedriger",
+    "higher": "Höher",
+    "mirror": "Planar",
+    "costs": "Was wie viel kostet",
+    "measure": "Auf meiner Grafikkarte messen",
+    "measuring": "Die Einstellungen werden nacheinander heruntergedreht, deshalb flackert das Bild. Das dauert etwa eine halbe Minute.",
+    "stop": "Abbrechen",
+    "costHint": "Jede aktive Einstellung wird kurz auf die niedrigste Stufe gestellt, um zu messen, wie viel früher der Frame fertig ist.",
+    "costTotal": "Ganzer Frame: {{time}} ms Arbeit für die Grafikkarte. So viel sparst du, wenn du nur diese Einstellung ganz herunterdrehst:",
+    "guide": "Was soll ich zuerst senken?",
+    "costNote": "Die Zeiten ergeben zusammen nicht genau die Summe, weil sich Einstellungen einen Teil der Arbeit teilen. Miss neu, wenn du das Profil änderst.",
+    "free": "fast nichts",
+    "scene": "Szene",
+    "daytime": "Tageszeit",
+    "daytimeHint": "Der Sonnenuntergang eignet sich für Schatten, Nebel und Lens Flare, die Nacht für Bloom, Filmkorn und Helligkeit.",
+    "camera": "Kamera",
+    "free3d": "Frei",
+    "flight": "Flug",
+    "cameraHint": "Schalte den Flug ein, um Bewegungsunschärfe zu sehen und wie Bäume in der Ferne auftauchen.",
+    "against": "Linke Seite des Vergleichs",
+    "againstHint": "Klick auf „Vergleichen“ über der Szene. Rechts ist dein Profil.",
+    "work": "Grafikarbeit pro Frame",
+    "drawnSize": "Gezeichnete Auflösung",
+    "triangles": "Dreiecke pro Frame",
+    "textures": "Texturen im Speicher",
+    "presets": {
+      "cinematic": "Filmisch",
+      "competitive": "Wettkampf",
+      "mine": "Mein Profil",
+      "custom": "Deine Mischung"
+    },
+    "presetHints": {
+      "low": "Für schwache Grafikkarten: keine Schatten in Ecken, kein Nebel, und der Wald endet nach etwa sechzig Metern.",
+      "medium": "Eine gute Balance aus Aussehen und Tempo für ältere Computer.",
+      "high": "Fast alles, was sofort auffällt, ohne die teuersten Stufen.",
+      "ultra": "Alles auf dem Höchstwert. Vergleiche es mit „Hoch“ und prüfe, ob du überhaupt einen Unterschied siehst.",
+      "cinematic": "Wie mit der Kamera gefilmt: Tiefenunschärfe, Filmkorn, Vignette und weiche Bewegung.",
+      "competitive": "Ein klares Bild und viele FPS: keine Effekte, ein weites Sichtfeld und ein helleres Bild.",
+      "mine": "Das Profil, das du auf diesem Computer gespeichert hast.",
+      "custom": "Du hast ein fertiges Profil geändert. Speichere es, wenn es dir gefällt."
+    },
+    "daytimes": {
+      "sunset": "Abend",
+      "night": "Nacht"
+    }
   },
   "notFound": {
     "title": "404: Seite nicht gefunden",

@@ -59,7 +59,7 @@ function branches(y, radius, height, sides, dark, light, turn = 0) {
   return paint(loose, dark, light)
 }
 
-function pine(tiers, sides, stem) {
+export function pine(tiers, sides, stem) {
   const parts = Array.from({ length: tiers }, (_, i) => {
     const t = i / tiers
     const height = (10.6 / tiers) * 1.9

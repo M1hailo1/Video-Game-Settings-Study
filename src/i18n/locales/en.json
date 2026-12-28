@@ -409,7 +409,56 @@
   },
   "playground": {
     "title": "Playground",
-    "text": "Soon you'll be able to combine every setting in a single scene and build your own graphics preset. Come back once a few settings are ready!"
+    "text": "Combine settings in one scene, build your own profile and measure what each one costs on your graphics card.",
+    "hint": "Drag to rotate · Scroll to zoom · Click a setting's name to open its page",
+    "profile": "Profile",
+    "save": "Save as my profile",
+    "saved": "Saved as my profile",
+    "lower": "Lower",
+    "higher": "Higher",
+    "mirror": "Planar",
+    "costs": "What costs how much",
+    "measure": "Measure on my graphics card",
+    "measuring": "Settings are turned down one by one, so the picture flickers. This takes about half a minute.",
+    "stop": "Stop",
+    "costHint": "Every setting that is on gets turned all the way down for a moment, to measure how much sooner the frame is done.",
+    "costTotal": "Whole frame: {{time}} ms of graphics card work. This is what you'd save by turning just that setting all the way down:",
+    "guide": "What should I lower first?",
+    "costNote": "The times don't add up exactly, because settings share some of the work. Measure again after you change the profile.",
+    "free": "almost nothing",
+    "scene": "Scene",
+    "daytime": "Time of day",
+    "daytimeHint": "Sunset is good for shadows, fog and lens flare, night for bloom, grain and brightness.",
+    "camera": "Camera",
+    "free3d": "Free",
+    "flight": "Flight",
+    "cameraHint": "Turn on the flight to see motion blur and how trees pop in far away.",
+    "against": "Left side of the comparison",
+    "againstHint": "Click “Compare” above the scene. Your profile is on the right.",
+    "work": "Graphics work per frame",
+    "drawnSize": "Drawn resolution",
+    "triangles": "Triangles per frame",
+    "textures": "Textures in memory",
+    "presets": {
+      "cinematic": "Cinematic",
+      "competitive": "Competitive",
+      "mine": "My profile",
+      "custom": "Your mix"
+    },
+    "presetHints": {
+      "low": "For weak graphics cards: no shading in corners, no fog, and the forest ends after about sixty metres.",
+      "medium": "A good balance of looks and speed for older computers.",
+      "high": "Almost everything you easily notice, without the most expensive levels.",
+      "ultra": "Everything at its highest. Compare it with High and check if you can even see the difference.",
+      "cinematic": "As if filmed with a camera: depth of field, grain, vignette and soft motion.",
+      "competitive": "A clean picture and high FPS: no effects, a wide field of view and a brighter image.",
+      "mine": "The profile you saved on this computer.",
+      "custom": "You changed a ready-made profile. Save it if you like it."
+    },
+    "daytimes": {
+      "sunset": "Sunset",
+      "night": "Night"
+    }
   },
   "notFound": {
     "title": "404: Page not found",
