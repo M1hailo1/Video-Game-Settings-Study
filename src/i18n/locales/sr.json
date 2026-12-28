@@ -6,6 +6,19 @@
     "glossary": "Rečnik",
     "main": "Glavni meni"
   },
+  "mainMenu": {
+    "name": "Glavni meni",
+    "continue": "Nastavi",
+    "quit": "Izađi",
+    "about": {
+      "continue": "Vrati se na podešavanje koje je poslednje bilo otvoreno.",
+      "settings": "{{total}} podešavanja, svako sa svojom 3D scenom i objašnjenjem.",
+      "playground": "Spoji podešavanja u jednoj sceni i izmeri koliko koje troši na tvojoj grafičkoj.",
+      "guide": "Igra ti seče? Pogledaj šta prvo da smanjiš.",
+      "glossary": "Šta znače frejm, šejder, mipmapa i druge reči iz teorije.",
+      "quit": "Zatvori aplikaciju."
+    }
+  },
   "rail": {
     "expand": "Proširi bočnu traku",
     "collapse": "Skupi bočnu traku"

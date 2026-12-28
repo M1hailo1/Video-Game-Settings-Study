@@ -1,6 +1,7 @@
 import { createHashRouter, RouterProvider } from 'react-router'
 import Layout from './components/layout/Layout.jsx'
 import HomePage from './pages/HomePage.jsx'
+import MainMenuPage from './pages/MainMenuPage.jsx'
 import SettingPage from './pages/SettingPage.jsx'
 import GuidePage from './pages/GuidePage.jsx'
 import GlossaryPage from './pages/GlossaryPage.jsx'
@@ -9,10 +10,11 @@ import NotFoundPage from './pages/NotFoundPage.jsx'
 
 // hash router because GitHub Pages 404s on refresh of non-root paths
 const router = createHashRouter([
+  { path: '/', element: <MainMenuPage /> },
   {
     element: <Layout />,
     children: [
-      { path: '/', element: <HomePage /> },
+      { path: '/settings', element: <HomePage /> },
       { path: '/settings/:settingId', element: <SettingPage /> },
       { path: '/guide', element: <GuidePage /> },
       { path: '/glossary', element: <GlossaryPage /> },

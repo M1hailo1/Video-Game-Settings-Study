@@ -27,6 +27,7 @@ class ViewerGuard extends Component {
 
   render() {
     const { problem } = this.state
+    if (problem && 'fallback' in this.props) return this.props.fallback
     if (problem) return <ViewerProblem problem={problem} onRetry={this.retry} />
     return <ReportLostContext value={this.reportLost}>{this.props.children}</ReportLostContext>
   }

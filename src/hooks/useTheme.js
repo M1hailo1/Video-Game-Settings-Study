@@ -1,25 +1,27 @@
-import { useEffect, useState } from 'react'
+import { useSyncExternalStore } from 'react'
 
 const STORAGE_KEY = 'theme'
+const listeners = new Set()
+
+function subscribe(listener) {
+  listeners.add(listener)
+  return () => listeners.delete(listener)
+}
 
 // index.html already set data-theme before React loaded
-function getInitialTheme() {
-  return document.documentElement.dataset.theme === 'light' ? 'light' : 'dark'
+const getTheme = () => (document.documentElement.dataset.theme === 'light' ? 'light' : 'dark')
+
+function toggleTheme() {
+  const theme = getTheme() === 'dark' ? 'light' : 'dark'
+  document.documentElement.dataset.theme = theme
+  try {
+    localStorage.setItem(STORAGE_KEY, theme)
+  } catch {
+    // storage blocked (private mode), theme just won't persist
+  }
+  listeners.forEach((listener) => listener())
 }
 
 export function useTheme() {
-  const [theme, setTheme] = useState(getInitialTheme)
-
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme
-    try {
-      localStorage.setItem(STORAGE_KEY, theme)
-    } catch {
-      // storage blocked (private mode), theme just won't persist
-    }
-  }, [theme])
-
-  const toggleTheme = () => setTheme((current) => (current === 'dark' ? 'light' : 'dark'))
-
-  return { theme, toggleTheme }
+  return { theme: useSyncExternalStore(subscribe, getTheme), toggleTheme }
 }

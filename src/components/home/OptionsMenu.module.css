@@ -23,10 +23,6 @@
   white-space: nowrap;
 }
 
-.highlight {
-  color: var(--color-accent);
-}
-
 .tabsWrap {
   flex: 1;
   min-width: 0;
@@ -93,6 +89,13 @@
 
 .tab[aria-selected='true'] {
   color: var(--color-text);
+}
+
+/* the row cuts off anything outside the tab, so an outline would leave only two vertical lines */
+.tab:focus-visible {
+  outline: none;
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
 }
 
 .tab[aria-selected='true']::after {

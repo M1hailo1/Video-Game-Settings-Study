@@ -1,0 +1,38 @@
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.backdrop img,
+.scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.backdrop img {
+  object-fit: cover;
+}
+
+.scene {
+  opacity: 0;
+}
+
+.scene[data-ready] {
+  opacity: 1;
+  transition: opacity 1.2s ease;
+}
+
+/* darker where the text is */
+.backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgb(8 10 16 / 0.86) 0%, rgb(8 10 16 / 0.6) 32%, rgb(8 10 16 / 0) 66%),
+    linear-gradient(0deg, rgb(8 10 16 / 0.75) 0%, rgb(8 10 16 / 0) 22%);
+}

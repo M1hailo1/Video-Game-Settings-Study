@@ -3,7 +3,7 @@ import { Link } from 'react-router'
 import { BackIcon } from './layout/icons.jsx'
 import styles from './BackLink.module.css'
 
-function BackLink({ to = '/', label }) {
+function BackLink({ to = '/settings', label }) {
   const { t } = useTranslation()
 
   return (

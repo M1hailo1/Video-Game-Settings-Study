@@ -6,6 +6,19 @@
     "glossary": "Glossaire",
     "main": "Menu principal"
   },
+  "mainMenu": {
+    "name": "Menu principal",
+    "continue": "Continuer",
+    "quit": "Quitter",
+    "about": {
+      "continue": "Reviens au dernier réglage ouvert.",
+      "settings": "{{total}} réglages, chacun avec sa scène 3D et son explication.",
+      "playground": "Combine des réglages dans une seule scène et mesure ce que chacun coûte sur ta carte graphique.",
+      "guide": "Ton jeu saccade ? Vois ce qu'il faut baisser en premier.",
+      "glossary": "Ce que veulent dire image, shader, mipmap et d'autres mots de la théorie.",
+      "quit": "Fermer l'application."
+    }
+  },
   "rail": {
     "expand": "Déplier la barre latérale",
     "collapse": "Replier la barre latérale"

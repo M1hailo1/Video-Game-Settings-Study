@@ -6,6 +6,19 @@
     "glossary": "Glossar",
     "main": "Hauptmenü"
   },
+  "mainMenu": {
+    "name": "Hauptmenü",
+    "continue": "Fortsetzen",
+    "quit": "Beenden",
+    "about": {
+      "continue": "Zurück zur Einstellung, die du zuletzt geöffnet hast.",
+      "settings": "{{total}} Einstellungen, jede mit eigener 3D-Szene und Erklärung.",
+      "playground": "Kombiniere Einstellungen in einer Szene und miss, was jede auf deiner Grafikkarte kostet.",
+      "guide": "Dein Spiel ruckelt? Sieh nach, was du zuerst senken solltest.",
+      "glossary": "Was Frame, Shader, Mipmap und andere Wörter aus der Theorie bedeuten.",
+      "quit": "Die App schließen."
+    }
+  },
   "rail": {
     "expand": "Seitenleiste ausklappen",
     "collapse": "Seitenleiste einklappen"

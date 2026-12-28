@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
-import { Trans, useTranslation } from 'react-i18next'
+import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router'
 import { categories, settings } from '../../settings/registry.js'
+import BackLink from '../BackLink.jsx'
 import PreviewPane from './PreviewPane.jsx'
 import SettingRow from './SettingRow.jsx'
 import styles from './OptionsMenu.module.css'
@@ -121,8 +122,9 @@ function OptionsMenu() {
   return (
     <section ref={menuRef} className={styles.menu} aria-labelledby="menu-title">
       <div className={styles.topBar}>
+        <BackLink to="/" label={t('mainMenu.name')} />
         <h1 id="menu-title" className={styles.title}>
-          <Trans i18nKey="home.title" components={{ hl: <span className={styles.highlight} /> }} />
+          {t('nav.settings')}
         </h1>
 
         <div className={styles.tabsWrap}>

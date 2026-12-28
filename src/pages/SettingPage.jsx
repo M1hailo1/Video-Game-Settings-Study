@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useParams } from 'react-router'
 import BackLink from '../components/BackLink.jsx'
@@ -6,6 +6,7 @@ import GlanceCard from '../components/GlanceCard.jsx'
 import { DownIcon } from '../components/layout/icons.jsx'
 import RelatedSettings from '../components/RelatedSettings.jsx'
 import { demos, PreviewDemo } from '../demos/index.js'
+import { saveLastSetting } from '../settings/lastSetting.js'
 import { getSettingById } from '../settings/registry.js'
 import ViewerGuard from '../viewer/ViewerGuard.jsx'
 import ViewerSkeleton from '../viewer/ViewerSkeleton.jsx'
@@ -24,6 +25,10 @@ function SettingPage() {
   const { t } = useTranslation()
   const { settingId } = useParams()
   const setting = getSettingById(settingId)
+
+  useEffect(() => {
+    if (setting) saveLastSetting(setting.id)
+  }, [setting])
 
   if (!setting) return <NotFoundPage />
 

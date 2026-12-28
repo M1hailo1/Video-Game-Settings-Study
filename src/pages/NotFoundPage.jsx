@@ -9,7 +9,7 @@ function NotFoundPage() {
     <div className={`container ${styles.page}`}>
       <h1>{t('notFound.title')}</h1>
       <p className={styles.text}>
-        {t('notFound.text')} <Link to="/">{t('notFound.back')}</Link>
+        {t('notFound.text')} <Link to="/settings">{t('notFound.back')}</Link>
       </p>
     </div>
   )

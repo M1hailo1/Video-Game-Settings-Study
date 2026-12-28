@@ -21,7 +21,7 @@ function Rail({ onSearch }) {
   const [expanded, setExpanded] = useState(false)
   const railRef = useRef(null)
   const { pathname } = useLocation()
-  const onSettings = pathname === '/' || pathname.startsWith('/settings/')
+  const onSettings = pathname.startsWith('/settings')
 
   // the open rail covers the page, so any click outside or Escape closes it
   useEffect(() => {
@@ -49,7 +49,7 @@ function Rail({ onSearch }) {
       <Link
         to="/"
         className={`${styles.item} ${styles.logo}`}
-        title={tip('Settings Lab')}
+        title={tip(t('mainMenu.name'))}
         onClick={close}
       >
         <img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" width="22" height="22" />
@@ -83,7 +83,7 @@ function Rail({ onSearch }) {
 
       <nav className={styles.group} aria-label={t('nav.main')}>
         <Link
-          to="/"
+          to="/settings"
           className={itemClass(onSettings)}
           title={tip(t('nav.settings'))}
           onClick={close}

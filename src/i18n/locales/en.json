@@ -6,6 +6,19 @@
     "glossary": "Glossary",
     "main": "Main"
   },
+  "mainMenu": {
+    "name": "Main menu",
+    "continue": "Continue",
+    "quit": "Quit",
+    "about": {
+      "continue": "Go back to the setting you opened last.",
+      "settings": "{{total}} settings, each with its own 3D scene and explanation.",
+      "playground": "Combine settings in one scene and measure what each one costs on your graphics card.",
+      "guide": "Is your game stuttering? See what to lower first.",
+      "glossary": "What frame, shader, mipmap and other words from the theory mean.",
+      "quit": "Close the app."
+    }
+  },
   "rail": {
     "expand": "Expand sidebar",
     "collapse": "Collapse sidebar"
