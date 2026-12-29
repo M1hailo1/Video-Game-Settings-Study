@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Réglages",
+    "myPc": "Mon PC",
     "frame": "Naissance d'une image",
     "guide": "Guide",
     "playground": "Bac à sable",
@@ -15,6 +16,7 @@
       "continue": "Reviens au dernier réglage ouvert.",
       "settings": "{{total}} réglages, chacun avec sa scène 3D et son explication.",
       "playground": "Combine des réglages dans une seule scène et mesure ce que chacun coûte sur ta carte graphique.",
+      "myPc": "Mesure ta carte graphique et obtiens des réglages pour ton écran et tes jeux.",
       "frame": "Parcours une image étape par étape, des ombres au résultat final.",
       "guide": "Ton jeu saccade ? Vois ce qu'il faut baisser en premier.",
       "glossary": "Ce que veulent dire image, shader, mipmap et d'autres mots de la théorie.",
@@ -474,6 +476,65 @@
       "sunset": "Coucher du soleil",
       "night": "Nuit"
     }
+  },
+  "myPc": {
+    "title": "Quels réglages pour mon PC ?",
+    "lead": "Réponds à cinq questions. Le site mesure ensuite ta carte graphique et propose un niveau pour chaque réglage, avec la raison.",
+    "screen": "Résolution de l'écran",
+    "hz": "Fréquence de l'écran",
+    "type": "Comment joues-tu ?",
+    "game": "Le jeu est-il exigeant ?",
+    "fps": "Combien de FPS veux-tu ?",
+    "types": {
+      "story": "Pour l'histoire",
+      "balanced": "Un peu de tout",
+      "competitive": "En compétition"
+    },
+    "typeHints": {
+      "story": "Une belle image compte plus que la vitesse.",
+      "balanced": "Beau, mais sans les niveaux les plus chers.",
+      "competitive": "Une image nette et de la vitesse, sans effets qui distraient."
+    },
+    "games": {
+      "light": "Léger",
+      "typical": "Moyen",
+      "heavy": "Dernier cri"
+    },
+    "gameHints": {
+      "light": "Jeux plus anciens et compétitifs, comme Counter-Strike 2 ou Rocket League.",
+      "typical": "La plupart des grands jeux de ces dernières années.",
+      "heavy": "Les nouveaux jeux les plus exigeants, comme Alan Wake 2."
+    },
+    "measure": "Mesurer ma carte graphique",
+    "again": "Mesurer à nouveau",
+    "measuring": "La scène est dessinée à la résolution de ton écran pendant que les réglages changent un par un, l'image clignote donc. Cela prend environ une demi-minute. Ne change pas d'onglet avant la fin.",
+    "empty": "Ta proposition apparaîtra ici. Ferme les autres jeux et programmes qui utilisent la carte graphique pour une mesure plus précise.",
+    "plenty": "{{fps}} FPS ou plus",
+    "reached": "Environ {{fps}} FPS",
+    "missed": "Seulement {{fps}} FPS environ",
+    "reachedText": "C'est ce que tu peux attendre dans un jeu de ce type avec les réglages ci-dessous.",
+    "missedText": "Ta carte graphique aura du mal à atteindre {{fps}} FPS dans un jeu de ce type, même avec les réglages ci-dessous. Essaie un objectif plus bas ou une résolution plus basse.",
+    "reasons": {
+      "lowered": "Baissé depuis « {{from}} ». Économise environ {{part}} % du temps de l'image.",
+      "kept": "Prend environ {{part}} % de l'image, mais il y a de la place.",
+      "free": "Ne coûte presque rien à ta carte, donc aucune raison de descendre.",
+      "fewer": "Moins de pixels sont dessinés, une image prend donc environ {{part}} % de temps en moins.",
+      "notNeeded": "Inutile, ta carte a le temps de dessiner chaque pixel.",
+      "memory": "Joue peu sur la vitesse, mais demande de la mémoire. Si ta carte a moins de 8 Go, descends d'un niveau.",
+      "off_story": "Question de goût. Active-le s'il te plaît.",
+      "off_balanced": "Question de goût. Active-le s'il te plaît.",
+      "off_competitive": "Désactivé, pour ne pas gêner quand tu cherches tes adversaires."
+    },
+    "tips": {
+      "title": "Règle aussi ceci",
+      "capTarget": "Limite les FPS à {{cap}}. Un nombre stable paraît plus fluide qu'un nombre plus élevé qui varie.",
+      "capScreen": "Limite les FPS à {{cap}}, juste sous la fréquence de l'écran. G-Sync et FreeSync restent ainsi toujours actifs.",
+      "vsyncOn": "Active la VSync si l'image semble déchirée et que ton écran n'a ni G-Sync ni FreeSync.",
+      "vsyncOff": "Désactive la VSync, car elle ajoute de la latence.",
+      "windows": "Vérifie que {{hz}} Hz est vraiment sélectionné dans les paramètres de Windows. Il reste souvent à 60."
+    },
+    "open": "Ouvrir ce profil dans le bac à sable",
+    "note": "La mesure est réelle, mais faite sur la scène de ce site. L'écart entre ton jeu et cette scène est une estimation, prends donc les FPS comme un ordre de grandeur. Le processeur n'est pas mesuré : si les FPS restent identiques même au minimum, c'est lui la limite."
   },
   "frame": {
     "title": "Comment naît une image",

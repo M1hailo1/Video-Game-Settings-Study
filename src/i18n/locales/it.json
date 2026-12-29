@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Impostazioni",
+    "myPc": "Il mio PC",
     "frame": "Come nasce l'immagine",
     "guide": "Guida",
     "playground": "Area di prova",
@@ -15,6 +16,7 @@
       "continue": "Torna all'ultima impostazione che hai aperto.",
       "settings": "{{total}} impostazioni, ognuna con la sua scena 3D e la spiegazione.",
       "playground": "Combina le impostazioni in un'unica scena e misura quanto costa ognuna sulla tua scheda video.",
+      "myPc": "Misura la tua scheda grafica e ottieni impostazioni per il tuo schermo e i tuoi giochi.",
       "frame": "Percorri un fotogramma passo dopo passo, dalle ombre all'immagine finita.",
       "guide": "Il gioco va a scatti? Guarda cosa abbassare per primo.",
       "glossary": "Cosa significano fotogramma, shader, mipmap e altre parole della teoria.",
@@ -474,6 +476,65 @@
       "sunset": "Tramonto",
       "night": "Notte"
     }
+  },
+  "myPc": {
+    "title": "Quali impostazioni vanno bene per il mio PC?",
+    "lead": "Rispondi a cinque domande. Poi il sito misura la tua scheda grafica e propone un livello per ogni impostazione, con il motivo.",
+    "screen": "Risoluzione dello schermo",
+    "hz": "Frequenza dello schermo",
+    "type": "Come giochi?",
+    "game": "Quanto è pesante il gioco?",
+    "fps": "Quanti FPS vuoi?",
+    "types": {
+      "story": "Per la storia",
+      "balanced": "Un po' di tutto",
+      "competitive": "Competitivo"
+    },
+    "typeHints": {
+      "story": "Una bella immagine conta più della velocità.",
+      "balanced": "Bello, ma senza i livelli più costosi.",
+      "competitive": "Immagine pulita e velocità, senza effetti che distraggono."
+    },
+    "games": {
+      "light": "Leggero",
+      "typical": "Medio",
+      "heavy": "Ultima uscita"
+    },
+    "gameHints": {
+      "light": "Giochi meno recenti e competitivi, come Counter-Strike 2 o Rocket League.",
+      "typical": "La maggior parte dei grandi giochi degli ultimi anni.",
+      "heavy": "I nuovi giochi più pesanti, come Alan Wake 2."
+    },
+    "measure": "Misura la mia scheda grafica",
+    "again": "Misura di nuovo",
+    "measuring": "La scena viene disegnata alla risoluzione del tuo schermo mentre le impostazioni cambiano una alla volta, quindi l'immagine sfarfalla. Ci vuole circa mezzo minuto. Non cambiare scheda del browser finché non finisce.",
+    "empty": "Qui apparirà la proposta. Chiudi gli altri giochi e programmi che usano la scheda grafica per una misura più precisa.",
+    "plenty": "{{fps}} FPS o più",
+    "reached": "Circa {{fps}} FPS",
+    "missed": "Solo circa {{fps}} FPS",
+    "reachedText": "È quello che puoi aspettarti in un gioco così con le impostazioni qui sotto.",
+    "missedText": "La tua scheda grafica farà fatica ad arrivare a {{fps}} FPS in un gioco così, anche con le impostazioni qui sotto. Prova un obiettivo o una risoluzione più bassi.",
+    "reasons": {
+      "lowered": "Abbassato da «{{from}}». Fa risparmiare circa il {{part}}% del tempo del fotogramma.",
+      "kept": "Occupa circa il {{part}}% del fotogramma, ma c'è spazio.",
+      "free": "Alla tua scheda non costa quasi niente, quindi non c'è motivo di scendere.",
+      "fewer": "Si disegnano meno pixel, quindi un fotogramma richiede circa il {{part}}% di tempo in meno.",
+      "notNeeded": "Non serve, la tua scheda fa in tempo a disegnare ogni pixel.",
+      "memory": "Incide poco sulla velocità, ma richiede memoria. Se la tua scheda ha meno di 8 GB, scendi di un livello.",
+      "off_story": "Questione di gusti. Attivalo se ti piace.",
+      "off_balanced": "Questione di gusti. Attivalo se ti piace.",
+      "off_competitive": "Disattivato, per non intralciare quando cerchi gli avversari."
+    },
+    "tips": {
+      "title": "Imposta anche questo",
+      "capTarget": "Limita gli FPS a {{cap}}. Un numero stabile sembra più fluido di uno più alto che oscilla.",
+      "capScreen": "Limita gli FPS a {{cap}}, appena sotto la frequenza dello schermo. Così G-Sync e FreeSync funzionano sempre.",
+      "vsyncOn": "Attiva il VSync se l'immagine appare spezzata e lo schermo non ha G-Sync o FreeSync.",
+      "vsyncOff": "Disattiva il VSync, perché aumenta il ritardo dei comandi.",
+      "windows": "Controlla che nelle impostazioni di Windows siano davvero selezionati {{hz}} Hz. Spesso resta a 60."
+    },
+    "open": "Apri questo profilo nell'area di prova",
+    "note": "La misura è reale, ma fatta sulla scena di questo sito. Quanto il tuo gioco sia più pesante è una stima, quindi prendi gli FPS come indicazione. Il processore non viene misurato: se gli FPS restano uguali anche al minimo, il limite è lui."
   },
   "frame": {
     "title": "Come nasce un fotogramma",

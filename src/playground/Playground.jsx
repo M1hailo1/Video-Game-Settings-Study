@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { useLocation } from 'react-router'
 import { decimals } from '../i18n/decimals.js'
 import DemoViewer from '../viewer/DemoViewer.jsx'
 import OptionGroup from '../viewer/OptionGroup.jsx'
 import CostList from './CostList.jsx'
+import { levelLabels } from './labels.js'
 import { measureCosts } from './measure.js'
 import styles from './Playground.module.css'
 import PlaygroundScene from './PlaygroundScene.jsx'
@@ -16,8 +18,9 @@ const QUALITY_PRESETS = ['low', 'medium', 'high', 'ultra']
 
 function Playground() {
   const { t } = useTranslation()
+  const { state } = useLocation()
   const [saved, setSaved] = useState(loadProfile)
-  const [profile, setProfile] = useState(() => saved ?? PRESETS.high)
+  const [profile, setProfile] = useState(() => state?.profile ?? saved ?? PRESETS.high)
   const [daytime, setDaytime] = useState('sunset')
   const [flying, setFlying] = useState(false)
   const [against, setAgainst] = useState('low')
@@ -35,11 +38,6 @@ function Playground() {
   const presetName = (id) => {
     const quality = QUALITY_PRESETS.indexOf(id)
     return quality < 0 ? t(`playground.presets.${id}`) : levels[quality]
-  }
-  const labelsOf = (id) => {
-    const labels = t(`settings.${id}.levels`, { returnObjects: true })
-    // the lake is flat, so games draw it with a mirror camera instead of tracing rays
-    return id === 'reflections' ? [...labels.slice(0, 3), t('playground.mirror')] : labels
   }
 
   const preset = Object.keys(PRESETS).find((id) => sameProfile(PRESETS[id], profile))
@@ -107,7 +105,7 @@ function Playground() {
             <SettingStepper
               key={id}
               id={id}
-              labels={labelsOf(id)}
+              labels={levelLabels(t, id)}
               value={shown[id]}
               disabled={measuring}
               onChange={(level) => choose({ ...profile, [id]: level })}

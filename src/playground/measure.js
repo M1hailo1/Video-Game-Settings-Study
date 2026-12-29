@@ -7,15 +7,29 @@ const BUSY = 9 // ms of work in every frame
 
 const nextFrame = () => new Promise((resolve) => requestAnimationFrame(resolve))
 
-async function sample(timer) {
-  for (let i = 0; i < SETTLE; i++) await nextFrame()
-  timer.reset()
-  const start = performance.now()
-  while (timer.latest('frame').count < RESULTS && performance.now() - start < PATIENCE) {
-    await nextFrame()
+export async function sample(timer) {
+  // nothing is drawn while the window is hidden, so what was interrupted is measured again
+  let interrupted = false
+  const onChange = () => (interrupted = true)
+  document.addEventListener('visibilitychange', onChange)
+  try {
+    do {
+      interrupted = false
+      for (let i = 0; i < SETTLE; i++) await nextFrame()
+      timer.reset()
+      const start = performance.now()
+      while (timer.latest('frame').count < RESULTS && performance.now() - start < PATIENCE) {
+        await nextFrame()
+      }
+    } while (interrupted)
+  } finally {
+    document.removeEventListener('visibilitychange', onChange)
   }
   return timer.value('frame') ?? 0
 }
+
+// how many more times to draw a frame that takes this long
+export const repeats = (time) => Math.min(5, Math.max(0, Math.round(BUSY / Math.max(time, 1)) - 1))
 
 // Turns one setting at a time all the way down and looks how much sooner the frame is done.
 // The whole profile is measured again before every setting, because graphics cards change their speed
@@ -30,7 +44,7 @@ export async function measureCosts(profile, { timer, show, report, stopped }) {
   try {
     show(base)
     const first = await sample(timer)
-    timer.extra = Math.min(5, Math.max(0, Math.round(BUSY / Math.max(first, 1)) - 1))
+    timer.extra = repeats(first)
     for (const [i, id] of active.entries()) {
       show(base)
       const full = await sample(timer)

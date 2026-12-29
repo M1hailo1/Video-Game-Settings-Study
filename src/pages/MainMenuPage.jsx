@@ -28,6 +28,7 @@ function MainMenuPage() {
     },
     { id: 'settings', to: '/settings', label: t('nav.settings') },
     { id: 'playground', to: '/playground', label: t('nav.playground') },
+    { id: 'myPc', to: '/my-pc', label: t('nav.myPc') },
     { id: 'frame', to: '/frame', label: t('nav.frame') },
     { id: 'guide', to: '/guide', label: t('nav.guide') },
     { id: 'glossary', to: '/glossary', label: t('nav.glossary') },

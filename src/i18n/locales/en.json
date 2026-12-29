@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Settings",
+    "myPc": "My PC",
     "frame": "How a frame is made",
     "guide": "Guide",
     "playground": "Playground",
@@ -15,6 +16,7 @@
       "continue": "Go back to the setting you opened last.",
       "settings": "{{total}} settings, each with its own 3D scene and explanation.",
       "playground": "Combine settings in one scene and measure what each one costs on your graphics card.",
+      "myPc": "Measure your graphics card and get settings for your screen and your games.",
       "frame": "Walk through one frame step by step, from the shadows to the finished picture.",
       "guide": "Is your game stuttering? See what to lower first.",
       "glossary": "What frame, shader, mipmap and other words from the theory mean.",
@@ -474,6 +476,65 @@
       "sunset": "Sunset",
       "night": "Night"
     }
+  },
+  "myPc": {
+    "title": "Which settings suit my PC?",
+    "lead": "Answer five questions. The site then measures your graphics card and suggests a level for every setting, with a reason.",
+    "screen": "Screen resolution",
+    "hz": "Screen refresh rate",
+    "type": "How do you play?",
+    "game": "How demanding is the game?",
+    "fps": "How many FPS do you want?",
+    "types": {
+      "story": "For the story",
+      "balanced": "A bit of everything",
+      "competitive": "Competitively"
+    },
+    "typeHints": {
+      "story": "A beautiful picture matters more than speed.",
+      "balanced": "Good looking, but without the most expensive levels.",
+      "competitive": "A clean picture and speed, without distracting effects."
+    },
+    "games": {
+      "light": "Light",
+      "typical": "Average",
+      "heavy": "Newest"
+    },
+    "gameHints": {
+      "light": "Older and competitive games, like Counter-Strike 2 or Rocket League.",
+      "typical": "Most big games from the last few years.",
+      "heavy": "The most demanding new games, like Alan Wake 2."
+    },
+    "measure": "Measure my graphics card",
+    "again": "Measure again",
+    "measuring": "The scene is drawn at the resolution of your screen while settings change one by one, so the picture flickers. This takes about half a minute. Don't switch to another tab until it's done.",
+    "empty": "Your suggestion will appear here. Close other games and programs that use the graphics card for a more accurate measurement.",
+    "plenty": "{{fps}} FPS or more",
+    "reached": "About {{fps}} FPS",
+    "missed": "Only about {{fps}} FPS",
+    "reachedText": "This is what you can expect in a game like this with the settings below.",
+    "missedText": "Your graphics card will struggle to reach {{fps}} FPS in a game like this, even with the settings below. Try a lower target or a lower resolution.",
+    "reasons": {
+      "lowered": "Lowered from “{{from}}”. Saves about {{part}}% of the frame time.",
+      "kept": "Takes about {{part}}% of the frame, but there's room for it.",
+      "free": "Costs your card almost nothing, so there's no reason to go lower.",
+      "fewer": "Fewer pixels are drawn, so a frame takes about {{part}}% less time.",
+      "notNeeded": "Not needed, your card has time to draw every pixel.",
+      "memory": "Has little effect on speed but needs memory. If your card has less than 8 GB, go one level lower.",
+      "off_story": "A matter of taste. Turn it on if you like it.",
+      "off_balanced": "A matter of taste. Turn it on if you like it.",
+      "off_competitive": "Off, so it doesn't get in the way when you look for opponents."
+    },
+    "tips": {
+      "title": "Set these too",
+      "capTarget": "Limit the FPS to {{cap}}. A steady number looks smoother than a higher one that jumps around.",
+      "capScreen": "Limit the FPS to {{cap}}, just below the refresh rate of the screen. That keeps G-Sync and FreeSync working all the time.",
+      "vsyncOn": "Turn on VSync if the picture looks torn and your screen doesn't have G-Sync or FreeSync.",
+      "vsyncOff": "Turn off VSync, because it adds input lag.",
+      "windows": "Check that {{hz}} Hz is really selected in the Windows settings. It often stays at 60."
+    },
+    "open": "Open this profile in the Playground",
+    "note": "The measurement is real, but made on this site's own scene. How much heavier your game is than that scene is an estimate, so treat the FPS as a rough guide. The processor isn't measured: if the FPS stays the same even on the lowest settings, that's your limit."
   },
   "frame": {
     "title": "How a frame is made",

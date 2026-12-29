@@ -9,6 +9,7 @@ import {
   FrameIcon,
   GlossaryIcon,
   GuideIcon,
+  PcIcon,
   PlaygroundIcon,
   SearchIcon,
   SettingsIcon,
@@ -100,6 +101,15 @@ function Rail({ onSearch }) {
         >
           <GuideIcon />
           <span className={styles.label}>{t('nav.guide')}</span>
+        </NavLink>
+        <NavLink
+          to="/my-pc"
+          className={({ isActive }) => itemClass(isActive)}
+          title={tip(t('nav.myPc'))}
+          onClick={close}
+        >
+          <PcIcon />
+          <span className={styles.label}>{t('nav.myPc')}</span>
         </NavLink>
         <NavLink
           to="/frame"

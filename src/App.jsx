@@ -6,6 +6,7 @@ import SettingPage from './pages/SettingPage.jsx'
 import GuidePage from './pages/GuidePage.jsx'
 import FramePage from './pages/FramePage.jsx'
 import GlossaryPage from './pages/GlossaryPage.jsx'
+import MyPcPage from './pages/MyPcPage.jsx'
 import PlaygroundPage from './pages/PlaygroundPage.jsx'
 import NotFoundPage from './pages/NotFoundPage.jsx'
 
@@ -20,6 +21,7 @@ const router = createHashRouter([
       { path: '/guide', element: <GuidePage /> },
       { path: '/frame', element: <FramePage /> },
       { path: '/glossary', element: <GlossaryPage /> },
+      { path: '/my-pc', element: <MyPcPage /> },
       { path: '/playground', element: <PlaygroundPage /> },
       { path: '*', element: <NotFoundPage /> },
     ],

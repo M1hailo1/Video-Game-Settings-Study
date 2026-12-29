@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Einstellungen",
+    "myPc": "Mein PC",
     "frame": "So entsteht ein Bild",
     "guide": "Ratgeber",
     "playground": "Spielwiese",
@@ -15,6 +16,7 @@
       "continue": "Zurück zur Einstellung, die du zuletzt geöffnet hast.",
       "settings": "{{total}} Einstellungen, jede mit eigener 3D-Szene und Erklärung.",
       "playground": "Kombiniere Einstellungen in einer Szene und miss, was jede auf deiner Grafikkarte kostet.",
+      "myPc": "Miss deine Grafikkarte und erhalte Einstellungen für deinen Bildschirm und deine Spiele.",
       "frame": "Geh einen Frame Schritt für Schritt durch, von den Schatten bis zum fertigen Bild.",
       "guide": "Dein Spiel ruckelt? Sieh nach, was du zuerst senken solltest.",
       "glossary": "Was Frame, Shader, Mipmap und andere Wörter aus der Theorie bedeuten.",
@@ -474,6 +476,65 @@
       "sunset": "Abend",
       "night": "Nacht"
     }
+  },
+  "myPc": {
+    "title": "Welche Einstellungen passen zu meinem PC?",
+    "lead": "Beantworte fünf Fragen. Danach misst die Seite deine Grafikkarte und schlägt für jede Einstellung eine Stufe vor, mit Begründung.",
+    "screen": "Bildschirmauflösung",
+    "hz": "Bildwiederholrate",
+    "type": "Wie spielst du?",
+    "game": "Wie anspruchsvoll ist das Spiel?",
+    "fps": "Wie viele FPS möchtest du?",
+    "types": {
+      "story": "Wegen der Story",
+      "balanced": "Von allem etwas",
+      "competitive": "Wettkampf"
+    },
+    "typeHints": {
+      "story": "Ein schönes Bild ist wichtiger als Tempo.",
+      "balanced": "Schön, aber ohne die teuersten Stufen.",
+      "competitive": "Ein klares Bild und Tempo, ohne ablenkende Effekte."
+    },
+    "games": {
+      "light": "Leicht",
+      "typical": "Mittel",
+      "heavy": "Neueste"
+    },
+    "gameHints": {
+      "light": "Ältere und kompetitive Spiele wie Counter-Strike 2 oder Rocket League.",
+      "typical": "Die meisten großen Spiele der letzten Jahre.",
+      "heavy": "Die anspruchsvollsten neuen Spiele, etwa Alan Wake 2."
+    },
+    "measure": "Meine Grafikkarte messen",
+    "again": "Neu messen",
+    "measuring": "Die Szene wird in der Auflösung deines Bildschirms gezeichnet, während sich die Einstellungen nacheinander ändern, deshalb flackert das Bild. Das dauert etwa eine halbe Minute. Wechsle so lange nicht den Tab.",
+    "empty": "Hier erscheint dein Vorschlag. Schließe andere Spiele und Programme, die die Grafikkarte nutzen, damit die Messung genauer wird.",
+    "plenty": "{{fps}} FPS oder mehr",
+    "reached": "Etwa {{fps}} FPS",
+    "missed": "Nur etwa {{fps}} FPS",
+    "reachedText": "So viel kannst du in einem solchen Spiel mit den Einstellungen unten erwarten.",
+    "missedText": "Deine Grafikkarte schafft in einem solchen Spiel kaum {{fps}} FPS, auch mit den Einstellungen unten. Versuche ein kleineres Ziel oder eine niedrigere Auflösung.",
+    "reasons": {
+      "lowered": "Gesenkt von „{{from}}“. Spart etwa {{part}} % der Frame-Zeit.",
+      "kept": "Braucht etwa {{part}} % des Frames, aber dafür ist Platz.",
+      "free": "Kostet deine Karte fast nichts, also gibt es keinen Grund, tiefer zu gehen.",
+      "fewer": "Es werden weniger Pixel gezeichnet, ein Frame dauert dadurch etwa {{part}} % kürzer.",
+      "notNeeded": "Nicht nötig, deine Karte schafft jeden Pixel.",
+      "memory": "Beeinflusst das Tempo kaum, braucht aber Speicher. Hat deine Karte weniger als 8 GB, geh eine Stufe tiefer.",
+      "off_story": "Geschmackssache. Schalte es ein, wenn es dir gefällt.",
+      "off_balanced": "Geschmackssache. Schalte es ein, wenn es dir gefällt.",
+      "off_competitive": "Aus, damit es bei der Suche nach Gegnern nicht stört."
+    },
+    "tips": {
+      "title": "Stell auch das ein",
+      "capTarget": "Begrenze die FPS auf {{cap}}. Ein gleichmäßiger Wert wirkt flüssiger als ein höherer, der springt.",
+      "capScreen": "Begrenze die FPS auf {{cap}}, knapp unter der Bildwiederholrate. So arbeiten G-Sync und FreeSync durchgehend.",
+      "vsyncOn": "Schalte VSync ein, wenn das Bild zerrissen wirkt und dein Bildschirm kein G-Sync oder FreeSync hat.",
+      "vsyncOff": "Schalte VSync aus, denn es erhöht die Eingabeverzögerung.",
+      "windows": "Prüfe, ob in den Windows-Einstellungen wirklich {{hz}} Hz ausgewählt sind. Oft bleibt es bei 60."
+    },
+    "open": "Dieses Profil in der Spielwiese öffnen",
+    "note": "Die Messung ist echt, aber mit der Szene dieser Seite. Wie viel anspruchsvoller dein Spiel ist, ist eine Schätzung, nimm die FPS also als Richtwert. Der Prozessor wird nicht gemessen: Bleiben die FPS auch auf den niedrigsten Einstellungen gleich, ist er die Grenze."
   },
   "frame": {
     "title": "So entsteht ein Bild",

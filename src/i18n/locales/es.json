@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Ajustes",
+    "myPc": "Mi PC",
     "frame": "Cómo se crea la imagen",
     "guide": "Guía",
     "playground": "Laboratorio",
@@ -15,6 +16,7 @@
       "continue": "Vuelve al último ajuste que abriste.",
       "settings": "{{total}} ajustes, cada uno con su escena 3D y su explicación.",
       "playground": "Combina ajustes en una sola escena y mide cuánto cuesta cada uno en tu tarjeta gráfica.",
+      "myPc": "Mide tu tarjeta gráfica y obtén ajustes para tu pantalla y tus juegos.",
       "frame": "Recorre un fotograma paso a paso, desde las sombras hasta la imagen final.",
       "guide": "¿El juego va a tirones? Mira qué bajar primero.",
       "glossary": "Qué significan fotograma, shader, mipmap y otras palabras de la teoría.",
@@ -474,6 +476,65 @@
       "sunset": "Atardecer",
       "night": "Noche"
     }
+  },
+  "myPc": {
+    "title": "¿Qué ajustes van bien en mi PC?",
+    "lead": "Responde a cinco preguntas. Después la página mide tu tarjeta gráfica y propone un nivel para cada ajuste, con el motivo.",
+    "screen": "Resolución de la pantalla",
+    "hz": "Frecuencia de la pantalla",
+    "type": "¿Cómo juegas?",
+    "game": "¿Es exigente el juego?",
+    "fps": "¿Cuántos FPS quieres?",
+    "types": {
+      "story": "Por la historia",
+      "balanced": "Un poco de todo",
+      "competitive": "Para competir"
+    },
+    "typeHints": {
+      "story": "Una imagen bonita importa más que la velocidad.",
+      "balanced": "Bonito, pero sin los niveles más caros.",
+      "competitive": "Imagen limpia y velocidad, sin efectos que distraigan."
+    },
+    "games": {
+      "light": "Ligero",
+      "typical": "Medio",
+      "heavy": "Lo último"
+    },
+    "gameHints": {
+      "light": "Juegos más antiguos y competitivos, como Counter-Strike 2 o Rocket League.",
+      "typical": "La mayoría de los grandes juegos de los últimos años.",
+      "heavy": "Los juegos nuevos más exigentes, como Alan Wake 2."
+    },
+    "measure": "Medir mi tarjeta gráfica",
+    "again": "Medir otra vez",
+    "measuring": "La escena se dibuja a la resolución de tu pantalla mientras los ajustes cambian uno a uno, por eso la imagen parpadea. Tarda alrededor de medio minuto. No cambies de pestaña hasta que termine.",
+    "empty": "Aquí aparecerá la propuesta. Cierra otros juegos y programas que usen la tarjeta gráfica para que la medición sea más precisa.",
+    "plenty": "{{fps}} FPS o más",
+    "reached": "Unos {{fps}} FPS",
+    "missed": "Solo unos {{fps}} FPS",
+    "reachedText": "Es lo que puedes esperar en un juego así con los ajustes de abajo.",
+    "missedText": "A tu tarjeta gráfica le costará llegar a {{fps}} FPS en un juego así, incluso con los ajustes de abajo. Prueba un objetivo o una resolución más bajos.",
+    "reasons": {
+      "lowered": "Bajado desde «{{from}}». Ahorra cerca del {{part}}% del tiempo del fotograma.",
+      "kept": "Ocupa cerca del {{part}}% del fotograma, pero hay margen.",
+      "free": "A tu tarjeta no le cuesta casi nada, así que no hay motivo para bajarlo.",
+      "fewer": "Se dibujan menos píxeles, así que un fotograma tarda cerca de un {{part}}% menos.",
+      "notNeeded": "No hace falta, a tu tarjeta le da tiempo a dibujar todos los píxeles.",
+      "memory": "Apenas afecta a la velocidad, pero necesita memoria. Si tu tarjeta tiene menos de 8 GB, baja un nivel.",
+      "off_story": "Cuestión de gustos. Actívalo si te gusta.",
+      "off_balanced": "Cuestión de gustos. Actívalo si te gusta.",
+      "off_competitive": "Desactivado, para que no estorbe al buscar rivales."
+    },
+    "tips": {
+      "title": "Ajusta también esto",
+      "capTarget": "Limita los FPS a {{cap}}. Un número estable se ve más fluido que uno mayor que sube y baja.",
+      "capScreen": "Limita los FPS a {{cap}}, justo por debajo de la frecuencia de la pantalla. Así G-Sync y FreeSync funcionan siempre.",
+      "vsyncOn": "Activa VSync si la imagen se ve cortada y tu pantalla no tiene G-Sync ni FreeSync.",
+      "vsyncOff": "Desactiva VSync, porque añade retraso a los controles.",
+      "windows": "Comprueba que en la configuración de Windows estén elegidos de verdad los {{hz}} Hz. A menudo se queda en 60."
+    },
+    "open": "Abrir este perfil en el laboratorio",
+    "note": "La medición es real, pero hecha con la escena de esta página. Cuánto más exigente es tu juego es una estimación, así que toma los FPS como orientación. El procesador no se mide: si los FPS no cambian ni con los ajustes más bajos, el límite es él."
   },
   "frame": {
     "title": "Cómo se crea un fotograma",

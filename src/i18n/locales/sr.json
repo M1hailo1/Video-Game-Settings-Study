@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Podešavanja",
+    "myPc": "Moj računar",
     "frame": "Kako nastaje slika",
     "guide": "Vodič",
     "playground": "Poligon",
@@ -15,6 +16,7 @@
       "continue": "Vrati se na podešavanje koje je poslednje bilo otvoreno.",
       "settings": "{{total}} podešavanja, svako sa svojom 3D scenom i objašnjenjem.",
       "playground": "Spoji podešavanja u jednoj sceni i izmeri koliko koje troši na tvojoj grafičkoj.",
+      "myPc": "Izmeri svoju grafičku i dobij podešavanja za svoj ekran i svoje igre.",
       "frame": "Prođi kroz jedan frejm korak po korak, od senki do gotove slike.",
       "guide": "Igra ti seče? Pogledaj šta prvo da smanjiš.",
       "glossary": "Šta znače frejm, šejder, mipmapa i druge reči iz teorije.",
@@ -475,6 +477,65 @@
       "sunset": "Zalazak",
       "night": "Noć"
     }
+  },
+  "myPc": {
+    "title": "Koja podešavanja su za moj računar?",
+    "lead": "Odgovori na pet pitanja, a sajt izmeri tvoju grafičku i predloži nivo za svako podešavanje, sa razlogom.",
+    "screen": "Rezolucija ekrana",
+    "hz": "Osvežavanje ekrana",
+    "type": "Kako igraš?",
+    "game": "Koliko je igra zahtevna?",
+    "fps": "Koliko FPS-a želiš?",
+    "types": {
+      "story": "Zbog priče",
+      "balanced": "Svega pomalo",
+      "competitive": "Takmičarski"
+    },
+    "typeHints": {
+      "story": "Lepa slika je važnija od brzine.",
+      "balanced": "Lepo, ali bez najskupljih nivoa.",
+      "competitive": "Čista slika i brzina, bez efekata koji odvlače pažnju."
+    },
+    "games": {
+      "light": "Laka",
+      "typical": "Prosečna",
+      "heavy": "Najnovija"
+    },
+    "gameHints": {
+      "light": "Starije i takmičarske igre, na primer Counter-Strike 2 ili Rocket League.",
+      "typical": "Većina velikih igara iz poslednjih nekoliko godina.",
+      "heavy": "Najzahtevnije nove igre, na primer Alan Wake 2."
+    },
+    "measure": "Izmeri moju grafičku",
+    "again": "Izmeri ponovo",
+    "measuring": "Scena se crta u rezoluciji tvog ekrana, a podešavanja se menjaju jedno po jedno, pa slika treperi. Traje oko pola minuta. Ne prelazi u drugi tab dok ne završi.",
+    "empty": "Ovde će se pojaviti predlog. Zatvori druge igre i programe koji koriste grafičku da bi merenje bilo tačnije.",
+    "plenty": "{{fps}} FPS i više",
+    "reached": "Oko {{fps}} FPS",
+    "missed": "Samo oko {{fps}} FPS",
+    "reachedText": "Toliko možeš da očekuješ u ovakvoj igri sa podešavanjima ispod.",
+    "missedText": "Tvoja grafička u ovakvoj igri teško stiže do {{fps}} FPS, čak i sa podešavanjima ispod. Probaj manji cilj ili nižu rezoluciju.",
+    "reasons": {
+      "lowered": "Spušteno sa „{{from}}”. Štedi oko {{part}}% vremena frejma.",
+      "kept": "Uzima oko {{part}}% frejma, ali ima mesta za to.",
+      "free": "Tvoju grafičku ne košta skoro ništa, pa nema razloga da ide niže.",
+      "fewer": "Crta se manje piksela, pa frejm traje oko {{part}}% kraće.",
+      "notNeeded": "Nije potrebno, tvoja grafička stiže da nacrta svaki piksel.",
+      "memory": "Ne utiče mnogo na brzinu, ali traži memoriju. Ako kartica ima manje od 8 GB, spusti za jedan nivo.",
+      "off_story": "Stvar ukusa. Uključi ako ti se dopada.",
+      "off_balanced": "Stvar ukusa. Uključi ako ti se dopada.",
+      "off_competitive": "Isključeno, da ne smeta dok tražiš protivnike."
+    },
+    "tips": {
+      "title": "Podesi i ovo",
+      "capTarget": "Ograniči FPS na {{cap}}. Stalan broj izgleda glatkije od većeg koji skače.",
+      "capScreen": "Ograniči FPS na {{cap}}, malo ispod osvežavanja ekrana. Tako G-Sync i FreeSync stalno rade.",
+      "vsyncOn": "Uključi VSync ako vidiš da je slika presečena, a ekran nema G-Sync ili FreeSync.",
+      "vsyncOff": "Isključi VSync, jer povećava kašnjenje komandi.",
+      "windows": "Proveri da li je u podešavanjima Windowsa zaista izabrano {{hz}} Hz. Često ostane na 60."
+    },
+    "open": "Otvori ovaj profil na Poligonu",
+    "note": "Merenje je pravo, ali na sceni sa ovog sajta. Koliko je tvoja igra zahtevnija od nje je procena, pa broj FPS-a uzmi kao orijentaciju. Procesor se ne meri: ako FPS ostane isti i na najnižim podešavanjima, on je granica."
   },
   "frame": {
     "title": "Kako nastaje slika",

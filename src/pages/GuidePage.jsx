@@ -118,6 +118,13 @@ function GuidePage() {
         </div>
         <Link to="/playground">{t('guide.measure.link')}</Link>
       </section>
+      <section className={styles.measure}>
+        <div>
+          <h2>{t('myPc.title')}</h2>
+          <p>{t('mainMenu.about.myPc')}</p>
+        </div>
+        <Link to="/my-pc">{t('nav.myPc')}</Link>
+      </section>
     </div>
   )
 }
