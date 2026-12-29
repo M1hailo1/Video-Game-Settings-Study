@@ -613,6 +613,16 @@
   },
   "demos": {
     "resolution": {
+      "board": {
+        "title": "SEHTEST",
+        "rules": [
+          "Laser nicht berühren.",
+          "Nicht kopfüber in Portale springen.",
+          "Kuchen gibt es nur nach dem Bestehen.",
+          "Wer das lesen kann, hat genug Auflösung."
+        ]
+      },
+      "scrawl": ["der Kuchen ist", "hinter dem Glas"],
       "scale": "Renderskalierung",
       "below": "Die Szene wird mit weniger Pixeln gezeichnet und dann auf den ganzen Bildschirm gestreckt. Schneller, aber unschärfer.",
       "native": "Ein gezeichneter Pixel für jeden Pixel deines Bildschirms.",

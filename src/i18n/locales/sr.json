@@ -614,6 +614,16 @@
   },
   "demos": {
     "resolution": {
+      "board": {
+        "title": "TEST VIDA",
+        "rules": [
+          "Ne diraj laser.",
+          "Ne skači u portal na glavu.",
+          "Torta je samo za one koji polože.",
+          "Ako ovo možeš da pročitaš, rezolucija je dobra."
+        ]
+      },
+      "scrawl": ["torta je", "iza stakla"],
       "scale": "Skala renderovanja",
       "below": "Scena se iscrtava sa manje piksela, pa se razvlači preko celog ekrana. Brže, ali mutnije.",
       "native": "Jedan iscrtani piksel za svaki piksel tvog ekrana.",

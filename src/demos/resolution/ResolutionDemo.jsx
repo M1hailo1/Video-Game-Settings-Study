@@ -7,8 +7,16 @@ import ResolutionScene from './ResolutionScene.jsx'
 import styles from './ResolutionDemo.module.css'
 
 const SCALES = [25, 50, 75, 100, 150, 200]
-const CAMERA = { position: [1.4, 1.9, 5], fov: 45 }
-const TARGET = [0, 1.6, 0]
+const CAMERA = { position: [-1.2, 2, 6], fov: 45, near: 0.1, far: 60 }
+const TARGET = [0.25, 1.85, -1.5]
+// keeps the camera inside the chamber
+const ORBIT = {
+  minAzimuthAngle: -0.62,
+  maxAzimuthAngle: 0.62,
+  minPolarAngle: 1.15,
+  minDistance: 1.2,
+  maxDistance: 8.4,
+}
 
 // 100% means one rendered pixel per physical screen pixel, so HiDPI screens start above 1
 function getDpr(scale) {
@@ -20,6 +28,13 @@ function ResolutionDemo() {
   const [scale, setScale] = useState(100)
   const [filter, setFilter] = useState('smooth')
   const sizeRef = useRef(null)
+
+  const scene = (
+    <ResolutionScene
+      board={t('demos.resolution.board', { returnObjects: true })}
+      scrawl={t('demos.resolution.scrawl', { returnObjects: true })}
+    />
+  )
 
   const upscaling = scale < 100
   const scaleHint = upscaling ? 'below' : scale === 100 ? 'native' : 'above'
@@ -59,18 +74,20 @@ function ResolutionDemo() {
     <DemoViewer
       camera={CAMERA}
       target={TARGET}
+      orbit={ORBIT}
       panel={panel}
       canvasProps={{
         dpr: getDpr(scale),
+        shadows: 'percentage',
         style: { imageRendering: upscaling && filter === 'sharp' ? 'pixelated' : 'auto' },
       }}
       compare={{
-        scene: <ResolutionScene />,
+        scene,
         canvasProps: { dpr: getDpr(100), style: { imageRendering: 'auto' } },
         labels: ['100%', `${scale}%`],
       }}
     >
-      <ResolutionScene />
+      {scene}
       <RenderSize outputRef={sizeRef} />
     </DemoViewer>
   )

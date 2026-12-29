@@ -613,6 +613,16 @@
   },
   "demos": {
     "resolution": {
+      "board": {
+        "title": "VISION TEST",
+        "rules": [
+          "Don't touch the laser.",
+          "Don't jump into portals head first.",
+          "Cake is only for those who pass.",
+          "If you can read this, the resolution is fine."
+        ]
+      },
+      "scrawl": ["the cake is", "behind the glass"],
       "scale": "Render scale",
       "below": "The scene is drawn with fewer pixels, then stretched to fill the screen. Faster, but blurrier.",
       "native": "One drawn pixel for every pixel on your screen.",

@@ -613,6 +613,16 @@
   },
   "demos": {
     "resolution": {
+      "board": {
+        "title": "TEST DE VUE",
+        "rules": [
+          "Ne touche pas au laser.",
+          "Ne saute pas dans un portail tête la première.",
+          "Le gâteau est réservé aux reçus.",
+          "Si tu lis ceci, la résolution est bonne."
+        ]
+      },
+      "scrawl": ["le gâteau est", "derrière la vitre"],
       "scale": "Échelle de rendu",
       "below": "La scène est dessinée avec moins de pixels, puis étirée pour remplir l'écran. Plus rapide, mais plus floue.",
       "native": "Un pixel dessiné pour chaque pixel de ton écran.",

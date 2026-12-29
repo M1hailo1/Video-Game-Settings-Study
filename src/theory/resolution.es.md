@@ -14,7 +14,7 @@ La mayoría de los juegos mantiene los menús y el HUD a resolución nativa, as�
 
 Dibujar un fotograma tiene dos partes grandes: procesar la forma de los objetos (geometría) y dar color a cada píxel que cubren (sombreado). Lo que más cuesta suele ser el sombreado, porque la iluminación, las sombras y las texturas se calculan **por píxel**.
 
-Cuando baja la escala de renderizado, la GPU tiene menos píxeles que sombrear. La imagen pequeña terminada se **escala** después al tamaño de la pantalla. La forma más sencilla es mezclar los píxeles vecinos (_filtrado bilineal_, la opción «Suave» de la demo), que da un aspecto blando. La otra opción básica es agrandar cada píxel («Nítido»), que conserva los bordes duros pero se ve a bloques. Los detalles pequeños pueden desaparecer del todo: en la demo, lo primero que se pierde son las últimas filas del panel de letras y los cables finos del tendido eléctrico.
+Cuando baja la escala de renderizado, la GPU tiene menos píxeles que sombrear. La imagen pequeña terminada se **escala** después al tamaño de la pantalla. La forma más sencilla es mezclar los píxeles vecinos (_filtrado bilineal_, la opción «Suave» de la demo), que da un aspecto blando. La otra opción básica es agrandar cada píxel («Nítido»), que conserva los bordes duros pero se ve a bloques. Los detalles pequeños pueden desaparecer del todo: en la demo, lo primero que se pierde son las últimas filas del panel de letras y los cables finos bajo el techo.
 
 El supersampling hace lo contrario. La GPU dibuja, por ejemplo, 4 píxeles por cada píxel de la pantalla y los promedia. Los bordes y las líneas finas quedan muy suaves, y por eso es una de las formas de anti-aliasing más antiguas y con mejor resultado.
 

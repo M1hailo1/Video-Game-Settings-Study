@@ -14,7 +14,7 @@ Most games keep the menus and HUD at native resolution, so text stays readable e
 
 Drawing a frame has two big parts: processing the shapes of the objects (geometry), and coloring every pixel they cover (shading). Shading usually costs the most, because lighting, shadows and textures are calculated **per pixel**.
 
-When the render scale drops, the GPU has fewer pixels to shade. The finished small image is then **upscaled** to the screen size. The simplest way to do that is to blend neighbouring pixels (_bilinear filtering_, the "Smooth" option in the demo), which looks soft. The other basic option is to just make every pixel bigger ("Sharp"), which keeps hard edges but looks blocky. Small details can disappear completely: in the demo, the bottom rows of the eye chart and the thin power line wires are the first things to go.
+When the render scale drops, the GPU has fewer pixels to shade. The finished small image is then **upscaled** to the screen size. The simplest way to do that is to blend neighbouring pixels (_bilinear filtering_, the "Smooth" option in the demo), which looks soft. The other basic option is to just make every pixel bigger ("Sharp"), which keeps hard edges but looks blocky. Small details can disappear completely: in the demo, the bottom rows of the eye chart and the thin cables under the ceiling are the first things to go.
 
 Supersampling does the opposite. The GPU draws, for example, 4 pixels for every screen pixel and averages them. Edges and thin lines come out very smooth, which makes it one of the oldest and best-looking forms of anti-aliasing.
 

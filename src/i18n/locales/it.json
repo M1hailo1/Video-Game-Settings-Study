@@ -613,6 +613,16 @@
   },
   "demos": {
     "resolution": {
+      "board": {
+        "title": "TEST DELLA VISTA",
+        "rules": [
+          "Non toccare il laser.",
+          "Non saltare nei portali a testa in giù.",
+          "La torta è solo per chi supera il test.",
+          "Se riesci a leggere, la risoluzione va bene."
+        ]
+      },
+      "scrawl": ["la torta è", "dietro il vetro"],
       "scale": "Scala di rendering",
       "below": "La scena viene disegnata con meno pixel e poi allargata fino a riempire lo schermo. Più veloce, ma più sfocata.",
       "native": "Un pixel disegnato per ogni pixel del tuo schermo.",

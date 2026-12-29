@@ -613,6 +613,16 @@
   },
   "demos": {
     "resolution": {
+      "board": {
+        "title": "PRUEBA DE VISTA",
+        "rules": [
+          "No toques el láser.",
+          "No saltes de cabeza a un portal.",
+          "La tarta es solo para quien apruebe.",
+          "Si puedes leer esto, la resolución es buena."
+        ]
+      },
+      "scrawl": ["la tarta está", "tras el cristal"],
       "scale": "Escala de renderizado",
       "below": "La escena se dibuja con menos píxeles y luego se estira hasta llenar la pantalla. Más rápido, pero más borroso.",
       "native": "Un píxel dibujado por cada píxel de tu pantalla.",

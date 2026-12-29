@@ -14,7 +14,7 @@ Većina igara meni i HUD crta u nativnoj rezoluciji, pa tekst ostaje čitljiv i 
 
 Crtanje frejma ima dva velika dela: obradu oblika objekata (geometrija) i bojenje svakog piksela koji oni pokrivaju (senčenje, eng. _shading_). Senčenje je obično najskuplje, jer se osvetljenje, senke i teksture računaju **za svaki piksel**.
 
-Kad se render scale smanji, grafička kartica ima manje piksela da oboji. Gotova mala slika se zatim **uvećava** (_upscaling_) do veličine ekrana. Najjednostavniji način je da se susedni pikseli stope (_bilinearno filtriranje_, opcija „Glatko" u demou), što izgleda mekano. Druga osnovna opcija je da se svaki piksel samo uveća („Oštro"), što čuva oštre ivice ali izgleda kockasto. Sitni detalji mogu potpuno da nestanu: u demou prvi nestaju donji redovi tablice za vid i tanke žice dalekovoda.
+Kad se render scale smanji, grafička kartica ima manje piksela da oboji. Gotova mala slika se zatim **uvećava** (_upscaling_) do veličine ekrana. Najjednostavniji način je da se susedni pikseli stope (_bilinearno filtriranje_, opcija „Glatko" u demou), što izgleda mekano. Druga osnovna opcija je da se svaki piksel samo uveća („Oštro"), što čuva oštre ivice ali izgleda kockasto. Sitni detalji mogu potpuno da nestanu: u demou prvi nestaju donji redovi tablice za vid i tanki kablovi ispod plafona.
 
 Supersampling radi suprotno. Grafička kartica nacrta, na primer, 4 piksela za svaki piksel ekrana i uzme njihov prosek. Ivice i tanke linije postaju veoma glatke, pa je to jedan od najstarijih i najlepših oblika anti-aliasinga.
 

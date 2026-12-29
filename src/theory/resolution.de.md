@@ -14,7 +14,7 @@ Die meisten Spiele lassen Menüs und HUD in nativer Auflösung, damit Text lesba
 
 Ein Bild zu zeichnen besteht aus zwei großen Teilen: die Formen der Objekte zu verarbeiten (Geometrie) und jeden Pixel zu färben, den sie bedecken (Shading). Das Shading kostet meistens am meisten, weil Licht, Schatten und Texturen **pro Pixel** berechnet werden.
 
-Sinkt die Renderskalierung, muss die Grafikkarte weniger Pixel färben. Das fertige kleine Bild wird dann auf die Größe des Bildschirms **hochskaliert**. Am einfachsten geht das, indem man benachbarte Pixel mischt (_bilineare Filterung_, die Option „Weich“ in der Demo). Das sieht weich aus. Die andere einfache Möglichkeit ist, jeden Pixel nur größer zu machen („Scharf“). Das erhält harte Kanten, wirkt aber klobig. Kleine Details können ganz verschwinden: In der Demo trifft es zuerst die unteren Zeilen der Sehtafel und die dünnen Stromleitungen.
+Sinkt die Renderskalierung, muss die Grafikkarte weniger Pixel färben. Das fertige kleine Bild wird dann auf die Größe des Bildschirms **hochskaliert**. Am einfachsten geht das, indem man benachbarte Pixel mischt (_bilineare Filterung_, die Option „Weich“ in der Demo). Das sieht weich aus. Die andere einfache Möglichkeit ist, jeden Pixel nur größer zu machen („Scharf“). Das erhält harte Kanten, wirkt aber klobig. Kleine Details können ganz verschwinden: In der Demo trifft es zuerst die unteren Zeilen der Sehtafel und die dünnen Kabel unter der Decke.
 
 Supersampling macht das Gegenteil. Die Grafikkarte zeichnet zum Beispiel 4 Pixel für jeden Bildschirmpixel und bildet daraus den Durchschnitt. Kanten und dünne Linien werden sehr glatt, deshalb ist es eine der ältesten und schönsten Formen der Kantenglättung.
 

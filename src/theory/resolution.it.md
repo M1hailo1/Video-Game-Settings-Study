@@ -14,7 +14,7 @@ La maggior parte dei giochi mantiene i menu e l'HUD a risoluzione nativa, quindi
 
 Disegnare un fotogramma ha due grandi parti: elaborare le forme degli oggetti (geometria) e colorare ogni pixel che coprono (shading). Di solito costa di più lo shading, perché luci, ombre e texture si calcolano **per pixel**.
 
-Quando la scala di rendering scende, la GPU ha meno pixel da colorare. L'immagine piccola finita viene poi **ingrandita** alla dimensione dello schermo. Il modo più semplice è mescolare i pixel vicini (_filtro bilineare_, l'opzione «Morbido» della demo), che dà un aspetto morbido. L'altra opzione di base è rendere semplicemente più grande ogni pixel («Netto»), che mantiene i bordi netti ma appare a blocchi. I piccoli dettagli possono sparire del tutto: nella demo i primi a cadere sono le ultime righe del tabellone oculistico e i cavi sottili della linea elettrica.
+Quando la scala di rendering scende, la GPU ha meno pixel da colorare. L'immagine piccola finita viene poi **ingrandita** alla dimensione dello schermo. Il modo più semplice è mescolare i pixel vicini (_filtro bilineare_, l'opzione «Morbido» della demo), che dà un aspetto morbido. L'altra opzione di base è rendere semplicemente più grande ogni pixel («Netto»), che mantiene i bordi netti ma appare a blocchi. I piccoli dettagli possono sparire del tutto: nella demo i primi a cadere sono le ultime righe del tabellone oculistico e i cavi sottili sotto il soffitto.
 
 Il supersampling fa il contrario. La GPU disegna per esempio 4 pixel per ogni pixel dello schermo e ne fa la media. Bordi e linee sottili escono lisci, e questo ne fa una delle forme di anti-aliasing più antiche e più belle.
 

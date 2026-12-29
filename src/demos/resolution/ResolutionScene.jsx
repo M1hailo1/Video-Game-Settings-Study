@@ -1,133 +1,152 @@
-import { useEffect, useMemo } from 'react'
-import { CatmullRomCurve3, DoubleSide, TubeGeometry, Vector3 } from 'three'
-import { createCheckerTexture, createEyeChartTexture, createFenceTexture } from './textures.js'
+import { useFrame } from '@react-three/fiber'
+import { useMemo, useRef } from 'react'
+import { DoubleSide, FrontSide, MeshBasicMaterial, MeshStandardMaterial } from 'three'
+import { useDispose } from '../volumetrics/shapes.js'
+import {
+  CHART,
+  createCubeRings,
+  createDots,
+  createLaser,
+  createLights,
+  createPod,
+  createPodArm,
+  createPodEye,
+  createProps,
+  createShell,
+  NICHE,
+  PIT,
+  POD,
+  PORTALS,
+  ROOM,
+  WINDOW,
+} from './models.js'
+import { createPortals } from './portals.js'
+import {
+  createBoardTexture,
+  createEyeChartTexture,
+  createGrateTexture,
+  createScrawlTexture,
+} from './textures.js'
 
-const FENCE_WIDTH = 12
-const FENCE_HEIGHT = 2
-const FENCE_POSTS = [-6, -3, 0, 3, 6]
-const POLE_X = 7
-const POLE_Z = -7
-const WIRE_HEIGHT = 4.75
-const WIRE_OFFSETS = [-0.6, 0, 0.6]
+const PIT_LONG = PIT.to - PIT.from
+const BOARD = { position: [2.75, 2.2, ROOM.back + 0.05], size: [0.95, 2.06] }
 
-function createWire(offsetZ) {
-  const points = []
-  for (let i = 0; i <= 16; i++) {
-    const x = -POLE_X + (i / 16) * POLE_X * 2
-    const sag = 0.7 * (1 - (x / POLE_X) ** 2)
-    points.push(new Vector3(x, WIRE_HEIGHT - sag, POLE_Z + offsetZ))
-  }
-  return new TubeGeometry(new CatmullRomCurve3(points), 96, 0.012, 5)
+function Pod({ parts }) {
+  const pod = useRef(null)
+  useFrame(({ camera }) => pod.current.lookAt(camera.position))
+  return (
+    <>
+      <mesh geometry={parts.podArm} material={parts.painted} />
+      <group ref={pod} position={POD}>
+        <mesh geometry={parts.pod} material={parts.painted} castShadow />
+        <mesh geometry={parts.podEye} material={parts.red} />
+      </group>
+    </>
+  )
 }
 
-function useTextures() {
-  const textures = useMemo(
+function ResolutionScene({ board, scrawl }) {
+  const parts = useMemo(
     () => ({
+      // walls seen from outside stay invisible, so the camera can never end up behind one
+      painted: new MeshStandardMaterial({ vertexColors: true, roughness: 0.55, side: FrontSide }),
+      lamp: new MeshBasicMaterial({ color: '#ffffff', toneMapped: false }),
+      red: new MeshBasicMaterial({ color: '#ff2418', toneMapped: false }),
+      blue: new MeshBasicMaterial({ color: '#4fc3ff', toneMapped: false }),
+      orange: new MeshBasicMaterial({ color: '#ff9a2e', toneMapped: false }),
+      shell: createShell(),
+      props: createProps(),
+      lights: createLights(),
+      dots: createDots(),
+      rings: createCubeRings(),
+      laser: createLaser(),
+      pod: createPod(),
+      podArm: createPodArm(),
+      podEye: createPodEye(),
       chart: createEyeChartTexture(),
-      fence: createFenceTexture(FENCE_WIDTH * 4, FENCE_HEIGHT * 4),
-      ground: createCheckerTexture(30),
+      grate: createGrateTexture(PIT.side * 2 * 9, PIT_LONG * 9),
+      portals: createPortals(PORTALS),
     }),
     [],
   )
-
-  useEffect(() => () => Object.values(textures).forEach((texture) => texture.dispose()), [textures])
-
-  return textures
-}
-
-function EyeChart({ texture }) {
-  return (
-    <group>
-      <mesh position={[0, 1.6, -0.03]}>
-        <boxGeometry args={[1.75, 1.85, 0.05]} />
-        <meshStandardMaterial color="#2b2f3a" />
-      </mesh>
-      <mesh position={[0, 1.6, 0]}>
-        <planeGeometry args={[1.6, 1.72]} />
-        <meshStandardMaterial map={texture} roughness={0.9} />
-      </mesh>
-      {[-0.7, 0.7].map((x) => (
-        <mesh key={x} position={[x, 0.35, -0.06]}>
-          <boxGeometry args={[0.08, 0.7, 0.08]} />
-          <meshStandardMaterial color="#2b2f3a" />
-        </mesh>
-      ))}
-    </group>
+  useDispose(parts)
+  const texts = useMemo(
+    () => ({ board: createBoardTexture(board), scrawl: createScrawlTexture(scrawl) }),
+    [board, scrawl],
   )
-}
+  useDispose(texts)
 
-function Fence({ texture }) {
-  return (
-    <group position={[0, 0, -3]}>
-      <mesh position={[0, FENCE_HEIGHT / 2, 0]}>
-        <planeGeometry args={[FENCE_WIDTH, FENCE_HEIGHT]} />
-        <meshStandardMaterial
-          map={texture}
-          alphaTest={0.5}
-          side={DoubleSide}
-          metalness={0.5}
-          roughness={0.5}
-        />
-      </mesh>
-      {FENCE_POSTS.map((x) => (
-        <mesh key={x} position={[x, FENCE_HEIGHT / 2 + 0.05, 0]}>
-          <cylinderGeometry args={[0.04, 0.04, FENCE_HEIGHT + 0.1, 12]} />
-          <meshStandardMaterial color="#8a919c" metalness={0.6} roughness={0.4} />
-        </mesh>
-      ))}
-      <mesh position={[0, FENCE_HEIGHT, 0]} rotation-z={Math.PI / 2}>
-        <cylinderGeometry args={[0.025, 0.025, FENCE_WIDTH, 12]} />
-        <meshStandardMaterial color="#8a919c" metalness={0.6} roughness={0.4} />
-      </mesh>
-    </group>
-  )
-}
-
-function PowerLines() {
-  const wires = useMemo(() => WIRE_OFFSETS.map(createWire), [])
-
-  useEffect(() => () => wires.forEach((wire) => wire.dispose()), [wires])
-
-  return (
-    <group>
-      {[-POLE_X, POLE_X].map((x) => (
-        <group key={x} position={[x, 0, POLE_Z]}>
-          <mesh position={[0, 2.5, 0]}>
-            <cylinderGeometry args={[0.09, 0.12, 5, 12]} />
-            <meshStandardMaterial color="#6b4f3a" roughness={0.9} />
-          </mesh>
-          <mesh position={[0, 4.8, 0]}>
-            <boxGeometry args={[0.08, 0.08, 1.5]} />
-            <meshStandardMaterial color="#6b4f3a" roughness={0.9} />
-          </mesh>
-        </group>
-      ))}
-      {wires.map((geometry, index) => (
-        <mesh key={index} geometry={geometry}>
-          <meshStandardMaterial color="#1c1e22" roughness={0.6} />
-        </mesh>
-      ))}
-    </group>
-  )
-}
-
-function ResolutionScene() {
-  const textures = useTextures()
+  useFrame(({ clock }) => parts.portals.setTime(clock.elapsedTime))
 
   return (
     <>
-      <color attach="background" args={['#a9bccf']} />
-      <hemisphereLight args={['#dfe8f2', '#4a4f45', 1.2]} />
-      <directionalLight position={[4, 8, 6]} intensity={1.8} />
+      <color attach="background" args={['#30353b']} />
+      <hemisphereLight args={['#f4f8fb', '#b4b0a8', 1.75]} />
+      <directionalLight
+        position={[-1.6, 9, 4.5]}
+        intensity={1.5}
+        castShadow
+        shadow-mapSize={[2048, 2048]}
+        shadow-normalBias={0.03}
+        shadow-camera-left={-8}
+        shadow-camera-right={8}
+        shadow-camera-top={8}
+        shadow-camera-bottom={-8}
+        shadow-camera-near={4}
+        shadow-camera-far={18}
+      />
+      <pointLight
+        position={[0, -0.7, (PIT.from + PIT.to) / 2]}
+        color="#ff9b4a"
+        intensity={2.5}
+        distance={4}
+      />
+      <pointLight
+        position={[4.4, 1.9, ROOM.back - 1.2]}
+        color="#e8f4ff"
+        intensity={3}
+        distance={4}
+      />
 
-      <mesh rotation-x={-Math.PI / 2}>
-        <planeGeometry args={[60, 60]} />
-        <meshStandardMaterial map={textures.ground} roughness={0.95} />
+      <mesh geometry={parts.shell} material={parts.painted} receiveShadow />
+      <mesh geometry={parts.props} material={parts.painted} castShadow receiveShadow />
+      <mesh geometry={parts.lights} material={parts.lamp} />
+      <mesh geometry={parts.dots} material={parts.orange} />
+      <mesh geometry={parts.rings} material={parts.blue} />
+      <mesh geometry={parts.laser} material={parts.red} />
+      <Pod parts={parts} />
+      <primitive object={parts.portals.root} />
+
+      <mesh position={CHART} receiveShadow>
+        <planeGeometry args={[1.84, 1.98]} />
+        <meshStandardMaterial map={parts.chart} roughness={0.9} />
       </mesh>
-
-      <EyeChart texture={textures.chart} />
-      <Fence texture={textures.fence} />
-      <PowerLines />
+      <mesh position={BOARD.position}>
+        <planeGeometry args={BOARD.size} />
+        <meshBasicMaterial map={texts.board} />
+      </mesh>
+      <mesh position={[-2.2, 2.75, ROOM.back + 0.01]}>
+        <planeGeometry args={[2.1, 0.98]} />
+        <meshStandardMaterial map={texts.scrawl} transparent depthWrite={false} roughness={1} />
+      </mesh>
+      <mesh position={[0, 0.01, (PIT.from + PIT.to) / 2]} rotation-x={-Math.PI / 2}>
+        <planeGeometry args={[PIT.side * 2, PIT_LONG]} />
+        <meshStandardMaterial
+          map={parts.grate}
+          alphaTest={0.5}
+          side={DoubleSide}
+          metalness={0.3}
+          roughness={0.5}
+        />
+      </mesh>
+      <mesh position={WINDOW.position}>
+        <planeGeometry args={WINDOW.size} />
+        <meshBasicMaterial color="#cfe0e8" />
+      </mesh>
+      <mesh position={[NICHE[0], NICHE[1], ROOM.back - 0.02]}>
+        <planeGeometry args={[1.08, 1.08]} />
+        <meshStandardMaterial color="#bfe3ee" transparent opacity={0.14} roughness={0.05} />
+      </mesh>
     </>
   )
 }

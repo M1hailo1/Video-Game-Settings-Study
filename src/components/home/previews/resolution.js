@@ -3,63 +3,73 @@ import { makeCanvas } from './canvas.js'
 const SCALES = [0.25, 0.5, 0.75, 1]
 
 function drawScene(ctx, w, h) {
-  const sky = ctx.createLinearGradient(0, 0, 0, h * 0.7)
-  sky.addColorStop(0, '#1b2a4a')
-  sky.addColorStop(1, '#e9a46a')
-  ctx.fillStyle = sky
-  ctx.fillRect(0, 0, w, h)
+  const floor = h * 0.74
+  ctx.fillStyle = '#d9dde0'
+  ctx.fillRect(0, 0, w, floor)
+  ctx.fillStyle = '#eceef0'
+  ctx.fillRect(0, floor, w, h - floor)
 
-  ctx.fillStyle = '#ffe2b0'
-  ctx.beginPath()
-  ctx.arc(w * 0.78, h * 0.56, h * 0.08, 0, Math.PI * 2)
-  ctx.fill()
-
-  ctx.fillStyle = '#3a2c4a'
-  ctx.beginPath()
-  ctx.moveTo(0, h)
-  for (let x = 0; x <= w; x += 8) {
-    ctx.lineTo(x, h * 0.62 + Math.sin(x * 0.02) * h * 0.04 + Math.sin(x * 0.05) * h * 0.015)
-  }
-  ctx.lineTo(w, h)
-  ctx.fill()
-
-  ctx.fillStyle = '#1a1626'
-  ctx.fillRect(0, h * 0.74, w, h * 0.26)
-
-  // chain-link fence: thin crossing lines are the first detail to turn to mush
-  ctx.strokeStyle = 'rgba(190, 200, 220, 0.45)'
+  // panels of the test chamber
+  ctx.strokeStyle = '#3a4046'
   ctx.lineWidth = 1
   ctx.beginPath()
-  for (let x = -h; x < w + h; x += 7) {
-    ctx.moveTo(x, h * 0.66)
-    ctx.lineTo(x + h * 0.14, h * 0.8)
-    ctx.moveTo(x + h * 0.14, h * 0.66)
-    ctx.lineTo(x, h * 0.8)
+  for (let i = 1; i < 8; i++) {
+    ctx.moveTo((w * i) / 8, 0)
+    ctx.lineTo((w * i) / 8, floor)
+    ctx.moveTo((w * i) / 8, floor)
+    ctx.lineTo(w / 2 + (i - 4) * w * 0.2, h)
+  }
+  for (const y of [0.24, 0.49, 0.74]) {
+    ctx.moveTo(0, h * y)
+    ctx.lineTo(w, h * y)
   }
   ctx.stroke()
 
-  ctx.fillStyle = '#2b1d14'
-  ctx.fillRect(w * 0.12, h * 0.18, 5, h * 0.62)
-  ctx.fillRect(w * 0.12 - 18, h * 0.2, 41, 4)
-  ctx.strokeStyle = '#120e18'
+  // thin cables are the first detail to go
+  ctx.strokeStyle = '#1c1f22'
   ctx.lineWidth = 1.2
   for (let i = 0; i < 3; i++) {
-    const y = h * 0.2 + i * 3
     ctx.beginPath()
-    ctx.moveTo(w * 0.12 - 16 + i * 16, y)
-    ctx.quadraticCurveTo(w * 0.55, y + h * 0.14, w + 10, y - h * 0.04)
+    ctx.moveTo(0, h * (0.03 + i * 0.03))
+    ctx.quadraticCurveTo(w * 0.5, h * (0.2 + i * 0.05), w, h * (0.05 + i * 0.02))
     ctx.stroke()
   }
+
+  for (const [x, color, glow] of [
+    [0.17, '#1f8cff', '#9fd0ff'],
+    [0.83, '#ff8a1c', '#ffd9a8'],
+  ]) {
+    ctx.fillStyle = '#5a6067'
+    ctx.beginPath()
+    ctx.ellipse(w * x, h * 0.5, h * 0.12, h * 0.22, 0, 0, Math.PI * 2)
+    ctx.fill()
+    ctx.lineWidth = h * 0.035
+    ctx.strokeStyle = color
+    ctx.stroke()
+    ctx.lineWidth = h * 0.01
+    ctx.strokeStyle = glow
+    ctx.stroke()
+  }
+
+  ctx.strokeStyle = '#ff2418'
+  ctx.lineWidth = 1.2
+  ctx.beginPath()
+  ctx.moveTo(0, h * 0.68)
+  ctx.lineTo(w * 0.17, h * 0.56)
+  ctx.moveTo(w * 0.83, h * 0.56)
+  ctx.lineTo(0, h * 0.62)
+  ctx.stroke()
 
   const bx = w * 0.38
   const by = h * 0.18
   const bw = w * 0.24
   const bh = h * 0.44
-  ctx.fillStyle = '#16131d'
-  ctx.fillRect(bx + bw * 0.15, by + bh, 4, h * 0.2)
-  ctx.fillRect(bx + bw * 0.85 - 4, by + bh, 4, h * 0.2)
+  ctx.fillStyle = '#6c747c'
+  ctx.fillRect(bx + bw * 0.42, by + bh, 4, h * 0.2)
+  ctx.fillRect(bx + bw * 0.58 - 4, by + bh, 4, h * 0.2)
+  ctx.fillStyle = '#23272b'
   ctx.fillRect(bx - 4, by - 4, bw + 8, bh + 8)
-  ctx.fillStyle = '#e8e4dc'
+  ctx.fillStyle = '#f4f1ea'
   ctx.fillRect(bx, by, bw, bh)
 
   ctx.fillStyle = '#111'
