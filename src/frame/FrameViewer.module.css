@@ -1,0 +1,148 @@
+.count {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.slider {
+  width: 100%;
+  margin: 8px 0 10px;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.buttons button {
+  padding: 6px 4px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-2);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.buttons button:hover:enabled {
+  border-color: var(--color-accent);
+}
+
+.buttons button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* tall enough for the longest text, so the list below stays put while the steps play */
+.about {
+  min-height: 268px;
+  margin-top: 18px;
+}
+
+.about h3 {
+  font-size: 1.1rem;
+  color: var(--color-accent);
+}
+
+.about p {
+  margin-top: 6px;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.about .links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.links a {
+  padding: 3px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.links a:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.heading {
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.times {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.times button {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  padding: 5px 8px 8px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  font-size: 0.82rem;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+
+.times button::after {
+  content: '';
+  position: absolute;
+  bottom: 3px;
+  left: 8px;
+  width: calc((100% - 16px) * var(--share, 0));
+  height: 2px;
+  border-radius: 1px;
+  background: var(--color-accent);
+}
+
+.times button:hover {
+  background: var(--color-surface-2);
+}
+
+.times button[aria-current] {
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.times output,
+.total output {
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  padding: 8px 8px 0;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.note {
+  margin: 10px 0 24px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}

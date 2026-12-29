@@ -10,10 +10,8 @@ import PlaygroundScene from './PlaygroundScene.jsx'
 import { GROUPS, loadProfile, PRESETS, sameProfile, saveProfile } from './profile.js'
 import SettingStepper from './SettingStepper.jsx'
 import { textureMegabytes } from './textures.js'
+import { CAMERA, ORBIT, TARGET } from './view.js'
 
-const CAMERA = { position: [8.2, 4.4, 12.2], fov: 50, near: 0.1, far: 900 }
-const TARGET = [-1.5, 2.4, -6]
-const ORBIT = { enablePan: false, minDistance: 3, maxDistance: 24, maxPolarAngle: 1.62 }
 const QUALITY_PRESETS = ['low', 'medium', 'high', 'ultra']
 
 function Playground() {

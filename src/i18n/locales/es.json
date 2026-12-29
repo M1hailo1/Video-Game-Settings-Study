@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Ajustes",
+    "frame": "Cómo se crea la imagen",
     "guide": "Guía",
     "playground": "Laboratorio",
     "glossary": "Glosario",
@@ -14,6 +15,7 @@
       "continue": "Vuelve al último ajuste que abriste.",
       "settings": "{{total}} ajustes, cada uno con su escena 3D y su explicación.",
       "playground": "Combina ajustes en una sola escena y mide cuánto cuesta cada uno en tu tarjeta gráfica.",
+      "frame": "Recorre un fotograma paso a paso, desde las sombras hasta la imagen final.",
       "guide": "¿El juego va a tirones? Mira qué bajar primero.",
       "glossary": "Qué significan fotograma, shader, mipmap y otras palabras de la teoría.",
       "quit": "Cierra la aplicación."
@@ -471,6 +473,76 @@
     "daytimes": {
       "sunset": "Atardecer",
       "night": "Noche"
+    }
+  },
+  "frame": {
+    "title": "Cómo se crea un fotograma",
+    "text": "La tarjeta gráfica dibuja cada fotograma por pasos, decenas de veces por segundo. Recórrelos uno a uno.",
+    "hint": "Arrastra para girar · Rueda para el zoom · «Comparar» muestra qué ha cambiado un paso",
+    "count": "Paso {{step}} de {{total}}",
+    "slider": "Paso",
+    "previous": "Atrás",
+    "next": "Siguiente",
+    "play": "Reproducir",
+    "pause": "Pausa",
+    "view": "Mostrar",
+    "views": {
+      "directions": "Direcciones",
+      "distance": "Distancia"
+    },
+    "times": "Cuánto tarda cada paso",
+    "total": "Fotograma completo",
+    "note": "Medido en tu tarjeta gráfica, con todo activado. Si el navegador oculta estos tiempos, se quedan los guiones.",
+    "cameraHint": "Activa el vuelo para ver el desenfoque de movimiento.",
+    "steps": {
+      "shadows": {
+        "name": "Mapa de sombras",
+        "text": "Antes de la imagen en sí, la escena se dibuja desde el punto de vista del sol. Los colores no importan, solo a qué distancia del sol está cada punto: más claro es más cerca. Lo que el sol no ve desde aquí quedará en sombra."
+      },
+      "surface": {
+        "name": "Formas",
+        "text": "Ahora desde tu punto de vista, pero aún sin colores. Para cada píxel se anota hacia dónde mira la superficie y a qué distancia está. Aquí los colores son direcciones: verde hacia arriba, azul hacia ti. El cielo y el agua se saltan. Varios pasos posteriores usan estos datos."
+      },
+      "mirror": {
+        "name": "Reflejo en el lago",
+        "text": "Toda la escena se dibuja una vez más, esta vez con una cámara colocada bajo el agua, como en un espejo. Lo que está bajo el agua se recorta y queda negro. Por eso estos reflejos son bonitos, pero caros. La imagen se coloca después sobre la superficie del lago."
+      },
+      "occlusion": {
+        "name": "Sombras en los rincones",
+        "text": "A partir de las formas guardadas se calcula dónde le cuesta llegar a la luz: en los rincones, bajo el tejado, entre las tablas. Lo blanco se queda igual y lo oscuro se atenuará un poco."
+      },
+      "light": {
+        "name": "Colores y luz",
+        "text": "Aquí se junta todo. Los triángulos reciben sus texturas y se calcula la luz de cada píxel, con el mapa de sombras, el reflejo y las sombras de los rincones. Aquí también se suavizan los bordes. Ya parece un juego, pero plano, como si no hubiera aire."
+      },
+      "fog": {
+        "name": "Niebla",
+        "text": "Para cada píxel, la tarjeta recorre el aire desde la cámara hasta la superficie y pregunta por el camino si el sol llega a ese punto. Así aparecen los rayos entre los árboles, y lo lejano se desvanece."
+      },
+      "focus": {
+        "name": "Profundidad de campo",
+        "text": "La distancia de cada píxel se compara con la distancia a la que enfoca la cámara. Cuanto mayor es la diferencia, más se desenfoca el píxel, como en un objetivo de verdad."
+      },
+      "motion": {
+        "name": "Desenfoque de movimiento",
+        "text": "Para cada píxel se calcula cuánto se ha movido desde el fotograma anterior y se difumina en esa dirección. Con la cámara quieta, solo afecta a lo que se mueve, como el tren."
+      },
+      "bloom": {
+        "name": "Bloom",
+        "text": "Las partes más brillantes se separan de la imagen, se desenfocan en varios tamaños y se suman encima. Por eso las lámparas y el sol parecen resplandecer."
+      },
+      "flare": {
+        "name": "Destellos de lente",
+        "text": "Las partes brillantes se convierten en círculos alineados por el centro de la imagen, como cuando el sol entra en un objetivo. Solo se ven si hay algo lo bastante brillante en pantalla."
+      },
+      "tone": {
+        "name": "Mapeo de tonos",
+        "text": "Hasta ahora la imagen podía ser más brillante de lo que una pantalla puede mostrar, y el cielo y las lámparas eran solo manchas blancas. Ahora todo el rango se comprime en los colores de la pantalla y vuelven los detalles."
+      },
+      "finish": {
+        "name": "Toques finales",
+        "text": "La imagen terminada recibe nitidez, bordes de color en los extremos, esquinas más oscuras y grano. Después el fotograma va al monitor y la tarjeta empieza el siguiente."
+      }
     }
   },
   "notFound": {

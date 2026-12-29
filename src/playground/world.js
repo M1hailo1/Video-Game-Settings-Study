@@ -9,10 +9,13 @@ import {
   Matrix4,
   MeshLambertMaterial,
   MeshStandardMaterial,
+  PerspectiveCamera,
   PointLight,
   Quaternion,
+  Sphere,
   Vector3,
   WebGLCubeRenderTarget,
+  WebGLRenderTarget,
 } from 'three'
 import { pine } from '../demos/draw-distance/models.js'
 import {
@@ -74,6 +77,7 @@ function instances(geometry, material, count, shadows) {
   many.castShadow = shadows
   many.receiveShadow = true
   many.frustumCulled = false
+  many.boundingSphere = new Sphere(undefined, 1e4) // for drawShadows
   many.count = 0
   return many
 }
@@ -205,6 +209,11 @@ export function createWorld(occlusion) {
   surroundings.position.set(0, 1.5, -20)
   lake.water.material.uniforms.cubemap.value = surroundings.renderTarget.texture
 
+  const nowhere = new PerspectiveCamera(1, 1, 0.1, 1)
+  nowhere.position.y = 1e7
+  const nothing = new WebGLRenderTarget(1, 1)
+  const plants = [...versions, grass, steam]
+
   const state = { time: TIMES.sunset, draw: 3, eye: new Vector3(1e5, 0, 0), cubemapOld: true }
 
   // each tree goes to the version for its distance, or to none
@@ -223,7 +232,7 @@ export function createWorld(occlusion) {
       const far = Math.hypot(x - eye.x, z - eye.z)
       if (far < GRASS_REACH[state.draw]) putAt(grass, grass.count++, x, y, z, size, angle)
     }
-    for (const plants of [...versions, grass]) plants.instanceMatrix.needsUpdate = true
+    for (const many of [...versions, grass]) many.instanceMatrix.needsUpdate = true
   }
 
   function moveTrain(time) {
@@ -259,6 +268,15 @@ export function createWorld(occlusion) {
     drawMirror: lake.drawMirror,
     resizeMirror: lake.resizeMirror,
     getTime: () => state.time,
+
+    // three.js draws the shadow map in the middle of a render. A camera that sees nothing leaves only
+    // the shadow map, so it can be timed alone
+    drawShadows(gl, scene) {
+      plants.forEach((many) => (many.frustumCulled = true))
+      gl.setRenderTarget(nothing)
+      gl.render(scene, nowhere)
+      plants.forEach((many) => (many.frustumCulled = false))
+    },
 
     update(time, eye) {
       moveTrain(time)
@@ -354,6 +372,7 @@ export function createWorld(occlusion) {
       sun.shadow.map?.dispose()
       lake.water.dispose()
       surroundings.renderTarget.dispose()
+      nothing.dispose()
     },
   }
 }

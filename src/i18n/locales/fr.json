@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Réglages",
+    "frame": "Naissance d'une image",
     "guide": "Guide",
     "playground": "Bac à sable",
     "glossary": "Glossaire",
@@ -14,6 +15,7 @@
       "continue": "Reviens au dernier réglage ouvert.",
       "settings": "{{total}} réglages, chacun avec sa scène 3D et son explication.",
       "playground": "Combine des réglages dans une seule scène et mesure ce que chacun coûte sur ta carte graphique.",
+      "frame": "Parcours une image étape par étape, des ombres au résultat final.",
       "guide": "Ton jeu saccade ? Vois ce qu'il faut baisser en premier.",
       "glossary": "Ce que veulent dire image, shader, mipmap et d'autres mots de la théorie.",
       "quit": "Fermer l'application."
@@ -471,6 +473,76 @@
     "daytimes": {
       "sunset": "Coucher du soleil",
       "night": "Nuit"
+    }
+  },
+  "frame": {
+    "title": "Comment naît une image",
+    "text": "La carte graphique dessine chaque image par étapes, des dizaines de fois par seconde. Parcours-les une par une.",
+    "hint": "Glisse pour tourner · Molette pour zoomer · « Comparer » montre ce qu'une étape a changé",
+    "count": "Étape {{step}} sur {{total}}",
+    "slider": "Étape",
+    "previous": "Retour",
+    "next": "Suivant",
+    "play": "Lecture",
+    "pause": "Pause",
+    "view": "Afficher",
+    "views": {
+      "directions": "Directions",
+      "distance": "Distance"
+    },
+    "times": "Durée de chaque étape",
+    "total": "Image entière",
+    "note": "Mesuré sur ta carte graphique, avec tout activé. Si le navigateur cache ces temps, les tirets restent.",
+    "cameraHint": "Active le survol pour voir le flou de mouvement.",
+    "steps": {
+      "shadows": {
+        "name": "Carte des ombres",
+        "text": "Avant l'image elle-même, la scène est dessinée du point de vue du soleil. Les couleurs ne comptent pas, seulement la distance de chaque point au soleil : plus clair veut dire plus proche. Ce que le soleil ne voit pas d'ici sera à l'ombre."
+      },
+      "surface": {
+        "name": "Formes",
+        "text": "Maintenant de ton point de vue, mais encore sans couleurs. Pour chaque pixel, la carte note vers où la surface est tournée et à quelle distance elle se trouve. Ici, les couleurs sont des directions : vert vers le haut, bleu vers toi. Le ciel et l'eau sont ignorés. Plusieurs étapes suivantes utilisent ces données."
+      },
+      "mirror": {
+        "name": "Reflet dans le lac",
+        "text": "Toute la scène est dessinée une fois de plus, cette fois par une caméra placée sous l'eau, comme dans un miroir. Ce qui est sous l'eau est coupé, donc noir. Ces reflets sont donc beaux, mais chers. L'image est ensuite posée sur la surface du lac."
+      },
+      "occlusion": {
+        "name": "Ombres dans les coins",
+        "text": "À partir des formes enregistrées, la carte estime où la lumière arrive mal : dans les coins, sous le toit, entre les planches. Le blanc reste tel quel, les zones sombres seront un peu assombries."
+      },
+      "light": {
+        "name": "Couleurs et lumière",
+        "text": "C'est ici que tout se rejoint. Les triangles reçoivent leurs textures et la lumière est calculée pour chaque pixel, avec la carte des ombres, le reflet et les ombres dans les coins. Les bords sont lissés ici aussi. On dirait déjà un jeu, mais plat, comme sans air."
+      },
+      "fog": {
+        "name": "Brouillard",
+        "text": "Pour chaque pixel, la carte traverse l'air de la caméra jusqu'à la surface et demande en chemin si le soleil atteint cet endroit. C'est ce qui crée les rayons entre les arbres et estompe le lointain."
+      },
+      "focus": {
+        "name": "Profondeur de champ",
+        "text": "La distance de chaque pixel est comparée à celle de la mise au point. Plus l'écart est grand, plus le pixel est flou, comme à travers un vrai objectif."
+      },
+      "motion": {
+        "name": "Flou de mouvement",
+        "text": "Pour chaque pixel, la carte calcule de combien il a bougé depuis l'image précédente et l'étale dans cette direction. Quand la caméra est immobile, cela ne touche que ce qui bouge, comme le train."
+      },
+      "bloom": {
+        "name": "Bloom",
+        "text": "Les parties les plus claires sont extraites de l'image, floutées à plusieurs tailles et ajoutées par-dessus. Les lampes et le soleil semblent alors briller."
+      },
+      "flare": {
+        "name": "Reflets d'objectif",
+        "text": "Les parties claires deviennent des cercles alignés à travers le centre de l'image, comme quand le soleil entre dans un objectif. On ne les voit que si quelque chose d'assez clair est dans le cadre."
+      },
+      "tone": {
+        "name": "Mappage tonal",
+        "text": "Jusqu'ici, l'image pouvait être plus claire que ce qu'un écran sait montrer, et le ciel et les lampes n'étaient que des taches blanches. Toute la plage est maintenant comprimée dans les couleurs de l'écran, et les détails reviennent."
+      },
+      "finish": {
+        "name": "Touches finales",
+        "text": "L'image terminée reçoit encore de la netteté, des franges de couleur sur les bords, des coins plus sombres et du grain. Elle part ensuite vers l'écran, et la carte commence la suivante."
+      }
     }
   },
   "notFound": {

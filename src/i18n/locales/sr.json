@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Podešavanja",
+    "frame": "Kako nastaje slika",
     "guide": "Vodič",
     "playground": "Poligon",
     "glossary": "Rečnik",
@@ -14,6 +15,7 @@
       "continue": "Vrati se na podešavanje koje je poslednje bilo otvoreno.",
       "settings": "{{total}} podešavanja, svako sa svojom 3D scenom i objašnjenjem.",
       "playground": "Spoji podešavanja u jednoj sceni i izmeri koliko koje troši na tvojoj grafičkoj.",
+      "frame": "Prođi kroz jedan frejm korak po korak, od senki do gotove slike.",
       "guide": "Igra ti seče? Pogledaj šta prvo da smanjiš.",
       "glossary": "Šta znače frejm, šejder, mipmapa i druge reči iz teorije.",
       "quit": "Zatvori aplikaciju."
@@ -472,6 +474,76 @@
     "daytimes": {
       "sunset": "Zalazak",
       "night": "Noć"
+    }
+  },
+  "frame": {
+    "title": "Kako nastaje slika",
+    "text": "Grafička svaki frejm crta u koracima, desetinama puta u sekundi. Prođi kroz njih jedan po jedan.",
+    "hint": "Prevuci za rotaciju · Točkić za zum · „Uporedi” prikazuje šta je korak promenio",
+    "count": "Korak {{step}} od {{total}}",
+    "slider": "Korak",
+    "previous": "Nazad",
+    "next": "Dalje",
+    "play": "Pusti",
+    "pause": "Pauza",
+    "view": "Prikaži",
+    "views": {
+      "directions": "Pravce",
+      "distance": "Udaljenost"
+    },
+    "times": "Koliko traje koji korak",
+    "total": "Ceo frejm",
+    "note": "Izmereno na tvojoj grafičkoj, dok je sve uključeno. Ako pregledač krije ta vremena, ostaju crtice.",
+    "cameraHint": "Uključi let da vidiš zamućenje pokreta.",
+    "steps": {
+      "shadows": {
+        "name": "Mapa senki",
+        "text": "Pre same slike, scena se crta iz ugla sunca. Boje nisu važne, pamti se samo koliko je svaka tačka daleko od sunca: svetlije je bliže. Ono što sunce odavde ne vidi biće u senci."
+      },
+      "surface": {
+        "name": "Oblici",
+        "text": "Sada iz tvog ugla, ali još bez boja. Za svaki piksel se zapisuje na koju stranu je površina okrenuta i koliko je daleko. Boje ovde znače pravce: zeleno gleda nagore, a plavo ka tebi. Nebo i voda se preskaču. Ove podatke koristi više narednih koraka."
+      },
+      "mirror": {
+        "name": "Odraz u jezeru",
+        "text": "Cela scena se crta još jednom, ovog puta kamerom postavljenom ispod vode, kao u ogledalu. Ono što je pod vodom se odseca, pa je tamo crno. Zato su ovakvi odrazi lepi, ali skupi. Slika se kasnije lepi na površinu jezera."
+      },
+      "occlusion": {
+        "name": "Senke u uglovima",
+        "text": "Iz zapisanih oblika se procenjuje gde svetlo teško dopire: u uglovima, ispod krova, između dasaka. Belo ostaje kako jeste, a tamno će biti malo zatamnjeno."
+      },
+      "light": {
+        "name": "Boje i svetlo",
+        "text": "Ovde se sve spaja. Trouglovi dobijaju teksture, a za svaki piksel se računa svetlo, uz pomoć mape senki, odraza i senki u uglovima. Ovde se glade i ivice. Slika već liči na igru, ali je ravna i bez vazduha."
+      },
+      "fog": {
+        "name": "Magla",
+        "text": "Za svaki piksel se ide kroz vazduh od kamere do površine i usput pita da li sunce obasjava to mesto. Tako nastaju zraci između drveća, a daljina bledi."
+      },
+      "focus": {
+        "name": "Dubinska oštrina",
+        "text": "Udaljenost svakog piksela se poredi sa daljinom na koju je kamera izoštrena. Što je razlika veća, piksel se više zamuti, kao kroz pravi objektiv."
+      },
+      "motion": {
+        "name": "Zamućenje pokreta",
+        "text": "Za svaki piksel se računa koliko se pomerio od prošlog frejma, pa se razmaže u tom pravcu. Dok kamera stoji, to važi samo za ono što se kreće, na primer voz."
+      },
+      "bloom": {
+        "name": "Bloom",
+        "text": "Iz slike se izdvoje najsvetliji delovi, zamute se u nekoliko veličina i dodaju nazad preko slike. Zato lampe i sunce deluju kao da sijaju."
+      },
+      "flare": {
+        "name": "Odsjaj sočiva",
+        "text": "Od svetlih delova se prave krugovi poređani kroz sredinu slike, kao kad sunce uđe u objektiv. Vidi se samo kad je nešto dovoljno svetlo u kadru."
+      },
+      "tone": {
+        "name": "Prevođenje boja",
+        "text": "Do sada je slika mogla da bude svetlija nego što ekran može da prikaže, pa su nebo i lampe bili samo bela mrlja. Sada se ceo raspon sabija u boje ekrana i detalji se vraćaju."
+      },
+      "finish": {
+        "name": "Završna obrada",
+        "text": "Na gotovu sliku idu još izoštravanje, razdvajanje boja na ivicama, tamniji uglovi i zrno. Posle ovoga frejm ide na monitor, a grafička počinje sledeći."
+      }
     }
   },
   "notFound": {

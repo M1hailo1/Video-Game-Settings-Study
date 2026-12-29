@@ -6,6 +6,7 @@ import LanguageSwitch from '../LanguageSwitch.jsx'
 import ThemeToggle from '../ThemeToggle.jsx'
 import {
   ChevronIcon,
+  FrameIcon,
   GlossaryIcon,
   GuideIcon,
   PlaygroundIcon,
@@ -99,6 +100,15 @@ function Rail({ onSearch }) {
         >
           <GuideIcon />
           <span className={styles.label}>{t('nav.guide')}</span>
+        </NavLink>
+        <NavLink
+          to="/frame"
+          className={({ isActive }) => itemClass(isActive)}
+          title={tip(t('nav.frame'))}
+          onClick={close}
+        >
+          <FrameIcon />
+          <span className={styles.label}>{t('nav.frame')}</span>
         </NavLink>
         <NavLink
           to="/glossary"

@@ -23,7 +23,14 @@ import { fragmentShader as sharpenShader } from '../demos/sharpening/shader.js'
 import { spatialShader } from '../demos/upscaling/shaders.js'
 import { fragmentShader as vignetteShader } from '../demos/vignette/shader.js'
 import * as fog from '../demos/volumetrics/shaders.js'
-import { copyShader, marchShader, plainFogShader, vertexShader } from './shaders.js'
+import {
+  copyShader,
+  inspectShader,
+  marchShader,
+  plainFogShader,
+  shadowMapShader,
+  vertexShader,
+} from './shaders.js'
 import { REFLECTIONS } from './water.js'
 
 export const RESOLUTIONS = [0.25, 0.5, 0.75, 1]
@@ -38,6 +45,14 @@ const BLOOM = [null, { strength: 0.22, radius: 0.35 }, { strength: 0.42, radius:
 const BLUR_SAMPLES = [0, 8, 24]
 const LENSES = [0, 0.07, 0.13]
 const MAX_BLUR = 22 // css pixels
+
+const HDR = 0
+const FINISHED = 1
+const DIRECTIONS = 2
+const DISTANCE = 3
+const CORNERS = 4
+
+const justDo = (name, work) => work()
 
 const quad = (fragmentShader) =>
   new FullScreenQuad(
@@ -85,6 +100,7 @@ export function createPipeline(gl, world, shared) {
   const rawOcclusion = hdr()
   const toned = flat()
   const screens = [flat(), flat()]
+  const shown = flat()
 
   const quads = {
     occlusion: quadOf(occlusion.occlusionShader),
@@ -104,6 +120,8 @@ export function createPipeline(gl, world, shared) {
     flareBlur: quad(flares.blurShader),
     flareMix: quad(flares.mixShader),
     copy: quad(copyShader),
+    inspect: quad(inspectShader),
+    shadowMap: quad(shadowMapShader),
     upscale: quad(spatialShader),
     sharpen: quad(sharpenShader),
     aberration: quad(aberrationShader),
@@ -140,7 +158,7 @@ export function createPipeline(gl, world, shared) {
     part(quarters, 4)
     part(mist, FOG_QUALITY[profile.volumetrics]?.scale ?? 4)
     part([rawOcclusion], 2)
-    screens.forEach((target) => target.setSize(width, height))
+    ;[...screens, shown].forEach((target) => target.setSize(width, height))
     bloom.setSize(w, h)
     motion.resize(blur, w, h, profile['motion-blur'] === 1 ? 0.5 : 0.9)
     world.resizeMirror(w, h)
@@ -175,7 +193,7 @@ export function createPipeline(gl, world, shared) {
     })
   }
 
-  function drawScene(scene, camera, profile) {
+  function drawScene(scene, camera, profile, { measure, inspect }) {
     const mode = profile.reflections
     const level = profile['ambient-occlusion']
     const needsSurface =
@@ -187,20 +205,27 @@ export function createPipeline(gl, world, shared) {
     const { uniforms } = water.material
 
     if (needsSurface) {
-      water.visible = sky.visible = false
-      scene.overrideMaterial = normals
-      gl.setRenderTarget(surface)
-      gl.render(scene, camera)
-      scene.overrideMaterial = null
-      water.visible = sky.visible = true
+      measure('surface', () => {
+        water.visible = sky.visible = false
+        scene.overrideMaterial = normals
+        gl.setRenderTarget(surface)
+        gl.render(scene, camera)
+        scene.overrideMaterial = null
+        water.visible = sky.visible = true
+      })
+      inspect('surface', surface.texture, DIRECTIONS)
     }
     if (mode === REFLECTIONS.cubemap || mode === REFLECTIONS.screen) {
       world.photographSurroundings(gl, scene)
     }
-    if (mode === REFLECTIONS.mirror) world.drawMirror(gl, scene, camera)
+    if (mode === REFLECTIONS.mirror) {
+      measure('mirror', () => world.drawMirror(gl, scene, camera))
+      inspect('mirror', water.getRenderTarget().texture, HDR)
+    }
 
     if (level > 0) {
-      drawOcclusion(camera, level)
+      measure('occlusion', () => drawOcclusion(camera, level))
+      inspect('occlusion', drawn.occlusion.texture, CORNERS)
       shared.tOcclusion.value = drawn.occlusion.texture
     }
     uniforms.mode.value = mode === REFLECTIONS.screen && !hasHistory ? REFLECTIONS.cubemap : mode
@@ -209,8 +234,11 @@ export function createPipeline(gl, world, shared) {
     uniforms.project.value.copy(camera.projectionMatrix)
     uniforms.unproject.value.copy(camera.projectionMatrixInverse)
     uniforms.previousViewProjection.value.copy(previousView)
-    gl.setRenderTarget(color)
-    gl.render(scene, camera)
+    measure('light', () => {
+      gl.setRenderTarget(color)
+      gl.render(scene, camera)
+    })
+    inspect('light', color.texture, HDR)
     shared.tOcclusion.value = white
 
     hasHistory = mode === REFLECTIONS.screen
@@ -365,39 +393,61 @@ export function createPipeline(gl, world, shared) {
     })
   }
 
-  function render(scene, camera, profile, { time, focus }) {
+  // show is the step whose result goes on the screen instead of the finished picture, view a second
+  // way to look at it. measure(name, work) can time each step, see createFrameTimer
+  function render(scene, camera, profile, { time, focus, show, view, measure = justDo }) {
+    const inspect = (step, texture, kind) => {
+      if (step !== show) return
+      draw(gl, quads.inspect, shown, {
+        image: texture,
+        kind: kind === DIRECTIONS && view === 'distance' ? DISTANCE : kind,
+        tDepth: surface.depthTexture,
+        unproject: camera.projectionMatrixInverse,
+      })
+    }
     gl.toneMappingExposure = EXPOSURES[profile.brightness]
     // once per frame is enough, the scene itself is drawn several times
     gl.shadowMap.autoUpdate = false
     gl.shadowMap.needsUpdate = true
-    drawScene(scene, camera, profile)
+    if (show) {
+      measure('shadows', () => world.drawShadows(gl, scene))
+      const map = world.sun.shadow.map?.depthTexture
+      if (show === 'shadows' && map) {
+        draw(gl, quads.shadowMap, shown, { map, aspect: size.full.x / size.full.y })
+      }
+    }
+    drawScene(scene, camera, profile, { measure, inspect })
 
     let [picture, next] = [color, drawn.spare]
-    const step = (work, level) => {
+    const step = (name, work, level) => {
       if (!level) return
-      work(picture, next)
+      measure(name, () => work(picture, next))
       ;[picture, next] = [next, picture === color ? drawn.other : picture]
+      inspect(name, picture.texture, HDR)
     }
     const levels = {
       fog: profile.volumetrics,
       focus: profile['depth-of-field'],
       blur: profile['motion-blur'],
     }
-    step((from, to) => drawFog(from, to, camera, levels.fog, time), levels.fog)
-    step((from, to) => drawFocus(from, to, camera, levels.focus, focus), levels.focus)
-    step((from, to) => drawMotion(from, to, scene, camera, levels.blur), levels.blur)
+    step('fog', (from, to) => drawFog(from, to, camera, levels.fog, time), levels.fog)
+    step('focus', (from, to) => drawFocus(from, to, camera, levels.focus, focus), levels.focus)
+    step('motion', (from, to) => drawMotion(from, to, scene, camera, levels.blur), levels.blur)
     hadBlur = levels.blur > 0
     if (profile.bloom) {
       // the glow is added on top, and a multisampled target can't be drawn over
       if (picture === color) {
-        step((from, to) => draw(gl, quads.copy, to, { image: from.texture }), 1)
+        step('copy', (from, to) => draw(gl, quads.copy, to, { image: from.texture }), 1)
       }
       Object.assign(bloom, BLOOM[profile.bloom])
-      bloom.render(gl, null, picture, 0, false)
+      measure('bloom', () => bloom.render(gl, null, picture, 0, false))
+      inspect('bloom', picture.texture, HDR)
     }
-    step(drawFlare, profile['lens-flare'])
-    output.render(gl, toned, picture)
-    drawScreen(profile, time)
+    step('flare', drawFlare, profile['lens-flare'])
+    measure('tone', () => output.render(gl, toned, picture))
+    inspect('tone', toned.texture, FINISHED)
+    measure('finish', () => drawScreen(profile, time))
+    if (show && show !== 'finish') draw(gl, quads.copy, null, { image: shown.texture })
   }
 
   return {
@@ -412,6 +462,7 @@ export function createPipeline(gl, world, shared) {
         ...screens,
         rawOcclusion,
         toned,
+        shown,
       ]
       targets.forEach((target) => target.dispose())
       surface.depthTexture.dispose()

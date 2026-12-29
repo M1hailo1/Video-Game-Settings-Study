@@ -20,6 +20,41 @@ uniform sampler2D image;
 varying vec2 vUv;
 void main() { gl_FragColor = vec4(texture2D(image, vUv).rgb, 1.0); }`
 
+// makes the things a frame is built from visible: 0 colors before tone mapping, 1 finished colors,
+// 2 directions, 3 distance, 4 corner shadows
+export const inspectShader = /* glsl */ `
+${distanceTools}
+uniform sampler2D image;
+uniform int kind;
+varying vec2 vUv;
+void main() {
+  vec3 color = texture2D(image, vUv).rgb;
+  if (kind == 0) color = sRGBTransferOETF(vec4(clamp(color, 0.0, 1.0), 1.0)).rgb;
+  if (kind == 3) color = vec3(exp(-length(viewPosition(vUv)) / 32.0));
+  // nothing was calculated for the sky
+  if (kind == 4) color = textureLod(tDepth, vUv, 0.0).x == 1.0 ? vec3(1.0) : color.rrr;
+  gl_FragColor = vec4(color, 1.0);
+}`
+
+// a shadow map only answers "is this point closer than what you saw?", so the distance is guessed
+// by halving, like in the game of higher or lower
+export const shadowMapShader = /* glsl */ `
+uniform sampler2DShadow map;
+uniform float aspect;
+varying vec2 vUv;
+void main() {
+  vec2 spot = (vUv - 0.5) * vec2(max(aspect, 1.0), max(1.0 / aspect, 1.0)) + 0.5;
+  float near = 0.0;
+  float far = 1.0;
+  for (int i = 0; i < 9; i++) {
+    float middle = (near + far) * 0.5;
+    if (texture(map, vec3(spot, middle)) > 0.5) near = middle;
+    else far = middle;
+  }
+  bool outside = any(lessThan(spot, vec2(0.0))) || any(greaterThan(spot, vec2(1.0)));
+  gl_FragColor = vec4(vec3(outside ? 0.03 : 1.0 - smoothstep(0.05, 0.8, near)), 1.0);
+}`
+
 // the same thickness everywhere, so it only depends on how far something is
 export const plainFogShader = /* glsl */ `
 ${distanceTools}

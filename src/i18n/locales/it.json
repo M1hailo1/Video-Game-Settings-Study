@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Impostazioni",
+    "frame": "Come nasce l'immagine",
     "guide": "Guida",
     "playground": "Area di prova",
     "glossary": "Glossario",
@@ -14,6 +15,7 @@
       "continue": "Torna all'ultima impostazione che hai aperto.",
       "settings": "{{total}} impostazioni, ognuna con la sua scena 3D e la spiegazione.",
       "playground": "Combina le impostazioni in un'unica scena e misura quanto costa ognuna sulla tua scheda video.",
+      "frame": "Percorri un fotogramma passo dopo passo, dalle ombre all'immagine finita.",
       "guide": "Il gioco va a scatti? Guarda cosa abbassare per primo.",
       "glossary": "Cosa significano fotogramma, shader, mipmap e altre parole della teoria.",
       "quit": "Chiudi l'app."
@@ -471,6 +473,76 @@
     "daytimes": {
       "sunset": "Tramonto",
       "night": "Notte"
+    }
+  },
+  "frame": {
+    "title": "Come nasce un fotogramma",
+    "text": "La scheda grafica disegna ogni fotogramma a passi, decine di volte al secondo. Percorrili uno alla volta.",
+    "hint": "Trascina per ruotare · Rotellina per lo zoom · «Confronta» mostra che cosa ha cambiato un passo",
+    "count": "Passo {{step}} di {{total}}",
+    "slider": "Passo",
+    "previous": "Indietro",
+    "next": "Avanti",
+    "play": "Riproduci",
+    "pause": "Pausa",
+    "view": "Mostra",
+    "views": {
+      "directions": "Direzioni",
+      "distance": "Distanza"
+    },
+    "times": "Quanto dura ogni passo",
+    "total": "Fotogramma intero",
+    "note": "Misurato sulla tua scheda grafica, con tutto attivo. Se il browser nasconde questi tempi, restano i trattini.",
+    "cameraHint": "Attiva il volo per vedere la sfocatura di movimento.",
+    "steps": {
+      "shadows": {
+        "name": "Mappa delle ombre",
+        "text": "Prima dell'immagine vera e propria, la scena viene disegnata dal punto di vista del sole. I colori non contano, solo quanto ogni punto è lontano dal sole: più chiaro è più vicino. Ciò che il sole non vede da qui sarà in ombra."
+      },
+      "surface": {
+        "name": "Forme",
+        "text": "Ora dal tuo punto di vista, ma ancora senza colori. Per ogni pixel si annota dove è rivolta la superficie e quanto è lontana. Qui i colori sono direzioni: verde verso l'alto, blu verso di te. Cielo e acqua vengono saltati. Diversi passi successivi usano questi dati."
+      },
+      "mirror": {
+        "name": "Riflesso nel lago",
+        "text": "Tutta la scena viene disegnata ancora una volta, stavolta da una telecamera messa sott'acqua, come in uno specchio. Ciò che sta sott'acqua viene tagliato ed è nero. Per questo riflessi così sono belli ma costosi. L'immagine viene poi messa sulla superficie del lago."
+      },
+      "occlusion": {
+        "name": "Ombre negli angoli",
+        "text": "Dalle forme salvate si stima dove la luce arriva a fatica: negli angoli, sotto il tetto, tra le assi. Il bianco resta com'è, le zone scure verranno un po' attenuate."
+      },
+      "light": {
+        "name": "Colori e luce",
+        "text": "Qui si unisce tutto. I triangoli ricevono le texture e per ogni pixel si calcola la luce, con la mappa delle ombre, il riflesso e le ombre negli angoli. Qui si smussano anche i bordi. Sembra già un gioco, ma piatto, come senza aria."
+      },
+      "fog": {
+        "name": "Nebbia",
+        "text": "Per ogni pixel la scheda attraversa l'aria dalla telecamera alla superficie e chiede lungo la strada se il sole arriva in quel punto. Così nascono i raggi tra gli alberi, e le cose lontane sbiadiscono."
+      },
+      "focus": {
+        "name": "Profondità di campo",
+        "text": "La distanza di ogni pixel viene confrontata con quella a cui la telecamera mette a fuoco. Più la differenza è grande, più il pixel è sfocato, come con un vero obiettivo."
+      },
+      "motion": {
+        "name": "Sfocatura di movimento",
+        "text": "Per ogni pixel si calcola di quanto si è spostato dall'ultimo fotogramma e lo si sfuma in quella direzione. Con la telecamera ferma riguarda solo ciò che si muove, come il treno."
+      },
+      "bloom": {
+        "name": "Bloom",
+        "text": "Le parti più luminose vengono estratte dall'immagine, sfocate in varie dimensioni e aggiunte sopra. Per questo le lampade e il sole sembrano brillare."
+      },
+      "flare": {
+        "name": "Riflessi dell'obiettivo",
+        "text": "Le parti luminose diventano cerchi allineati attraverso il centro dell'immagine, come quando il sole entra in un obiettivo. Si vedono solo se c'è qualcosa di abbastanza luminoso."
+      },
+      "tone": {
+        "name": "Mappatura dei toni",
+        "text": "Finora l'immagine poteva essere più luminosa di quanto uno schermo possa mostrare, e cielo e lampade erano solo macchie bianche. Ora tutta la gamma viene compressa nei colori dello schermo e i dettagli ritornano."
+      },
+      "finish": {
+        "name": "Ultimi ritocchi",
+        "text": "L'immagine finita riceve nitidezza, frange di colore ai bordi, angoli più scuri e grana. Poi il fotogramma va al monitor e la scheda comincia il successivo."
+      }
     }
   },
   "notFound": {

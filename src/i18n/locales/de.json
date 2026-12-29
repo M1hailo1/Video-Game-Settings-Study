@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Einstellungen",
+    "frame": "So entsteht ein Bild",
     "guide": "Ratgeber",
     "playground": "Spielwiese",
     "glossary": "Glossar",
@@ -14,6 +15,7 @@
       "continue": "Zurück zur Einstellung, die du zuletzt geöffnet hast.",
       "settings": "{{total}} Einstellungen, jede mit eigener 3D-Szene und Erklärung.",
       "playground": "Kombiniere Einstellungen in einer Szene und miss, was jede auf deiner Grafikkarte kostet.",
+      "frame": "Geh einen Frame Schritt für Schritt durch, von den Schatten bis zum fertigen Bild.",
       "guide": "Dein Spiel ruckelt? Sieh nach, was du zuerst senken solltest.",
       "glossary": "Was Frame, Shader, Mipmap und andere Wörter aus der Theorie bedeuten.",
       "quit": "Die App schließen."
@@ -471,6 +473,76 @@
     "daytimes": {
       "sunset": "Abend",
       "night": "Nacht"
+    }
+  },
+  "frame": {
+    "title": "So entsteht ein Bild",
+    "text": "Die Grafikkarte zeichnet jeden Frame in Schritten, dutzende Male pro Sekunde. Geh sie einzeln durch.",
+    "hint": "Ziehen zum Drehen · Mausrad zum Zoomen · „Vergleichen“ zeigt, was ein Schritt verändert hat",
+    "count": "Schritt {{step}} von {{total}}",
+    "slider": "Schritt",
+    "previous": "Zurück",
+    "next": "Weiter",
+    "play": "Abspielen",
+    "pause": "Pause",
+    "view": "Anzeigen",
+    "views": {
+      "directions": "Richtungen",
+      "distance": "Entfernung"
+    },
+    "times": "Wie lange jeder Schritt dauert",
+    "total": "Ganzer Frame",
+    "note": "Gemessen auf deiner Grafikkarte, während alles eingeschaltet ist. Wenn der Browser diese Zeiten verbirgt, bleiben die Striche stehen.",
+    "cameraHint": "Schalte den Flug ein, um Bewegungsunschärfe zu sehen.",
+    "steps": {
+      "shadows": {
+        "name": "Schattenkarte",
+        "text": "Vor dem eigentlichen Bild wird die Szene aus der Sicht der Sonne gezeichnet. Farben sind egal, es zählt nur, wie weit jeder Punkt von der Sonne entfernt ist: heller ist näher. Was die Sonne von hier nicht sieht, liegt später im Schatten."
+      },
+      "surface": {
+        "name": "Formen",
+        "text": "Jetzt aus deiner Sicht, aber noch ohne Farben. Für jeden Pixel wird notiert, wohin die Fläche zeigt und wie weit sie weg ist. Farben stehen hier für Richtungen: Grün zeigt nach oben, Blau zu dir. Himmel und Wasser werden ausgelassen. Mehrere spätere Schritte nutzen diese Daten."
+      },
+      "mirror": {
+        "name": "Spiegelung im See",
+        "text": "Die ganze Szene wird noch einmal gezeichnet, diesmal von einer Kamera unter dem Wasser, wie in einem Spiegel. Was unter Wasser liegt, wird abgeschnitten und bleibt schwarz. Darum sind solche Spiegelungen schön, aber teuer. Das Bild kommt später auf die Oberfläche des Sees."
+      },
+      "occlusion": {
+        "name": "Schatten in Ecken",
+        "text": "Aus den gespeicherten Formen wird geschätzt, wo Licht schlecht hinkommt: in Ecken, unter dem Dach, zwischen Brettern. Weiß bleibt, wie es ist, dunkle Stellen werden etwas abgedunkelt."
+      },
+      "light": {
+        "name": "Farben und Licht",
+        "text": "Hier kommt alles zusammen. Dreiecke bekommen ihre Texturen, und für jeden Pixel wird das Licht berechnet, mit Schattenkarte, Spiegelung und Schatten in Ecken. Auch Kanten werden hier geglättet. Es sieht schon nach Spiel aus, aber flach, als gäbe es keine Luft."
+      },
+      "fog": {
+        "name": "Nebel",
+        "text": "Für jeden Pixel geht die Karte durch die Luft von der Kamera bis zur Fläche und fragt unterwegs, ob die Sonne diese Stelle erreicht. So entstehen die Strahlen zwischen den Bäumen, und die Ferne verblasst."
+      },
+      "focus": {
+        "name": "Tiefenunschärfe",
+        "text": "Die Entfernung jedes Pixels wird mit der Entfernung verglichen, auf die die Kamera scharfstellt. Je größer der Unterschied, desto unschärfer wird der Pixel, wie bei einem echten Objektiv."
+      },
+      "motion": {
+        "name": "Bewegungsunschärfe",
+        "text": "Für jeden Pixel wird berechnet, wie weit er sich seit dem letzten Frame bewegt hat, und er wird in diese Richtung verwischt. Steht die Kamera still, betrifft das nur, was sich bewegt, etwa den Zug."
+      },
+      "bloom": {
+        "name": "Bloom",
+        "text": "Die hellsten Teile werden aus dem Bild geholt, in mehreren Größen weichgezeichnet und wieder darübergelegt. Dadurch scheinen Lampen und Sonne zu leuchten."
+      },
+      "flare": {
+        "name": "Lens Flare",
+        "text": "Aus hellen Stellen werden Kreise, aufgereiht durch die Bildmitte, wie wenn die Sonne in ein Objektiv scheint. Man sieht sie nur, wenn etwas hell genug im Bild ist."
+      },
+      "tone": {
+        "name": "Tonemapping",
+        "text": "Bisher durfte das Bild heller sein, als ein Bildschirm zeigen kann, deshalb waren Himmel und Lampen nur weiße Flecken. Jetzt wird der ganze Umfang in die Farben des Bildschirms gedrückt, und die Details kommen zurück."
+      },
+      "finish": {
+        "name": "Letzter Schliff",
+        "text": "Das fertige Bild bekommt noch Schärfe, Farbsäume an den Rändern, dunklere Ecken und Filmkorn. Danach geht der Frame an den Monitor, und die Karte beginnt mit dem nächsten."
+      }
     }
   },
   "notFound": {

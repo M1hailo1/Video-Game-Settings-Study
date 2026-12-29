@@ -17,7 +17,8 @@ const LONGEST_STEP = 0.1
 
 // takes over rendering of its canvas. clockRef holds the time in the scene and the distance in focus:
 // the main canvas changes them, the other side of the comparison only reads them. fov comes separately because both sides need
-// the same one to line up
+// the same one to line up. show and view look inside the frame, see render in pipeline.js. pixels is the
+// size to draw at instead of the size of the canvas
 function PlaygroundScene({
   profile,
   fov,
@@ -27,6 +28,9 @@ function PlaygroundScene({
   flying,
   flight = flyCamera,
   paused = false,
+  show,
+  view,
+  pixels,
   statsRef,
   timerRef,
 }) {
@@ -71,9 +75,10 @@ function PlaygroundScene({
   useEffect(() => world.setDrawDistance(reach), [world, reach])
 
   useEffect(() => {
-    const [width, height] = [size.width, size.height].map((side) => Math.round(side * dpr))
+    const [width, height] =
+      pixels ?? [size.width, size.height].map((side) => Math.round(side * dpr))
     drawnSize.current = pipeline.resize(width, height, dpr, profile)
-  }, [pipeline, size, dpr, profile])
+  }, [pipeline, size, dpr, profile, pixels])
 
   useFrame(({ gl, camera, controls }, delta) => {
     const limit = FRAME_TIMES[profile['frame-rate-limit']]
@@ -100,13 +105,17 @@ function PlaygroundScene({
     world.update(time, camera.position)
     gl.info.autoReset = false
     gl.info.reset()
-    timer.measure('frame', () => pipeline.render(scene, camera, profile, clock))
+    if (show) {
+      const measure = driver ? timer.measure : undefined
+      pipeline.render(scene, camera, profile, { ...clock, show, view, measure })
+    } else timer.measure('frame', () => pipeline.render(scene, camera, profile, clock))
 
     for (let i = 0; i < timer.extra; i++) pipeline.render(scene, camera, profile, clock)
 
     sinceStats.current += delta
     if (!statsRef?.current || sinceStats.current < 0.5) return
     sinceStats.current = 0
+    if (show) return statsRef.current.steps?.(timer)
     const { width, height } = drawnSize.current
     const work = timer.value('frame')
     statsRef.current.size.textContent = `${width} × ${height}`

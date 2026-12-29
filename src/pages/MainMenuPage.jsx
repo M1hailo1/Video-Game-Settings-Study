@@ -28,6 +28,7 @@ function MainMenuPage() {
     },
     { id: 'settings', to: '/settings', label: t('nav.settings') },
     { id: 'playground', to: '/playground', label: t('nav.playground') },
+    { id: 'frame', to: '/frame', label: t('nav.frame') },
     { id: 'guide', to: '/guide', label: t('nav.guide') },
     { id: 'glossary', to: '/glossary', label: t('nav.glossary') },
     IS_DESKTOP && { id: 'quit', label: t('mainMenu.quit'), run: () => window.close() },

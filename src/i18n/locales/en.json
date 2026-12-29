@@ -1,6 +1,7 @@
 {
   "nav": {
     "settings": "Settings",
+    "frame": "How a frame is made",
     "guide": "Guide",
     "playground": "Playground",
     "glossary": "Glossary",
@@ -14,6 +15,7 @@
       "continue": "Go back to the setting you opened last.",
       "settings": "{{total}} settings, each with its own 3D scene and explanation.",
       "playground": "Combine settings in one scene and measure what each one costs on your graphics card.",
+      "frame": "Walk through one frame step by step, from the shadows to the finished picture.",
       "guide": "Is your game stuttering? See what to lower first.",
       "glossary": "What frame, shader, mipmap and other words from the theory mean.",
       "quit": "Close the app."
@@ -471,6 +473,76 @@
     "daytimes": {
       "sunset": "Sunset",
       "night": "Night"
+    }
+  },
+  "frame": {
+    "title": "How a frame is made",
+    "text": "The graphics card draws every frame in steps, dozens of times per second. Walk through them one by one.",
+    "hint": "Drag to rotate · Scroll to zoom · “Compare” shows what a step changed",
+    "count": "Step {{step}} of {{total}}",
+    "slider": "Step",
+    "previous": "Back",
+    "next": "Next",
+    "play": "Play",
+    "pause": "Pause",
+    "view": "Show",
+    "views": {
+      "directions": "Directions",
+      "distance": "Distance"
+    },
+    "times": "How long each step takes",
+    "total": "Whole frame",
+    "note": "Measured on your graphics card with everything turned on. If the browser hides these times, the dashes stay.",
+    "cameraHint": "Turn on the flight to see motion blur.",
+    "steps": {
+      "shadows": {
+        "name": "Shadow map",
+        "text": "Before the picture itself, the scene is drawn from the sun's point of view. Colors don't matter, only how far each point is from the sun: brighter is closer. Whatever the sun can't see from here will be in shadow."
+      },
+      "surface": {
+        "name": "Shapes",
+        "text": "Now from your point of view, but still without colors. For every pixel, the card notes which way the surface faces and how far away it is. Colors here mean directions: green faces up, blue faces you. The sky and water are skipped. Several later steps use this data."
+      },
+      "mirror": {
+        "name": "Reflection in the lake",
+        "text": "The whole scene is drawn once more, this time by a camera placed under the water, like in a mirror. Anything underwater is cut off, so it's black. That makes these reflections beautiful but expensive. The picture is later put on the surface of the lake."
+      },
+      "occlusion": {
+        "name": "Shading in corners",
+        "text": "From the saved shapes, the card estimates where light has trouble reaching: in corners, under the roof, between planks. White stays as it is, dark spots will be dimmed a little."
+      },
+      "light": {
+        "name": "Colors and light",
+        "text": "This is where it all comes together. Triangles get their textures, and light is calculated for every pixel, using the shadow map, the reflection and the shading in corners. Edges are smoothed here too. It already looks like a game, but flat, as if there were no air."
+      },
+      "fog": {
+        "name": "Fog",
+        "text": "For every pixel, the card walks through the air from the camera to the surface and keeps asking whether the sun reaches that spot. That creates the beams between the trees, and distant things fade."
+      },
+      "focus": {
+        "name": "Depth of field",
+        "text": "The distance of each pixel is compared with the distance the camera is focused on. The bigger the difference, the more the pixel is blurred, like through a real lens."
+      },
+      "motion": {
+        "name": "Motion blur",
+        "text": "For every pixel, the card works out how far it moved since the last frame and smears it in that direction. While the camera stands still, that only affects things that move, like the train."
+      },
+      "bloom": {
+        "name": "Bloom",
+        "text": "The brightest parts are picked out of the picture, blurred at several sizes and added back on top. That makes lamps and the sun look like they glow."
+      },
+      "flare": {
+        "name": "Lens flare",
+        "text": "Bright parts are turned into circles lined up through the center of the picture, like when the sun shines into a camera lens. You only see it when something bright enough is in view."
+      },
+      "tone": {
+        "name": "Tone mapping",
+        "text": "Until now the picture could be brighter than a screen can show, so the sky and lamps were just white blobs. Now the whole range is squeezed into the colors of the screen and the detail comes back."
+      },
+      "finish": {
+        "name": "Finishing touches",
+        "text": "The finished picture gets sharpening, color fringes at the edges, darker corners and grain. After this the frame goes to the monitor, and the card starts on the next one."
+      }
     }
   },
   "notFound": {

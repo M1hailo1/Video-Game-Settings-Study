@@ -70,6 +70,14 @@ export function GlossaryIcon() {
   )
 }
 
+export function FrameIcon() {
+  return (
+    <Icon>
+      <path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 17l9 5 9-5" />
+    </Icon>
+  )
+}
+
 export function GuideIcon() {
   return (
     <Icon>
