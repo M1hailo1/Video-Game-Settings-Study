@@ -1,5 +1,5 @@
 // longest blur in pixels on each side of a pixel, and the size of the tiles that find it
-export const TILE = 32
+export const TILE = 64
 export const MAX_SAMPLES = 32
 
 const fullScreenVertex = /* glsl */ `
@@ -147,13 +147,19 @@ export const blurShader = {
       vec3 velocityX = texelFetch(tVelocity, pixel, 0).xyz;
 
       if (showVelocity) {
-        float speed = length(velocityX.xy) / ${TILE.toFixed(1)};
+        float speed = length(velocityX.xy) / 32.0;
         float angle = atan(velocityX.y, velocityX.x) / 6.2831853 + 0.5;
         gl_FragColor = vec4(hue(angle) * min(speed * 1.5, 1.0), 1.0);
         return;
       }
 
-      vec2 neighbour = texelFetch(tNeighbour, pixel / ${TILE}, 0).xy;
+      // pixels near the edge of a tile sometimes use the next one, otherwise the tiles show as squares
+      vec2 scatter = fract(52.9829189 * fract(vec2(
+        dot(gl_FragCoord.yx, vec2(0.06711056, 0.00583715)),
+        dot(gl_FragCoord.xy + 37.0, vec2(0.06711056, 0.00583715))))) - 0.5;
+      ivec2 tile = ivec2(floor(gl_FragCoord.xy / ${TILE.toFixed(1)} + scatter * 0.6));
+      tile = clamp(tile, ivec2(0), textureSize(tNeighbour, 0) - 1);
+      vec2 neighbour = texelFetch(tNeighbour, tile, 0).xy;
       float neighbourLen = length(neighbour);
       if (neighbourLen < 0.5) {
         gl_FragColor = colorX;

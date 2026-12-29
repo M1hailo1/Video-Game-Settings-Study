@@ -4,9 +4,9 @@ import DemoViewer from '../../viewer/DemoViewer.jsx'
 import OptionGroup from '../../viewer/OptionGroup.jsx'
 import MotionBlurScene from './MotionBlurScene.jsx'
 import styles from './MotionBlurDemo.module.css'
-import { FIXED_VIEW } from './track.js'
+import { FIXED_VIEW } from './views.js'
 
-const STRENGTHS = [0.25, 0.5, 1]
+const STRENGTHS = [0.25, 0.5, 1, 2]
 const SAMPLE_COUNTS = [4, 8, 16, 32]
 // same order as settings.motion-blur.levels; Off keeps the other values
 const PRESETS = [
@@ -15,6 +15,11 @@ const PRESETS = [
   { enabled: true, strength: 1, samples: 16 },
 ]
 const CAMERA = { position: FIXED_VIEW.position, fov: 50, far: 400 }
+const CANVAS = { shadows: 'percentage' }
+const ORBIT = { minDistance: 2, maxDistance: 14 }
+const SPEEDS = [1, 0.25, 0]
+// the fight starts just before the first jump
+const START = 2.7
 
 function MotionBlurDemo() {
   const { t } = useTranslation()
@@ -24,7 +29,8 @@ function MotionBlurDemo() {
   const [showVelocity, setShowVelocity] = useState(false)
   const [capped, setCapped] = useState(false)
   const [follow, setFollow] = useState(true)
-  const motionRef = useRef(0)
+  const [speed, setSpeed] = useState(1)
+  const motionRef = useRef(START)
   const sizeRef = useRef(null)
   const memoryRef = useRef(null)
 
@@ -93,11 +99,22 @@ function MotionBlurDemo() {
         label={t('demos.motionBlur.camera')}
         options={[
           { value: true, label: t('demos.motionBlur.follow') },
-          { value: false, label: t('demos.motionBlur.trackside') },
+          { value: false, label: t('demos.motionBlur.side') },
         ]}
         value={follow}
         onChange={setFollow}
-        hint={t(follow ? 'demos.motionBlur.followHint' : 'demos.motionBlur.tracksideHint')}
+        hint={t(follow ? 'demos.motionBlur.followHint' : 'demos.motionBlur.sideHint')}
+      />
+
+      <OptionGroup
+        label={t('demos.motionBlur.speed')}
+        options={SPEEDS.map((value) => ({
+          value,
+          label: value ? `${value * 100}%` : t('demos.motionBlur.stop'),
+        }))}
+        value={speed}
+        onChange={setSpeed}
+        hint={t('demos.motionBlur.speedHint')}
       />
 
       <dl className={styles.stats}>
@@ -115,6 +132,8 @@ function MotionBlurDemo() {
     <DemoViewer
       camera={CAMERA}
       target={FIXED_VIEW.target}
+      orbit={ORBIT}
+      canvasProps={CANVAS}
       panel={panel}
       compare={{
         scene: (
@@ -130,6 +149,7 @@ function MotionBlurDemo() {
         blur={blur}
         motionRef={motionRef}
         driver
+        speed={speed}
         follow={follow}
         sizeRef={sizeRef}
         memoryRef={memoryRef}

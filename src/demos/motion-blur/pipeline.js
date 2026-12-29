@@ -1,5 +1,6 @@
 import {
   Color,
+  DoubleSide,
   HalfFloatType,
   Matrix4,
   NearestFilter,
@@ -36,6 +37,7 @@ export function createPipeline(gl) {
   }
 
   const velocity = material(velocityShader)
+  velocity.side = DoubleSide
   velocity.uniforms.previousModelMatrix.value = new Matrix4()
   velocity.uniforms.previousViewProjection.value = new Matrix4()
   velocity.uniforms.pixelScale.value = new Vector2()
@@ -90,8 +92,9 @@ export function resize(pipeline, width, height, strength) {
   return (texels * BYTES_PER_TEXEL) / 1024 ** 2
 }
 
-// fresh: matrices saved before blur was turned off are stale, so start over
-export function renderVelocity(gl, scene, camera, pipeline, fresh) {
+// fresh: matrices saved before blur was turned off are stale, so start over.
+// recall: fills in the previous frame itself, instead of the one saved below
+export function renderVelocity(gl, scene, camera, pipeline, fresh, recall) {
   const { velocity, previous } = pipeline
   if (fresh) pipeline.hasPrevious = false
   if (!pipeline.hasPrevious) {
@@ -99,6 +102,10 @@ export function renderVelocity(gl, scene, camera, pipeline, fresh) {
       camera.projectionMatrix,
       camera.matrixWorldInverse,
     )
+  }
+  if (recall) {
+    recall()
+    pipeline.hasPrevious = true
   }
   velocity.uniforms.previousViewProjection.value.copy(pipeline.previousViewProjection)
   velocity.uniforms.far.value = camera.far
@@ -108,10 +115,13 @@ export function renderVelocity(gl, scene, camera, pipeline, fresh) {
   const clearAlpha = gl.getClearAlpha()
   scene.background = null
   scene.overrideMaterial = velocity
+  const shadows = gl.shadowMap.autoUpdate
+  gl.shadowMap.autoUpdate = false
   gl.setClearColor(NO_MOTION, 1)
   gl.setRenderTarget(pipeline.targets.velocity)
   gl.render(scene, camera)
   scene.overrideMaterial = null
+  gl.shadowMap.autoUpdate = shadows
   scene.background = background
   gl.setClearColor(clearColor, clearAlpha)
 
