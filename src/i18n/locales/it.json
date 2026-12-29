@@ -756,7 +756,7 @@
       "zoom": "Ingrandimento pixel",
       "zoomOff": "No",
       "zoomHint": "Disegna la scena con pixel più grandi, così i bordi si vedono meglio. Non fa parte dell'anti-aliasing.",
-      "motion": "Mulino",
+      "motion": "Gru",
       "spin": "In moto",
       "pause": "Fermo",
       "motionHint": "Senza anti-aliasing le linee sottili in movimento sfarfallano («formicolio»). Qui si vedono anche le scie del TAA."

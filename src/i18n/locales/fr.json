@@ -756,8 +756,8 @@
       "zoom": "Zoom des pixels",
       "zoomOff": "Désactivé",
       "zoomHint": "Dessine la scène avec de plus gros pixels pour mieux voir les bords. Cela ne fait pas partie de l'anticrénelage.",
-      "motion": "Moulin",
-      "spin": "Tourne",
+      "motion": "Grue",
+      "spin": "En marche",
       "pause": "En pause",
       "motionHint": "Sans anticrénelage, les lignes fines en mouvement scintillent, et elles révèlent aussi les traînées du TAA."
     },

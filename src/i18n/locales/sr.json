@@ -757,8 +757,8 @@
       "zoom": "Uvećanje piksela",
       "zoomOff": "Isključeno",
       "zoomHint": "Iscrtava scenu sa većim pikselima da bi se ivice bolje videle. Nije deo samog anti-aliasinga.",
-      "motion": "Vetrenjača",
-      "spin": "Okreće se",
+      "motion": "Dizalica",
+      "spin": "Radi",
       "pause": "Pauzirano",
       "motionHint": "Tanke linije u pokretu trepere bez anti-aliasinga i pokazuju kako TAA razmazuje sliku."
     },

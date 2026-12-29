@@ -8,8 +8,8 @@ import AntiAliasingScene from './AntiAliasingScene.jsx'
 const METHODS = ['off', 'fxaa', 'smaa', 'msaa', 'taa']
 const SAMPLES = [2, 4, 8]
 const ZOOMS = [1, 2, 4]
-const CAMERA = { position: [1.2, 2.4, 6.5], fov: 45 }
-const TARGET = [0, 1.5, -0.5]
+const CAMERA = { position: [2.2, 2, 8.6], fov: 48, near: 0.1, far: 600 }
+const TARGET = [0, 2.7, -3]
 
 // zoom 1 is the screen's real pixels; above that every drawn pixel becomes a zoom × zoom block
 function getDpr(zoom) {
@@ -80,6 +80,7 @@ function AntiAliasingDemo() {
       canvasProps={{
         dpr: getDpr(zoom),
         gl: { antialias: false },
+        shadows: 'percentage',
         style: { imageRendering: zoom > 1 ? 'pixelated' : 'auto' },
       }}
       compare={{

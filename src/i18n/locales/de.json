@@ -761,8 +761,8 @@
       "zoom": "Pixel-Zoom",
       "zoomOff": "Aus",
       "zoomHint": "Zeichnet die Szene mit größeren Pixeln, damit man die Kanten besser sieht. Gehört nicht zur Kantenglättung selbst.",
-      "motion": "Windmühle",
-      "spin": "Dreht sich",
+      "motion": "Kran",
+      "spin": "In Betrieb",
       "pause": "Angehalten",
       "motionHint": "Dünne Linien in Bewegung flimmern ohne Kantenglättung, und an ihnen sieht man auch, wie TAA verschmiert."
     },

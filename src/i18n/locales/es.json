@@ -756,8 +756,8 @@
       "zoom": "Ampliar píxeles",
       "zoomOff": "No",
       "zoomHint": "Dibuja la escena con píxeles más grandes para que los bordes se vean mejor. No forma parte del anti-aliasing.",
-      "motion": "Molino",
-      "spin": "Girando",
+      "motion": "Grúa",
+      "spin": "En marcha",
       "pause": "Parado",
       "motionHint": "Sin anti-aliasing, las líneas finas en movimiento parpadean y «hormiguean». También dejan ver cómo emborrona TAA."
     },

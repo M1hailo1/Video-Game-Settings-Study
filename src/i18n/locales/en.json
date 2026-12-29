@@ -761,8 +761,8 @@
       "zoom": "Pixel zoom",
       "zoomOff": "Off",
       "zoomHint": "Draws the scene with bigger pixels so the edges are easier to see. Not part of anti-aliasing itself.",
-      "motion": "Windmill",
-      "spin": "Spinning",
+      "motion": "Crane",
+      "spin": "Working",
       "pause": "Paused",
       "motionHint": "Moving thin lines flicker (\"crawl\") without anti-aliasing, and show TAA's smearing."
     },
