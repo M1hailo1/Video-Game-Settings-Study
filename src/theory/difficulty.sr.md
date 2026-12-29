@@ -48,7 +48,7 @@ Ima i manu. Kada igrači to primete, mogu namerno da igraju loše da bi im bilo 
 
 ## Cena performansi
 
-Praktično nikakva. Pravila su samo nekoliko brojeva. U nekim igrama viši nivo donosi i više protivnika, pa tada procesor i grafička karta imaju malo više posla.
+Praktično nikakva. Pravila su samo nekoliko brojeva. U nekim igrama viši nivo donosi i više protivnika, pa tada procesor i grafička kartica imaju malo više posla.
 
 ## Kada ga koristiti
 

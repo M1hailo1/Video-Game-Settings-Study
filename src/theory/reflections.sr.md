@@ -1,6 +1,6 @@
 ## Šta je to
 
-Sjajne površine pokazuju svet oko sebe: barice, staklo, uglačani podovi, automobili. U igri se to ne dešava samo od sebe. Grafička karta crta svaki predmet posebno i dok crta baricu ne zna šta je iznad nje. Svaki odraz koji vidiš je zaseban proračun ili trik.
+Sjajne površine pokazuju svet oko sebe: barice, staklo, uglačani podovi, automobili. U igri se to ne dešava samo od sebe. Grafička kartica crta svaki predmet posebno i dok crta baricu ne zna šta je iznad nje. Svaki odraz koji vidiš je zaseban proračun ili trik.
 
 Podešavanje **refleksije** bira koji se trik koristi i koliko se rada u njega ulaže.
 
@@ -29,7 +29,7 @@ Uključi „Prikaži šta SSR ne vidi“ i delovi koji nedostaju će biti obojen
 
 Ovde se zrak ne kreće kroz sliku, nego kroz **samu scenu**. Program traži prvi trougao koji zrak pogodi, pa na tom mestu izračuna svetlo, zajedno sa senkom. Svejedno je da li se to mesto vidi na ekranu.
 
-Da ne bi proveravao svaki trougao, scena je razvrstana u kutije unutar kutija (**BVH**). Ako zrak promaši veliku kutiju, preskoči sve što je u njoj. RTX karte i RX karte od serije 6000 imaju poseban hardver za to. Demo isti posao radi u običnom šejderu, pa radi i na drugim kartama.
+Da ne bi proveravao svaki trougao, scena je razvrstana u kutije unutar kutija (**BVH**). Ako zrak promaši veliku kutiju, preskoči sve što je u njoj. RTX kartice i RX kartice od serije 6000 imaju poseban hardver za to. Demo isti posao radi u običnom šejderu, pa radi i na drugim karticama.
 
 ### Planarne refleksije
 
@@ -57,4 +57,4 @@ Naša ulica je mala, pa sve metode mogu da rade brzo. U pravoj igri sa milionima
 - **U mokrim gradovima i staklenim enterijerima** se odrazi primećuju, pa tu ray tracing ima smisla ako imaš frejmova na pretek.
 - **U šumama i pustinjama** skoro da nema ničeg sjajnog. Smanji podešavanje i jedva ćeš videti razliku.
 - **U takmičarskim igrama** ga stavi na nisko. Odraz retko pomaže, a košta frejmove.
-- **Ako odrazi trepere ili nestaju dok okrećeš kameru,** to je uobičajena mana SSR-a, a ne kvar na karti.
+- **Ako odrazi trepere ili nestaju dok okrećeš kameru,** to je uobičajena mana SSR-a, a ne kvar na kartici.

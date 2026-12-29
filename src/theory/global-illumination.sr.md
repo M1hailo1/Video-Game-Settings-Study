@@ -45,13 +45,13 @@ Demo, kao i mnoge igre, štedi tako što osvetljenost površina čuva između fr
 - **Lumen** je sistem iz Unreal Engine-a 5. Kombinuje zrake sa sačuvanim svetlom površina i može da koristi i hardver za ray tracing.
 - **RTXGI** je NVIDIA-in sistem čija je osnovna metoda mreža sondi koje se osvežavaju zracima.
 - **SSGI** koristi samo ono što je na ekranu. Brz je, ali svetlo nestane kada njegov izvor izađe iz kadra, slično kao kod SSR refleksija.
-- **Ray Traced Global Illumination** je najčešći naziv u meniju. _Metro Exodus_ ga je imao već 2019, a verzija _Enhanced Edition_ iz 2021. radi samo na kartama sa podrškom za ray tracing. Zato je naš demo u metrou.
+- **Ray Traced Global Illumination** je najčešći naziv u meniju. _Metro Exodus_ ga je imao već 2019, a verzija _Enhanced Edition_ iz 2021. radi samo na karticama sa podrškom za ray tracing. Zato je naš demo u metrou.
 
 Mnoge igre nemaju posebno podešavanje. GI tada bude deo kvaliteta osvetljenja, senki ili ray tracinga.
 
 ## Cena performansi
 
-- **Zapečeno svetlo:** skoro besplatno za grafičku kartu. Mape svetla zauzimaju memoriju i prostor na disku.
+- **Zapečeno svetlo:** skoro besplatno za grafičku karticu. Mape svetla zauzimaju memoriju i prostor na disku.
 - **Sonde:** srednja. Zavisi od broja sondi i zraka, a ne od rezolucije ekrana.
 - **Ray tracing:** visoka i raste sa rezolucijom. Često je među najskupljim podešavanjima u igri.
 

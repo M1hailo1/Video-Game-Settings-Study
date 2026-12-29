@@ -10,7 +10,7 @@ To nije isto što i **senke**. Senka ima jasan uzrok, na primer sunce ili lampu,
 
 Računanje kako se svetlost zaista odbija po sobi je veoma sporo. Zato igre obično uzmu jedan broj za svu tu svetlost i rasporede je jednako po svemu. To se zove **ambijentalno svetlo** i zbog njega uglovi izgledaju ravno. AO zatim proceni koliko je svaka tačka zaklonjena i oduzme joj deo tog svetla.
 
-Većina igara to radi u **prostoru ekrana** (screen space): koriste samo sliku koja je već nacrtana. Grafička karta za svaki piksel zna **dubinu**, to jest koliko je daleko od kamere. Iz dubine susednih piksela može da zaključi da li se oko te tačke nešto uzdiže i zaklanja svetlo.
+Većina igara to radi u **prostoru ekrana** (screen space): koriste samo sliku koja je već nacrtana. Grafička kartica za svaki piksel zna **dubinu**, to jest koliko je daleko od kamere. Iz dubine susednih piksela može da zaključi da li se oko te tačke nešto uzdiže i zaklanja svetlo.
 
 ### Metode
 

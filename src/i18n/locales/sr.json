@@ -2489,7 +2489,7 @@
     },
     "texture-quality": {
       "name": "Kvalitet tekstura",
-      "summary": "Rezolucija slika na površinama i zašto zavisi od video memorije, a ne od brzine grafičke.",
+      "summary": "Rezolucija slika na površinama i zašto zavisi od video memorije, a ne od brzine grafičke kartice.",
       "levels": ["Nisko", "Srednje", "Visoko", "Ultra"],
       "glance": {
         "improves": "Oštre površine, natpise i sitna slova izbliza",
@@ -2523,7 +2523,7 @@
       "levels": ["Isključeno", "SSAO", "HBAO", "GTAO"],
       "glance": {
         "improves": "Osećaj dubine: uglove, pregibe i mesta gde se predmeti dodiruju",
-        "recommended": "Uključeno, u najboljoj verziji koju ti karta lako podnosi. Ako fali frejmova, prvo mu smanji kvalitet umesto da ga isključiš.",
+        "recommended": "Uključeno, u najboljoj verziji koju ti kartica lako podnosi. Ako fali frejmova, prvo mu smanji kvalitet umesto da ga isključiš.",
         "aliases": "AO, SSAO, HBAO+, GTAO, CACAO, RTAO, Contact Shadows"
       }
     },
@@ -2689,7 +2689,7 @@
     },
     "dynamic-range": {
       "name": "Dinamički opseg",
-      "summary": "Zašto su eksplozije zaglušujuće a šapat pretih, i šta radi „noćni režim”.",
+      "summary": "Zašto su eksplozije zaglušujuće, a šapat pretih, i šta radi „noćni režim”.",
       "levels": ["Širok", "Srednji", "Noćni"],
       "glance": {
         "improves": "Da se tih dijalog čuje, a da glasni zvuci ne budu preglasni",
@@ -2769,7 +2769,7 @@
     },
     "camera-shake": {
       "name": "Drmanje kamere i ljuljanje",
-      "summary": "Drmanje i ljuljanje koje pojačava utisak, ali može da izazove vrtoglavicu.",
+      "summary": "Drmanje i ljuljanje koji pojačavaju utisak, ali mogu da izazovu vrtoglavicu.",
       "levels": ["Isključeno", "Nisko", "Puno"],
       "glance": {
         "improves": "Utisak: eksplozije deluju snažnije, a hod uverljivije",

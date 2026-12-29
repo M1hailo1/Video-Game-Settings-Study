@@ -37,7 +37,7 @@ Rečenica mora da stoji dovoljno dugo da se pročita. Za odrasle je to obično o
 
 ## Cena performansi
 
-Nikakva. Nekoliko slova preko slike za grafičku kartu nije ništa.
+Nikakva. Nekoliko slova preko slike za grafičku karticu nije ništa.
 
 ## Kada ga koristiti
 
