@@ -930,6 +930,7 @@
       }
     },
     "texture-filtering": {
+      "signs": ["BAKERY", "TAVERN", "BOOKS", "FLOWERS"],
       "filter": "Filter",
       "filters": {
         "point": "Point",
@@ -940,8 +941,8 @@
       "hints": {
         "point": "Each pixel takes the colour of the single closest texel, with no mipmaps. Blocky up close, a shimmering, noisy mess in the distance.",
         "bilinear": "Blends the 4 closest texels from one mipmap. Smooth, but you can see sharp lines where the GPU jumps to the next, blurrier mipmap.",
-        "trilinear": "Also blends between two mipmaps, so the jumps fade into a smooth gradient. The far road is still blurry.",
-        "anisotropic": "Takes extra samples along the direction the surface stretches away from you, so the far road stays sharp."
+        "trilinear": "Also blends between two mipmaps, so the jumps fade into a smooth gradient. The far street is still blurry.",
+        "anisotropic": "Takes extra samples along the direction the surface stretches away from you, so the far street stays sharp."
       },
       "level": "Anisotropy",
       "levelHint": "How many samples a pixel may take along the stretched direction. 16x is the usual maximum.",
@@ -949,7 +950,7 @@
       "levelCapped": "Your GPU supports up to {{max}}x, so this looks the same as {{max}}x.",
       "texture": "Texture",
       "textures": {
-        "road": "Road",
+        "road": "Cobbles",
         "checker": "Checker",
         "bricks": "Bricks"
       },

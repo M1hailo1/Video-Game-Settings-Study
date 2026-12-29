@@ -925,6 +925,7 @@
       }
     },
     "texture-filtering": {
+      "signs": ["PANETTERIA", "OSTERIA", "LIBRERIA", "FIORAIO"],
       "filter": "Filtro",
       "filters": {
         "point": "Punto",
@@ -944,7 +945,7 @@
       "levelCapped": "La tua GPU supporta al massimo {{max}}x, quindi qui l'immagine è uguale a {{max}}x.",
       "texture": "Texture",
       "textures": {
-        "road": "Strada",
+        "road": "Selciato",
         "checker": "Scacchi",
         "bricks": "Mattoni"
       },

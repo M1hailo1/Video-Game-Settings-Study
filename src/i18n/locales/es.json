@@ -925,6 +925,7 @@
       }
     },
     "texture-filtering": {
+      "signs": ["PANADERÍA", "TABERNA", "LIBRERÍA", "FLORES"],
       "filter": "Filtro",
       "filters": {
         "point": "Punto",
@@ -935,8 +936,8 @@
       "hints": {
         "point": "Cada píxel toma el color del téxel más cercano, sin mipmaps. Bloques de cerca y un caos parpadeante a lo lejos.",
         "bilinear": "Mezcla los 4 téxeles más cercanos de un mipmap. Es suave, pero se ven líneas marcadas donde la GPU salta al siguiente mipmap, más borroso.",
-        "trilinear": "También mezcla entre dos mipmaps, así que los saltos se funden en un degradado suave. La carretera lejana sigue borrosa.",
-        "anisotropic": "Toma muestras extra en la dirección en que la superficie se aleja de ti, así que la carretera lejana sigue nítida."
+        "trilinear": "También mezcla entre dos mipmaps, así que los saltos se funden en un degradado suave. La calle lejana sigue borrosa.",
+        "anisotropic": "Toma muestras extra en la dirección en que la superficie se aleja de ti, así que la calle lejana sigue nítida."
       },
       "level": "Anisotropía",
       "levelHint": "Cuántas muestras puede tomar un píxel en la dirección estirada. 16x es el máximo habitual.",
@@ -944,7 +945,7 @@
       "levelCapped": "Tu GPU admite hasta {{max}}x, así que esto se ve igual que {{max}}x.",
       "texture": "Textura",
       "textures": {
-        "road": "Carretera",
+        "road": "Adoquín",
         "checker": "Cuadros",
         "bricks": "Ladrillos"
       },

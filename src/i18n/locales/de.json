@@ -930,6 +930,7 @@
       }
     },
     "texture-filtering": {
+      "signs": ["BÄCKEREI", "GASTHAUS", "BÜCHER", "BLUMEN"],
       "filter": "Filter",
       "filters": {
         "point": "Punkt",
@@ -949,7 +950,7 @@
       "levelCapped": "Deine Grafikkarte unterstützt bis zu {{max}}x, deshalb sieht das genauso aus wie {{max}}x.",
       "texture": "Textur",
       "textures": {
-        "road": "Straße",
+        "road": "Pflaster",
         "checker": "Karos",
         "bricks": "Ziegel"
       },

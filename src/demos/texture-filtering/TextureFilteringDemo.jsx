@@ -10,8 +10,10 @@ import styles from './TextureFilteringDemo.module.css'
 const FILTERS = ['point', 'bilinear', 'trilinear', 'anisotropic']
 const LEVELS = [2, 4, 8, 16]
 const TEXTURE_IDS = ['road', 'checker', 'bricks']
-const CAMERA = { position: [0, 1.6, 5], fov: 50 }
-const TARGET = [0, 0.4, -12]
+const CAMERA = { position: [1.2, 2, 5], fov: 50, near: 0.2, far: 1500 }
+const TARGET = [0.4, 1.5, -12]
+// keeps the camera between the houses
+const ORBIT = { minAzimuthAngle: -0.5, maxAzimuthAngle: 0.5, minDistance: 2, maxDistance: 20 }
 
 function TextureFilteringDemo() {
   const { t } = useTranslation()
@@ -28,7 +30,8 @@ function TextureFilteringDemo() {
   const filterLabel = (value) =>
     value === 'anisotropic' ? `AF ${level}x` : t(`demos.texture-filtering.filters.${value}`)
 
-  const scene = { texture, mipColors, motionRef }
+  const signs = t('demos.texture-filtering.signs', { returnObjects: true })
+  const scene = { texture, mipColors, motionRef, signs }
 
   const panel = (
     <>
@@ -107,6 +110,7 @@ function TextureFilteringDemo() {
     <DemoViewer
       camera={CAMERA}
       target={TARGET}
+      orbit={ORBIT}
       panel={panel}
       compare={{
         scene: <TextureFilteringScene {...scene} filter="bilinear" />,

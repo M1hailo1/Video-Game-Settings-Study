@@ -928,6 +928,7 @@
       }
     },
     "texture-filtering": {
+      "signs": ["PEKARA", "KAFANA", "KNJIŽARA", "CVEĆARA"],
       "filter": "Filter",
       "filters": {
         "point": "Point",
@@ -938,8 +939,8 @@
       "hints": {
         "point": "Svaki piksel uzima boju jednog najbližeg teksela, bez mipmapa. Kockasto izbliza, a u daljini treperi i šumi.",
         "bilinear": "Meša 4 najbliža teksela iz jedne mipmape. Glatko, ali se vide oštre linije gde grafička prelazi na sledeću, mutniju mipmapu.",
-        "trilinear": "Meša i dve susedne mipmape, pa se ti prelazi stapaju u glatki prelaz. Put u daljini je i dalje mutan.",
-        "anisotropic": "Uzima dodatne uzorke u pravcu u kom se površina izdužuje od tebe, pa put u daljini ostaje oštar."
+        "trilinear": "Meša i dve susedne mipmape, pa se ti prelazi stapaju u glatki prelaz. Ulica u daljini je i dalje mutna.",
+        "anisotropic": "Uzima dodatne uzorke u pravcu u kom se površina izdužuje od tebe, pa ulica u daljini ostaje oštra."
       },
       "level": "Anizotropija",
       "levelHint": "Koliko uzoraka piksel sme da uzme u pravcu izduženja. 16x je uobičajeni maksimum.",
@@ -947,7 +948,7 @@
       "levelCapped": "Tvoja grafička podržava najviše {{max}}x, pa ovo izgleda isto kao {{max}}x.",
       "texture": "Tekstura",
       "textures": {
-        "road": "Put",
+        "road": "Kaldrma",
         "checker": "Šahovnica",
         "bricks": "Cigle"
       },

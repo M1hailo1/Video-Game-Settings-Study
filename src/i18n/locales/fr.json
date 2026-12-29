@@ -925,6 +925,7 @@
       }
     },
     "texture-filtering": {
+      "signs": ["BOULANGERIE", "CAFÉ", "LIBRAIRIE", "FLEURISTE"],
       "filter": "Filtre",
       "filters": {
         "point": "Point",
@@ -935,8 +936,8 @@
       "hints": {
         "point": "Chaque pixel prend la couleur du seul texel le plus proche, sans mipmaps. Des blocs de près, un fouillis qui scintille au loin.",
         "bilinear": "Mélange les 4 texels les plus proches d'une mipmap. C'est lisse, mais on voit des lignes nettes là où le GPU passe à la mipmap suivante, plus floue.",
-        "trilinear": "Mélange aussi deux mipmaps, les sauts deviennent donc un dégradé doux. La route au loin reste floue.",
-        "anisotropic": "Lit des échantillons en plus dans la direction où la surface s'étire loin de toi, la route au loin reste donc nette."
+        "trilinear": "Mélange aussi deux mipmaps, les sauts deviennent donc un dégradé doux. La rue au loin reste floue.",
+        "anisotropic": "Lit des échantillons en plus dans la direction où la surface s'étire loin de toi, la rue au loin reste donc nette."
       },
       "level": "Anisotropie",
       "levelHint": "Combien d'échantillons un pixel peut lire le long de l'étirement. 16x est le maximum habituel.",
@@ -944,7 +945,7 @@
       "levelCapped": "Ton GPU gère jusqu'à {{max}}x, le résultat est donc le même qu'en {{max}}x.",
       "texture": "Texture",
       "textures": {
-        "road": "Route",
+        "road": "Pavés",
         "checker": "Damier",
         "bricks": "Briques"
       },
