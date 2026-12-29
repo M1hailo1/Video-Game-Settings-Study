@@ -17,8 +17,13 @@
 }
 
 .options {
+  /* the share of a row when the number of columns is given; long words may still lower it */
+  --share: calc((100% - 6px * (var(--columns, 9) - 1)) / var(--columns, 9) - 0.5px);
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(72px, 1fr));
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, max(var(--least, 0px), var(--word) + 12px, var(--share))), 1fr)
+  );
   gap: 6px;
 }
 
