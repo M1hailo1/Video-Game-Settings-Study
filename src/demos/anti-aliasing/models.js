@@ -2,37 +2,17 @@ import {
   BoxGeometry,
   BufferAttribute,
   BufferGeometry,
-  Color,
   CylinderGeometry,
-  Quaternion,
   QuadraticBezierCurve3,
   TubeGeometry,
   Vector3,
 } from 'three'
-import { ball, box, join, place } from '../volumetrics/shapes.js'
+import { ball, box, join, paint, place, rod } from '../volumetrics/shapes.js'
 
 const UP = new Vector3(0, 1, 0)
 const at = ([x, y, z]) => new Vector3(x, y, z)
 const range = (count, make) => Array.from({ length: count }, (_, i) => make(i))
 const mix = (a, b, t) => a.map((value, i) => value + (b[i] - value) * t)
-
-// the color is stored in the geometry, so everything that stands still can be one mesh
-function paint(color, ...pieces) {
-  const joined = join(pieces)
-  const { r, g, b } = new Color(color)
-  const colors = new Float32Array(joined.attributes.position.count * 3)
-  for (let i = 0; i < colors.length; i += 3) colors.set([r, g, b], i)
-  joined.setAttribute('color', new BufferAttribute(colors, 3))
-  return joined
-}
-
-function rod(from, to, radius = 0.012, sides = 5) {
-  const [a, b] = [at(from), at(to)]
-  const direction = b.clone().sub(a)
-  const tube = new CylinderGeometry(radius, radius, direction.length(), sides, 1)
-  tube.applyQuaternion(new Quaternion().setFromUnitVectors(UP, direction.normalize()))
-  return tube.translate(...a.add(b).multiplyScalar(0.5).toArray())
-}
 
 function rope(from, to, sag, radius = 0.014) {
   const middle = mix(from, to, 0.5)

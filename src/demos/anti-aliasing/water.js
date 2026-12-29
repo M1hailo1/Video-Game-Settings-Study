@@ -20,11 +20,11 @@ void main() {
   gl_Position = projectionMatrix * viewMatrix * world;
 }`
 
-export const createSky = () =>
+export const createSky = (sun = SUN) =>
   new ShaderMaterial({
     side: BackSide,
     depthWrite: false,
-    uniforms: { sun: { value: SUN } },
+    uniforms: { sun: { value: sun } },
     vertexShader,
     fragmentShader: /* glsl */ `
       ${skyColors}
@@ -33,6 +33,8 @@ export const createSky = () =>
         vec3 ray = normalize(vWorld - cameraPosition);
         float disc = smoothstep(0.9993, 0.9996, dot(ray, sun));
         gl_FragColor = vec4(skyAt(ray) + disc * vec3(6.0, 5.0, 3.6), 1.0);
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
       }`,
   })
 

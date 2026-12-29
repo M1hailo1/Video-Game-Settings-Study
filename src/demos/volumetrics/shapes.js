@@ -1,6 +1,8 @@
 import { useEffect } from 'react'
 import {
   BoxGeometry,
+  BufferAttribute,
+  Color,
   CylinderGeometry,
   Euler,
   Matrix4,
@@ -48,6 +50,24 @@ export function bone(from, to, start, end = start) {
   tube.applyQuaternion(new Quaternion().setFromUnitVectors(UP, direction.clone().normalize()))
   tube.translate(...a.add(b).multiplyScalar(0.5).toArray())
   return [tube, ball(start, from), ball(end, to)]
+}
+
+// the color is stored in the geometry, so everything that stands still can be one mesh
+export function paint(color, ...pieces) {
+  const joined = join(pieces)
+  const { r, g, b } = new Color(color)
+  const colors = new Float32Array(joined.attributes.position.count * 3)
+  for (let i = 0; i < colors.length; i += 3) colors.set([r, g, b], i)
+  joined.setAttribute('color', new BufferAttribute(colors, 3))
+  return joined
+}
+
+export function rod(from, to, radius = 0.012, sides = 5) {
+  const [a, b] = [new Vector3(...from), new Vector3(...to)]
+  const direction = b.clone().sub(a)
+  const tube = new CylinderGeometry(radius, radius, direction.length(), sides, 1)
+  tube.applyQuaternion(new Quaternion().setFromUnitVectors(UP, direction.normalize()))
+  return tube.translate(...a.add(b).multiplyScalar(0.5).toArray())
 }
 
 export function useDispose(items) {

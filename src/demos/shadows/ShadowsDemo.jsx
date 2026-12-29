@@ -21,8 +21,8 @@ const PRESETS = [
   { mapSize: 2048, filter: 'pcf' },
   { mapSize: 4096, filter: 'soft' },
 ]
-const CAMERA = { position: [6, 4.5, 8], fov: 45 }
-const TARGET = [0, 1, 0]
+const CAMERA = { position: [2.5, 2.2, 7.4], fov: 48, near: 0.1, far: 700 }
+const TARGET = [0, 1.2, -0.6]
 
 function sceneProps(mapSize, filter, distance) {
   return { mapSize, distance, radius: FILTERS[filter].radius }
