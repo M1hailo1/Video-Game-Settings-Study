@@ -8,6 +8,7 @@ import AimAssistScene from './AimAssistScene.jsx'
 
 const PARTS = ['slowdown', 'magnetism', 'snap']
 const CAMERA = { position: [0, EYE, 0], fov: FOV, near: 0.05 }
+const CANVAS = { shadows: 'percentage' }
 const CLASSES = {
   crosshair: styles.crosshair,
   marker: styles.marker,
@@ -137,7 +138,13 @@ function AimAssistDemo() {
     )
 
   return (
-    <DemoViewer camera={CAMERA} panel={panel} controls={false} overlay={overlay}>
+    <DemoViewer
+      camera={CAMERA}
+      canvasProps={CANVAS}
+      panel={panel}
+      controls={false}
+      overlay={overlay}
+    >
       <AimAssistScene
         settingsRef={settingsRef}
         mode={mode}
@@ -146,6 +153,7 @@ function AimAssistDemo() {
         onTakeOver={takeOver}
         onLeave={leave}
         onStats={showStats}
+        title={t('demos.aimAssist.sign')}
         classes={CLASSES}
       />
     </DemoViewer>

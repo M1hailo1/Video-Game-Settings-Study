@@ -1681,6 +1681,7 @@
       "keyZone": "Zona morta"
     },
     "aimAssist": {
+      "sign": "TIRO A SEGNO",
       "preset": "Intensità",
       "presetHints": {
         "off": "Nessun aiuto: il mirino va esattamente dove lo manda la levetta.",

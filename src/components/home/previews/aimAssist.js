@@ -1,6 +1,7 @@
-const DUMMY = '#e2793a'
+const DUCK = '#f2c230'
+const BEAK = '#e8702a'
 const ZONE = '79, 209, 197'
-// how far the shots spread around the chest, as a share of the dummy's height
+// how far the shots spread around the chest, as a share of the duck's height
 const SPREAD = [0.75, 0.5, 0.32, 0.18]
 const SHOTS = 18
 
@@ -19,17 +20,21 @@ function shots() {
 }
 const PATTERN = shots()
 
-// levels: Off, Low, Standard, High; a dummy on a range with the shots that hit and missed it
+// levels: Off, Low, Standard, High; a tin duck at a fair with the shots that hit and missed it
 export function drawAimAssist(ctx, w, h, level) {
   const horizon = h * 0.58
-  const sky = ctx.createLinearGradient(0, 0, 0, horizon)
-  sky.addColorStop(0, '#8fb5d8')
-  sky.addColorStop(1, '#c4d8ea')
-  ctx.fillStyle = sky
-  ctx.fillRect(0, 0, w, horizon)
-  ctx.fillStyle = '#7b6548'
-  ctx.fillRect(0, horizon - h * 0.12, w, h * 0.12)
-  ctx.fillStyle = '#b49f78'
+  // the sunburst behind the duck
+  ctx.fillStyle = '#2f8790'
+  ctx.fillRect(0, 0, w, h)
+  ctx.fillStyle = '#4a9f9f'
+  for (let i = 0; i < 16; i += 2) {
+    const [from, to] = [i, i + 1].map((step) => Math.PI + (step / 16) * Math.PI)
+    ctx.beginPath()
+    ctx.moveTo(w / 2, horizon)
+    ctx.arc(w / 2, horizon, w, from, to)
+    ctx.fill()
+  }
+  ctx.fillStyle = '#b9965a'
   ctx.fillRect(0, horizon, w, h - horizon)
 
   const size = h * 0.5
@@ -37,18 +42,29 @@ export function drawAimAssist(ctx, w, h, level) {
   const feet = horizon + h * 0.16
   const chest = feet - size * 0.62
 
-  ctx.fillStyle = 'rgba(0, 0, 0, 0.25)'
-  ctx.beginPath()
-  ctx.ellipse(x, feet, size * 0.22, size * 0.04, 0, 0, Math.PI * 2)
-  ctx.fill()
+  const disc = (color, dx, up, width, height) => {
+    ctx.fillStyle = color
+    ctx.beginPath()
+    ctx.ellipse(x + dx * size, feet - up * size, width * size, height * size, 0, 0, Math.PI * 2)
+    ctx.fill()
+  }
   ctx.fillStyle = '#555'
-  ctx.fillRect(x - size * 0.02, feet - size * 0.3, size * 0.04, size * 0.3)
-  ctx.fillStyle = DUMMY
+  ctx.fillRect(x - size * 0.02, feet - size * 0.35, size * 0.04, size * 0.4)
+  disc(DUCK, 0, 0.56, 0.15, 0.27)
+  ctx.fillRect(x - size * 0.06, feet - size * 0.95, size * 0.12, size * 0.25)
+  disc(DUCK, 0, 0.97, 0.11, 0.11)
+  disc(BEAK, 0, 0.93, 0.06, 0.028)
+  for (const side of [-1, 1]) disc('#1c1a1a', side * 0.04, 1, 0.013, 0.015)
+  const rings = ['#f7f1e1', '#c8372f', '#f7f1e1', '#c8372f']
+  rings.forEach((color, i) => disc(color, 0, 0.62, 0.1 - i * 0.026, 0.1 - i * 0.026))
+  // painted waves hide the rail
+  ctx.fillStyle = '#2f7fa8'
   ctx.beginPath()
-  ctx.roundRect(x - size * 0.15, feet - size * 0.92, size * 0.3, size * 0.64, size * 0.15)
-  ctx.fill()
-  ctx.beginPath()
-  ctx.arc(x, feet - size * 1.02, size * 0.08, 0, Math.PI * 2)
+  ctx.moveTo(0, h)
+  for (let i = 0; i <= 60; i++) {
+    ctx.lineTo((i / 60) * w, feet - size * (0.12 + 0.05 * Math.abs(Math.sin(i * 0.42))))
+  }
+  ctx.lineTo(w, h)
   ctx.fill()
 
   // the assist zone grows brighter with the level

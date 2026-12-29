@@ -1681,6 +1681,7 @@
       "keyZone": "Zona muerta"
     },
     "aimAssist": {
+      "sign": "TIRO AL BLANCO",
       "preset": "Intensidad",
       "presetHints": {
         "off": "Sin ninguna ayuda: la mira va exactamente adonde la manda el stick.",

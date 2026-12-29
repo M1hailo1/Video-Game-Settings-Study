@@ -1686,6 +1686,7 @@
       "keyZone": "Dead zone"
     },
     "aimAssist": {
+      "sign": "SHOOTING GALLERY",
       "preset": "Strength",
       "presetHints": {
         "off": "No help at all: the crosshair goes exactly where the stick sends it.",

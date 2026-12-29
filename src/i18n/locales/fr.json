@@ -1681,6 +1681,7 @@
       "keyZone": "Zone morte"
     },
     "aimAssist": {
+      "sign": "STAND DE TIR",
       "preset": "Intensité",
       "presetHints": {
         "off": "Aucune aide : le réticule va exactement là où le stick l'envoie.",

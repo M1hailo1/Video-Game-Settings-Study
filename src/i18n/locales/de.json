@@ -1686,6 +1686,7 @@
       "keyZone": "Totzone"
     },
     "aimAssist": {
+      "sign": "SCHIESSBUDE",
       "preset": "Stärke",
       "presetHints": {
         "off": "Gar keine Hilfe: Das Fadenkreuz geht genau dorthin, wohin der Stick es schickt.",

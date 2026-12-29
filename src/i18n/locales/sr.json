@@ -1684,6 +1684,7 @@
       "keyZone": "Mrtva zona"
     },
     "aimAssist": {
+      "sign": "STRELJANA",
       "preset": "Jačina",
       "presetHints": {
         "off": "Nikakva pomoć: nišan ide tačno tamo gde ga palica pošalje.",
